@@ -5,19 +5,19 @@
 
 namespace capnp {
 namespace schemas {
-static const ::capnp::_::AlignedData<95> b_8838c700ba5cba65 = {
+static const ::capnp::_::AlignedData<117> b_8838c700ba5cba65 = {
   {   0,   0,   0,   0,   6,   0,   6,   0,
     101, 186,  92, 186,   0, 199,  56, 136,
      17,   0,   0,   0,   3,   0,   0,   0,
     166, 106,  64,  25, 163, 207, 197, 242,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-    165,   2,   0,   0, 145,   4,   0,   0,
+    165,   2,   0,   0, 210,   5,   0,   0,
      21,   0,   0,   0, 178,   0,   0,   0,
      29,   0,   0,   0,   7,   0,   0,   0,
      29,   0,   0,   0,  31,   0,   0,   0,
-     69,   0,   0,   0, 135,   1,   0,   0,
-     73,   1,   0,   0,   7,   0,   0,   0,
+     69,   0,   0,   0, 199,   1,   0,   0,
+    161,   1,   0,   0,   7,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
      99,  97, 112, 110, 112,  47, 105, 110,
     105, 116,  46,  99,  97, 112, 110, 112,
@@ -34,55 +34,63 @@ static const ::capnp::_::AlignedData<95> b_8838c700ba5cba65 = {
     101, 115,  58,  58,  73, 110, 105, 116,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-     24,   0,   0,   0,   3,   0,   5,   0,
+     28,   0,   0,   0,   3,   0,   5,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
     250, 112,  95, 230,  67,  79,   9, 208,
     157, 106, 133, 176, 156, 156, 245, 207,
-    177,   0,   0,   0,  82,   0,   0,   0,
+    209,   0,   0,   0,  82,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-    169,   0,   0,   0,   7,   0,   0,   0,
+    201,   0,   0,   0,   7,   0,   0,   0,
       1,   0,   0,   0,   0,   0,   0,   0,
     154, 122,  43, 241, 211, 255, 234, 209,
     199,  97, 199, 109, 229,  61, 184, 198,
-    157,   0,   0,   0,  74,   0,   0,   0,
+    189,   0,   0,   0,  74,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-    149,   0,   0,   0,   7,   0,   0,   0,
-      5,   0,   0,   0,   0,   0,   0,   0,
+    181,   0,   0,   0,   7,   0,   0,   0,
+      6,   0,   0,   0,   0,   0,   0,   0,
      73, 106, 187, 172,  43, 161, 201, 236,
      16,  28, 234,  72,  11,  61,  11, 180,
-    137,   0,   0,   0, 122,   0,   0,   0,
+    169,   0,   0,   0, 122,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-    129,   0,   0,   0,   7,   0,   0,   0,
+    161,   0,   0,   0,   7,   0,   0,   0,
       2,   0,   0,   0,   0,   0,   0,   0,
      21, 183, 149, 166, 121, 157, 145, 240,
       9, 149,  59, 207, 223,  21,  80, 155,
-    117,   0,   0,   0,  90,   0,   0,   0,
+    149,   0,   0,   0,  90,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-    109,   0,   0,   0,   7,   0,   0,   0,
+    141,   0,   0,   0,   7,   0,   0,   0,
       3,   0,   0,   0,   0,   0,   0,   0,
     170, 131,   3, 191,  59, 199,  29, 241,
     219,  46, 174, 253, 220,  28, 199, 216,
-     97,   0,   0,   0,  66,   0,   0,   0,
+    129,   0,   0,   0,  66,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-     85,   0,   0,   0,   7,   0,   0,   0,
+    117,   0,   0,   0,   7,   0,   0,   0,
       4,   0,   0,   0,   0,   0,   0,   0,
     205, 106,   9, 112,  85,   4, 234, 157,
     131, 243,   1,   8,  36,  59, 183, 240,
-     73,   0,   0,   0,  82,   0,   0,   0,
+    105,   0,   0,   0,  82,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   0,   0,
-     65,   0,   0,   0,   7,   0,   0,   0,
+     97,   0,   0,   0,   7,   0,   0,   0,
+      5,   0,   0,   0,   0,   0,   0,   0,
+     59, 145, 225,  90, 219, 246, 163, 231,
+    192,  25, 237,  85, 126, 132, 230, 230,
+     85,   0,   0,   0, 146,   0,   0,   0,
+     93,   0,   0,   0,  31,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+    121,   0,   0,   0,   7,   0,   0,   0,
      99, 111, 110, 115, 116, 114, 117,  99,
     116,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   1,   0,
@@ -100,6 +108,20 @@ static const ::capnp::_::AlignedData<95> b_8838c700ba5cba65 = {
     109,  97, 107, 101,  67, 104,  97, 105,
     110,   0,   0,   0,   0,   0,   0,   0,
       0,   0,   0,   0,   0,   0,   1,   0,
+    109,  97, 107, 101,  85, 110, 115, 116,
+     97,  98, 108, 101,  67, 104,  97, 105,
+    110,   0,   0,   0,   0,   0,   0,   0,
+      4,   0,   0,   0,   1,   0,   2,   0,
+    185, 219, 244,  99, 143, 136, 148, 181,
+      4,   0,   0,   0,   2,   0,   1,   0,
+     20,   0,   0,   0,   0,   0,   1,   0,
+     12,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      1,   0,   0,   0,  82,   0,   0,   0,
+    109,  97, 107, 101,  67, 104,  97, 105,
+    110,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   1,   0,
       0,   0,   0,   0,   1,   0,   1,   0, }
 };
 ::capnp::word const* const bp_8838c700ba5cba65 = b_8838c700ba5cba65.words;
@@ -113,15 +135,17 @@ static const ::capnp::_::RawSchema* const d_8838c700ba5cba65[] = {
   &s_d0094f43e65f70fa,
   &s_d1eaffd3f12b7a9a,
   &s_d8c71cdcfdae2edb,
+  &s_e6e6847e55ed19c0,
+  &s_e7a3f6db5ae1913b,
   &s_ecc9a12bacbb6a49,
   &s_f0919d79a695b715,
   &s_f0b73b240801f383,
   &s_f11dc73bbf0383aa,
 };
-static const uint16_t m_8838c700ba5cba65[] = {0, 5, 1, 3, 2, 4};
+static const uint16_t m_8838c700ba5cba65[] = {0, 5, 1, 3, 2, 4, 6};
 const ::capnp::_::RawSchema s_8838c700ba5cba65 = {
-  0x8838c700ba5cba65, b_8838c700ba5cba65.words, 95, d_8838c700ba5cba65, m_8838c700ba5cba65,
-  12, 6, nullptr, nullptr, nullptr, { &s_8838c700ba5cba65, nullptr, nullptr, 0, 0, nullptr }, false
+  0x8838c700ba5cba65, b_8838c700ba5cba65.words, 117, d_8838c700ba5cba65, m_8838c700ba5cba65,
+  14, 7, nullptr, nullptr, nullptr, { &s_8838c700ba5cba65, nullptr, nullptr, 0, 0, nullptr }, false
 };
 #endif  // !CAPNP_LITE
 static const ::capnp::_::AlignedData<35> b_d0094f43e65f70fa = {
@@ -663,6 +687,104 @@ const ::capnp::_::RawSchema s_f0b73b240801f383 = {
   1, 1, i_f0b73b240801f383, nullptr, nullptr, { &s_f0b73b240801f383, nullptr, nullptr, 0, 0, nullptr }, true
 };
 #endif  // !CAPNP_LITE
+static const ::capnp::_::AlignedData<35> b_e7a3f6db5ae1913b = {
+  {   0,   0,   0,   0,   6,   0,   6,   0,
+     59, 145, 225,  90, 219, 246, 163, 231,
+     22,   0,   0,   0,   1,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      1,   0,   7,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     21,   0,   0,   0, 122,   1,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     33,   0,   0,   0,  63,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     99,  97, 112, 110, 112,  47, 105, 110,
+    105, 116,  46,  99,  97, 112, 110, 112,
+     58,  73, 110, 105, 116,  46, 109,  97,
+    107, 101,  85, 110, 115, 116,  97,  98,
+    108, 101,  67, 104,  97, 105, 110,  36,
+     80,  97, 114,  97, 109, 115,   0,   0,
+      4,   0,   0,   0,   3,   0,   4,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   1,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     13,   0,   0,   0,  66,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      8,   0,   0,   0,   3,   0,   1,   0,
+     20,   0,   0,   0,   2,   0,   1,   0,
+     99, 111, 110, 116, 101, 120, 116,   0,
+     16,   0,   0,   0,   0,   0,   0,   0,
+    198,  34,  11,  93, 100, 230,  68, 156,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     16,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0, }
+};
+::capnp::word const* const bp_e7a3f6db5ae1913b = b_e7a3f6db5ae1913b.words;
+#if !CAPNP_LITE
+static const ::capnp::_::RawSchema* const d_e7a3f6db5ae1913b[] = {
+  &s_9c44e6645d0b22c6,
+};
+static const uint16_t m_e7a3f6db5ae1913b[] = {0};
+static const uint16_t i_e7a3f6db5ae1913b[] = {0};
+const ::capnp::_::RawSchema s_e7a3f6db5ae1913b = {
+  0xe7a3f6db5ae1913b, b_e7a3f6db5ae1913b.words, 35, d_e7a3f6db5ae1913b, m_e7a3f6db5ae1913b,
+  1, 1, i_e7a3f6db5ae1913b, nullptr, nullptr, { &s_e7a3f6db5ae1913b, nullptr, nullptr, 0, 0, nullptr }, true
+};
+#endif  // !CAPNP_LITE
+static const ::capnp::_::AlignedData<35> b_e6e6847e55ed19c0 = {
+  {   0,   0,   0,   0,   6,   0,   6,   0,
+    192,  25, 237,  85, 126, 132, 230, 230,
+     22,   0,   0,   0,   1,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      1,   0,   7,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     21,   0,   0,   0, 130,   1,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     33,   0,   0,   0,  63,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     99,  97, 112, 110, 112,  47, 105, 110,
+    105, 116,  46,  99,  97, 112, 110, 112,
+     58,  73, 110, 105, 116,  46, 109,  97,
+    107, 101,  85, 110, 115, 116,  97,  98,
+    108, 101,  67, 104,  97, 105, 110,  36,
+     82, 101, 115, 117, 108, 116, 115,   0,
+      4,   0,   0,   0,   3,   0,   4,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   1,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     13,   0,   0,   0,  58,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      8,   0,   0,   0,   3,   0,   1,   0,
+     20,   0,   0,   0,   2,   0,   1,   0,
+    114, 101, 115, 117, 108, 116,   0,   0,
+     17,   0,   0,   0,   0,   0,   0,   0,
+    219, 106, 230,  72, 100,  33,  30, 195,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+     17,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0,
+      0,   0,   0,   0,   0,   0,   0,   0, }
+};
+::capnp::word const* const bp_e6e6847e55ed19c0 = b_e6e6847e55ed19c0.words;
+#if !CAPNP_LITE
+static const ::capnp::_::RawSchema* const d_e6e6847e55ed19c0[] = {
+  &s_c31e216448e66adb,
+};
+static const uint16_t m_e6e6847e55ed19c0[] = {0};
+static const uint16_t i_e6e6847e55ed19c0[] = {0};
+const ::capnp::_::RawSchema s_e6e6847e55ed19c0 = {
+  0xe6e6847e55ed19c0, b_e6e6847e55ed19c0.words, 35, d_e6e6847e55ed19c0, m_e6e6847e55ed19c0,
+  1, 1, i_e6e6847e55ed19c0, nullptr, nullptr, { &s_e6e6847e55ed19c0, nullptr, nullptr, 0, 0, nullptr }, true
+};
+#endif  // !CAPNP_LITE
 }  // namespace schemas
 }  // namespace capnp
 
@@ -733,6 +855,16 @@ Init::Client::makeChainRequest(::kj::Maybe< ::capnp::MessageSize> sizeHint) {
       "capnp/init.capnp:Init", "makeChain",
       0x8838c700ba5cba65ull, 5);
 }
+::capnp::Request< ::ipc::capnp::messages::Init::MakeUnstableChainParams,  ::ipc::capnp::messages::Init::MakeUnstableChainResults>
+Init::Client::makeUnstableChainRequest(::kj::Maybe< ::capnp::MessageSize> sizeHint) {
+  return newCall< ::ipc::capnp::messages::Init::MakeUnstableChainParams,  ::ipc::capnp::messages::Init::MakeUnstableChainResults>(
+      0x8838c700ba5cba65ull, 6, sizeHint, {false});
+}
+::kj::Promise<void> Init::Server::makeUnstableChain(MakeUnstableChainContext) {
+  return ::capnp::Capability::Server::internalUnimplemented(
+      "capnp/init.capnp:Init", "makeUnstableChain",
+      0x8838c700ba5cba65ull, 6);
+}
 ::capnp::Capability::Server::DispatchCallResult Init::Server::dispatchCall(
     uint64_t interfaceId, uint16_t methodId,
     ::capnp::CallContext< ::capnp::AnyPointer, ::capnp::AnyPointer> context) {
@@ -786,6 +918,13 @@ Init::Client::makeChainRequest(::kj::Maybe< ::capnp::MessageSize> sizeHint) {
       return {
         makeChain(::capnp::Capability::Server::internalGetTypedContext<
              ::ipc::capnp::messages::Init::MakeChainParams,  ::ipc::capnp::messages::Init::MakeChainResults>(context)),
+        false,
+        false
+      };
+    case 6:
+      return {
+        makeUnstableChain(::capnp::Capability::Server::internalGetTypedContext<
+             ::ipc::capnp::messages::Init::MakeUnstableChainParams,  ::ipc::capnp::messages::Init::MakeUnstableChainResults>(context)),
         false,
         false
       };
@@ -947,6 +1086,30 @@ constexpr uint16_t Init::MakeChainResults::_capnpPrivate::pointerCount;
 #if CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
 constexpr ::capnp::Kind Init::MakeChainResults::_capnpPrivate::kind;
 constexpr ::capnp::_::RawSchema const* Init::MakeChainResults::_capnpPrivate::schema;
+#endif  // !CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+#endif  // !CAPNP_LITE
+
+// Init::MakeUnstableChainParams
+#if CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+constexpr uint16_t Init::MakeUnstableChainParams::_capnpPrivate::dataWordSize;
+constexpr uint16_t Init::MakeUnstableChainParams::_capnpPrivate::pointerCount;
+#endif  // !CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+#if !CAPNP_LITE
+#if CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+constexpr ::capnp::Kind Init::MakeUnstableChainParams::_capnpPrivate::kind;
+constexpr ::capnp::_::RawSchema const* Init::MakeUnstableChainParams::_capnpPrivate::schema;
+#endif  // !CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+#endif  // !CAPNP_LITE
+
+// Init::MakeUnstableChainResults
+#if CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+constexpr uint16_t Init::MakeUnstableChainResults::_capnpPrivate::dataWordSize;
+constexpr uint16_t Init::MakeUnstableChainResults::_capnpPrivate::pointerCount;
+#endif  // !CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+#if !CAPNP_LITE
+#if CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
+constexpr ::capnp::Kind Init::MakeUnstableChainResults::_capnpPrivate::kind;
+constexpr ::capnp::_::RawSchema const* Init::MakeUnstableChainResults::_capnpPrivate::schema;
 #endif  // !CAPNP_NEED_REDUNDANT_CONSTEXPR_DECL
 #endif  // !CAPNP_LITE
 

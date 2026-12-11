@@ -8,12 +8,10 @@
 #include <mp/proxy-types.h>
 
 namespace mp {
-ProxyClient<ipc::capnp::messages::Chain>::~ProxyClient() { clientDestroy(*this);  }
-ProxyServer<ipc::capnp::messages::Chain>::~ProxyServer() { serverDestroy(*this); }
+ProxyClient<ipc::capnp::messages::UnstableChain>::~ProxyClient() { clientDestroy(*this);  }
+ProxyServer<ipc::capnp::messages::UnstableChain>::~ProxyServer() { serverDestroy(*this); }
 ProxyClient<ipc::capnp::messages::ChainNotifications>::~ProxyClient() { clientDestroy(*this);  }
 ProxyServer<ipc::capnp::messages::ChainNotifications>::~ProxyServer() { serverDestroy(*this); }
-ProxyClient<ipc::capnp::messages::ChainClient>::~ProxyClient() { clientDestroy(*this);  }
-ProxyServer<ipc::capnp::messages::ChainClient>::~ProxyServer() { serverDestroy(*this); }
 ProxyClient<ipc::capnp::messages::ActorCallback>::~ProxyClient() { clientDestroy(*this);  }
 ProxyServer<ipc::capnp::messages::ActorCallback>::~ProxyServer() { serverDestroy(*this); }
 ProxyClient<ipc::capnp::messages::SettingsUpdateCallback>::~ProxyClient() { clientDestroy(*this);  }

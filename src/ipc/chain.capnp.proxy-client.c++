@@ -22,242 +22,242 @@
 // IWYU pragma: end_keep
 
 namespace mp {
-ProxyClient<ipc::capnp::messages::Chain>::M0::Result ProxyClient<ipc::capnp::messages::Chain>::destroy(Super& super) {
-    clientInvoke(super, &ipc::capnp::messages::Chain::Client::destroyRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
+ProxyClient<ipc::capnp::messages::UnstableChain>::M0::Result ProxyClient<ipc::capnp::messages::UnstableChain>::destroy(Super& super) {
+    clientInvoke(super, &ipc::capnp::messages::UnstableChain::Client::destroyRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
 }
-ProxyClient<ipc::capnp::messages::Chain>::M1::Result ProxyClient<ipc::capnp::messages::Chain>::getHeight() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M1::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findBlock(M1::Param<0> hash,M1::Param<1> block) {
     typename M1::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findBlockRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Hash, FIELD_IN | FIELD_BOXED>>(M1::Fwd<0>(hash)), MakeClientParam<Accessor<chain_fields::Block, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M1::Fwd<1>(block)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M2::Result ProxyClient<ipc::capnp::messages::Chain>::getBlockHash(M2::Param<0> height) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M2::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findFirstBlockWithTimeAndHeight(M2::Param<0> minTime,M2::Param<1> minHeight,M2::Param<2> block) {
     typename M2::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getBlockHashRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Height, FIELD_IN>>(M2::Fwd<0>(height)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findFirstBlockWithTimeAndHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::MinTime, FIELD_IN>>(M2::Fwd<0>(minTime)), MakeClientParam<Accessor<chain_fields::MinHeight, FIELD_IN>>(M2::Fwd<1>(minHeight)), MakeClientParam<Accessor<chain_fields::Block, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M2::Fwd<2>(block)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M3::Result ProxyClient<ipc::capnp::messages::Chain>::haveBlockOnDisk(M3::Param<0> height) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M3::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findAncestorByHeight(M3::Param<0> blockHash,M3::Param<1> ancestorHeight,M3::Param<2> ancestor) {
     typename M3::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::haveBlockOnDiskRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Height, FIELD_IN>>(M3::Fwd<0>(height)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findAncestorByHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M3::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::AncestorHeight, FIELD_IN>>(M3::Fwd<1>(ancestorHeight)), MakeClientParam<Accessor<chain_fields::Ancestor, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M3::Fwd<2>(ancestor)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M4::Result ProxyClient<ipc::capnp::messages::Chain>::findLocatorFork(M4::Param<0> locator) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M4::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findAncestorByHash(M4::Param<0> blockHash,M4::Param<1> ancestorHash,M4::Param<2> ancestor) {
     typename M4::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findLocatorForkRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Locator, FIELD_IN | FIELD_BOXED>>(M4::Fwd<0>(locator)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findAncestorByHashRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M4::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::AncestorHash, FIELD_IN | FIELD_BOXED>>(M4::Fwd<1>(ancestorHash)), MakeClientParam<Accessor<chain_fields::Ancestor, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M4::Fwd<2>(ancestor)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M5::Result ProxyClient<ipc::capnp::messages::Chain>::hasBlockFilterIndex(M5::Param<0> filterType) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M5::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findCommonAncestor(M5::Param<0> blockHash1,M5::Param<1> blockHash2,M5::Param<2> ancestor,M5::Param<3> block1,M5::Param<4> block2) {
     typename M5::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::hasBlockFilterIndexRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::FilterType, FIELD_IN>>(M5::Fwd<0>(filterType)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findCommonAncestorRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash1, FIELD_IN | FIELD_BOXED>>(M5::Fwd<0>(blockHash1)), MakeClientParam<Accessor<chain_fields::BlockHash2, FIELD_IN | FIELD_BOXED>>(M5::Fwd<1>(blockHash2)), MakeClientParam<Accessor<chain_fields::Ancestor, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M5::Fwd<2>(ancestor)), MakeClientParam<Accessor<chain_fields::Block1, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M5::Fwd<3>(block1)), MakeClientParam<Accessor<chain_fields::Block2, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M5::Fwd<4>(block2)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M6::Result ProxyClient<ipc::capnp::messages::Chain>::blockFilterMatchesAny(M6::Param<0> filterType,M6::Param<1> blockHash,M6::Param<2> filterSet) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M6::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getHeight() {
     typename M6::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::blockFilterMatchesAnyRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::FilterType, FIELD_IN>>(M6::Fwd<0>(filterType)), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M6::Fwd<1>(blockHash)), MakeClientParam<Accessor<chain_fields::FilterSet, FIELD_IN | FIELD_BOXED>>(M6::Fwd<2>(filterSet)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M7::Result ProxyClient<ipc::capnp::messages::Chain>::findBlock(M7::Param<0> hash,M7::Param<1> block) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M7::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getBlockHash(M7::Param<0> height) {
     typename M7::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findBlockRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Hash, FIELD_IN | FIELD_BOXED>>(M7::Fwd<0>(hash)), MakeClientParam<Accessor<chain_fields::Block, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M7::Fwd<1>(block)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getBlockHashRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Height, FIELD_IN>>(M7::Fwd<0>(height)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M8::Result ProxyClient<ipc::capnp::messages::Chain>::findFirstBlockWithTimeAndHeight(M8::Param<0> minTime,M8::Param<1> minHeight,M8::Param<2> block) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M8::Result ProxyClient<ipc::capnp::messages::UnstableChain>::haveBlockOnDisk(M8::Param<0> height) {
     typename M8::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findFirstBlockWithTimeAndHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::MinTime, FIELD_IN>>(M8::Fwd<0>(minTime)), MakeClientParam<Accessor<chain_fields::MinHeight, FIELD_IN>>(M8::Fwd<1>(minHeight)), MakeClientParam<Accessor<chain_fields::Block, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M8::Fwd<2>(block)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::haveBlockOnDiskRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Height, FIELD_IN>>(M8::Fwd<0>(height)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M9::Result ProxyClient<ipc::capnp::messages::Chain>::findAncestorByHeight(M9::Param<0> blockHash,M9::Param<1> ancestorHeight,M9::Param<2> ancestor) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M9::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findLocatorFork(M9::Param<0> locator) {
     typename M9::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findAncestorByHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M9::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::AncestorHeight, FIELD_IN>>(M9::Fwd<1>(ancestorHeight)), MakeClientParam<Accessor<chain_fields::Ancestor, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M9::Fwd<2>(ancestor)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findLocatorForkRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Locator, FIELD_IN | FIELD_BOXED>>(M9::Fwd<0>(locator)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M10::Result ProxyClient<ipc::capnp::messages::Chain>::findAncestorByHash(M10::Param<0> blockHash,M10::Param<1> ancestorHash,M10::Param<2> ancestor) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M10::Result ProxyClient<ipc::capnp::messages::UnstableChain>::hasBlockFilterIndex(M10::Param<0> filterType) {
     typename M10::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findAncestorByHashRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M10::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::AncestorHash, FIELD_IN | FIELD_BOXED>>(M10::Fwd<1>(ancestorHash)), MakeClientParam<Accessor<chain_fields::Ancestor, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M10::Fwd<2>(ancestor)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::hasBlockFilterIndexRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::FilterType, FIELD_IN>>(M10::Fwd<0>(filterType)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M11::Result ProxyClient<ipc::capnp::messages::Chain>::findCommonAncestor(M11::Param<0> blockHash1,M11::Param<1> blockHash2,M11::Param<2> ancestor,M11::Param<3> block1,M11::Param<4> block2) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M11::Result ProxyClient<ipc::capnp::messages::UnstableChain>::blockFilterMatchesAny(M11::Param<0> filterType,M11::Param<1> blockHash,M11::Param<2> filterSet) {
     typename M11::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findCommonAncestorRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash1, FIELD_IN | FIELD_BOXED>>(M11::Fwd<0>(blockHash1)), MakeClientParam<Accessor<chain_fields::BlockHash2, FIELD_IN | FIELD_BOXED>>(M11::Fwd<1>(blockHash2)), MakeClientParam<Accessor<chain_fields::Ancestor, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M11::Fwd<2>(ancestor)), MakeClientParam<Accessor<chain_fields::Block1, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M11::Fwd<3>(block1)), MakeClientParam<Accessor<chain_fields::Block2, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M11::Fwd<4>(block2)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::blockFilterMatchesAnyRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::FilterType, FIELD_IN>>(M11::Fwd<0>(filterType)), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M11::Fwd<1>(blockHash)), MakeClientParam<Accessor<chain_fields::FilterSet, FIELD_IN | FIELD_BOXED>>(M11::Fwd<2>(filterSet)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M12::Result ProxyClient<ipc::capnp::messages::Chain>::findCoins(M12::Param<0> coins) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::findCoinsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Coins, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M12::Fwd<0>(coins)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M12::Result ProxyClient<ipc::capnp::messages::UnstableChain>::findCoins(M12::Param<0> coins) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::findCoinsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Coins, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M12::Fwd<0>(coins)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M13::Result ProxyClient<ipc::capnp::messages::Chain>::guessVerificationProgress(M13::Param<0> blockHash) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M13::Result ProxyClient<ipc::capnp::messages::UnstableChain>::guessVerificationProgress(M13::Param<0> blockHash) {
     typename M13::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::guessVerificationProgressRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M13::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::guessVerificationProgressRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M13::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M14::Result ProxyClient<ipc::capnp::messages::Chain>::hasBlocks(M14::Param<0> blockHash,M14::Param<1> minHeight,M14::Param<2> maxHeight) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M14::Result ProxyClient<ipc::capnp::messages::UnstableChain>::hasBlocks(M14::Param<0> blockHash,M14::Param<1> minHeight,M14::Param<2> maxHeight) {
     typename M14::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::hasBlocksRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M14::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::MinHeight, FIELD_IN>>(M14::Fwd<1>(minHeight)), MakeClientParam<Accessor<chain_fields::MaxHeight, FIELD_IN | FIELD_OPTIONAL>>(M14::Fwd<2>(maxHeight)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::hasBlocksRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::BlockHash, FIELD_IN | FIELD_BOXED>>(M14::Fwd<0>(blockHash)), MakeClientParam<Accessor<chain_fields::MinHeight, FIELD_IN>>(M14::Fwd<1>(minHeight)), MakeClientParam<Accessor<chain_fields::MaxHeight, FIELD_IN | FIELD_OPTIONAL>>(M14::Fwd<2>(maxHeight)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M15::Result ProxyClient<ipc::capnp::messages::Chain>::isRBFOptIn(M15::Param<0> tx) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M15::Result ProxyClient<ipc::capnp::messages::UnstableChain>::isRBFOptIn(M15::Param<0> tx) {
     typename M15::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::isRBFOptInRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Tx, FIELD_IN | FIELD_BOXED>>(M15::Fwd<0>(tx)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::isRBFOptInRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Tx, FIELD_IN | FIELD_BOXED>>(M15::Fwd<0>(tx)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M16::Result ProxyClient<ipc::capnp::messages::Chain>::isInMempool(M16::Param<0> txid) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M16::Result ProxyClient<ipc::capnp::messages::UnstableChain>::isInMempool(M16::Param<0> txid) {
     typename M16::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::isInMempoolRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Txid, FIELD_IN | FIELD_BOXED>>(M16::Fwd<0>(txid)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::isInMempoolRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Txid, FIELD_IN | FIELD_BOXED>>(M16::Fwd<0>(txid)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M17::Result ProxyClient<ipc::capnp::messages::Chain>::hasDescendantsInMempool(M17::Param<0> txid) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M17::Result ProxyClient<ipc::capnp::messages::UnstableChain>::hasDescendantsInMempool(M17::Param<0> txid) {
     typename M17::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::hasDescendantsInMempoolRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Txid, FIELD_IN | FIELD_BOXED>>(M17::Fwd<0>(txid)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::hasDescendantsInMempoolRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Txid, FIELD_IN | FIELD_BOXED>>(M17::Fwd<0>(txid)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M18::Result ProxyClient<ipc::capnp::messages::Chain>::broadcastTransaction(M18::Param<0> tx,M18::Param<1> maxTxFee,M18::Param<2> broadcastMethod,M18::Param<3> error) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M18::Result ProxyClient<ipc::capnp::messages::UnstableChain>::broadcastTransaction(M18::Param<0> tx,M18::Param<1> maxTxFee,M18::Param<2> maxTxFeeRate,M18::Param<3> broadcastMethod,M18::Param<4> error) {
     typename M18::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::broadcastTransactionRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Tx, FIELD_IN | FIELD_BOXED>>(M18::Fwd<0>(tx)), MakeClientParam<Accessor<chain_fields::MaxTxFee, FIELD_IN>>(M18::Fwd<1>(maxTxFee)), MakeClientParam<Accessor<chain_fields::BroadcastMethod, FIELD_IN>>(M18::Fwd<2>(broadcastMethod)), MakeClientParam<Accessor<chain_fields::Error, FIELD_OUT | FIELD_BOXED>>(M18::Fwd<3>(error)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::broadcastTransactionRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Tx, FIELD_IN | FIELD_BOXED>>(M18::Fwd<0>(tx)), MakeClientParam<Accessor<chain_fields::MaxTxFee, FIELD_IN>>(M18::Fwd<1>(maxTxFee)), MakeClientParam<Accessor<chain_fields::MaxTxFeeRate, FIELD_IN | FIELD_BOXED>>(M18::Fwd<2>(maxTxFeeRate)), MakeClientParam<Accessor<chain_fields::BroadcastMethod, FIELD_IN>>(M18::Fwd<3>(broadcastMethod)), MakeClientParam<Accessor<chain_fields::Error, FIELD_OUT | FIELD_BOXED>>(M18::Fwd<4>(error)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M19::Result ProxyClient<ipc::capnp::messages::Chain>::getTransactionAncestry(M19::Param<0> txid,M19::Param<1> ancestors,M19::Param<2> descendants,M19::Param<3> ancestorsize,M19::Param<4> ancestorfees) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getTransactionAncestryRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Txid, FIELD_IN | FIELD_BOXED>>(M19::Fwd<0>(txid)), MakeClientParam<Accessor<chain_fields::Ancestors, FIELD_OUT>>(M19::Fwd<1>(ancestors)), MakeClientParam<Accessor<chain_fields::Descendants, FIELD_OUT>>(M19::Fwd<2>(descendants)), MakeClientParam<Accessor<chain_fields::Ancestorsize, FIELD_OUT>>(M19::Fwd<3>(ancestorsize)), MakeClientParam<Accessor<chain_fields::Ancestorfees, FIELD_OUT>>(M19::Fwd<4>(ancestorfees)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M19::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getTransactionAncestry(M19::Param<0> txid,M19::Param<1> ancestors,M19::Param<2> clusterCount,M19::Param<3> ancestorsize,M19::Param<4> ancestorfees) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getTransactionAncestryRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Txid, FIELD_IN | FIELD_BOXED>>(M19::Fwd<0>(txid)), MakeClientParam<Accessor<chain_fields::Ancestors, FIELD_OUT>>(M19::Fwd<1>(ancestors)), MakeClientParam<Accessor<chain_fields::ClusterCount, FIELD_OUT>>(M19::Fwd<2>(clusterCount)), MakeClientParam<Accessor<chain_fields::Ancestorsize, FIELD_OUT>>(M19::Fwd<3>(ancestorsize)), MakeClientParam<Accessor<chain_fields::Ancestorfees, FIELD_OUT>>(M19::Fwd<4>(ancestorfees)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M20::Result ProxyClient<ipc::capnp::messages::Chain>::calculateIndividualBumpFees(M20::Param<0> outpoints,M20::Param<1> targetFeerate) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M20::Result ProxyClient<ipc::capnp::messages::UnstableChain>::calculateIndividualBumpFees(M20::Param<0> outpoints,M20::Param<1> targetFeerate) {
     typename M20::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::calculateIndividualBumpFeesRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Outpoints, FIELD_IN | FIELD_BOXED>>(M20::Fwd<0>(outpoints)), MakeClientParam<Accessor<chain_fields::TargetFeerate, FIELD_IN | FIELD_BOXED>>(M20::Fwd<1>(targetFeerate)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::calculateIndividualBumpFeesRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Outpoints, FIELD_IN | FIELD_BOXED>>(M20::Fwd<0>(outpoints)), MakeClientParam<Accessor<chain_fields::TargetFeerate, FIELD_IN | FIELD_BOXED>>(M20::Fwd<1>(targetFeerate)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M21::Result ProxyClient<ipc::capnp::messages::Chain>::calculateCombinedBumpFee(M21::Param<0> outpoints,M21::Param<1> targetFeerate) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M21::Result ProxyClient<ipc::capnp::messages::UnstableChain>::calculateCombinedBumpFee(M21::Param<0> outpoints,M21::Param<1> targetFeerate) {
     typename M21::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::calculateCombinedBumpFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Outpoints, FIELD_IN | FIELD_BOXED>>(M21::Fwd<0>(outpoints)), MakeClientParam<Accessor<chain_fields::TargetFeerate, FIELD_IN | FIELD_BOXED>>(M21::Fwd<1>(targetFeerate)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::calculateCombinedBumpFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Outpoints, FIELD_IN | FIELD_BOXED>>(M21::Fwd<0>(outpoints)), MakeClientParam<Accessor<chain_fields::TargetFeerate, FIELD_IN | FIELD_BOXED>>(M21::Fwd<1>(targetFeerate)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M22::Result ProxyClient<ipc::capnp::messages::Chain>::getPackageLimits(M22::Param<0> ancestors,M22::Param<1> descendants) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getPackageLimitsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Ancestors, FIELD_OUT>>(M22::Fwd<0>(ancestors)), MakeClientParam<Accessor<chain_fields::Descendants, FIELD_OUT>>(M22::Fwd<1>(descendants)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M22::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getPackageLimits(M22::Param<0> ancestors,M22::Param<1> descendants) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getPackageLimitsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Ancestors, FIELD_OUT>>(M22::Fwd<0>(ancestors)), MakeClientParam<Accessor<chain_fields::Descendants, FIELD_OUT>>(M22::Fwd<1>(descendants)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M23::Result ProxyClient<ipc::capnp::messages::Chain>::checkChainLimits(M23::Param<0> tx) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M23::Result ProxyClient<ipc::capnp::messages::UnstableChain>::checkChainLimits(M23::Param<0> tx) {
     typename M23::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::checkChainLimitsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Tx, FIELD_IN | FIELD_BOXED>>(M23::Fwd<0>(tx)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::checkChainLimitsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Tx, FIELD_IN | FIELD_BOXED>>(M23::Fwd<0>(tx)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M24::Result ProxyClient<ipc::capnp::messages::Chain>::getFeeRateEstimate(M24::Param<0> numBlocks,M24::Param<1> conservative) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M24::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getFeeRateEstimate(M24::Param<0> numBlocks,M24::Param<1> conservative) {
     typename M24::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getFeeRateEstimateRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::NumBlocks, FIELD_IN>>(M24::Fwd<0>(numBlocks)), MakeClientParam<Accessor<chain_fields::Conservative, FIELD_IN>>(M24::Fwd<1>(conservative)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getFeeRateEstimateRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::NumBlocks, FIELD_IN>>(M24::Fwd<0>(numBlocks)), MakeClientParam<Accessor<chain_fields::Conservative, FIELD_IN>>(M24::Fwd<1>(conservative)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M25::Result ProxyClient<ipc::capnp::messages::Chain>::maximumFeeEstimationTargetBlocks() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M25::Result ProxyClient<ipc::capnp::messages::UnstableChain>::maximumFeeEstimationTargetBlocks() {
     typename M25::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::maximumFeeEstimationTargetBlocksRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::maximumFeeEstimationTargetBlocksRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M26::Result ProxyClient<ipc::capnp::messages::Chain>::mempoolMinFee() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M26::Result ProxyClient<ipc::capnp::messages::UnstableChain>::mempoolMinFee() {
     typename M26::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::mempoolMinFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::mempoolMinFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M27::Result ProxyClient<ipc::capnp::messages::Chain>::relayMinFee() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M27::Result ProxyClient<ipc::capnp::messages::UnstableChain>::relayMinFee() {
     typename M27::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::relayMinFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::relayMinFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M28::Result ProxyClient<ipc::capnp::messages::Chain>::relayIncrementalFee() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M28::Result ProxyClient<ipc::capnp::messages::UnstableChain>::relayIncrementalFee() {
     typename M28::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::relayIncrementalFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::relayIncrementalFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M29::Result ProxyClient<ipc::capnp::messages::Chain>::relayDustFee() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M29::Result ProxyClient<ipc::capnp::messages::UnstableChain>::relayDustFee() {
     typename M29::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::relayDustFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::relayDustFeeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M30::Result ProxyClient<ipc::capnp::messages::Chain>::havePruned() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M30::Result ProxyClient<ipc::capnp::messages::UnstableChain>::havePruned() {
     typename M30::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::havePrunedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::havePrunedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M31::Result ProxyClient<ipc::capnp::messages::Chain>::getPruneHeight() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M31::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getPruneHeight() {
     typename M31::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getPruneHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getPruneHeightRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_OPTIONAL>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M32::Result ProxyClient<ipc::capnp::messages::Chain>::isReadyToBroadcast() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M32::Result ProxyClient<ipc::capnp::messages::UnstableChain>::isReadyToBroadcast() {
     typename M32::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::isReadyToBroadcastRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::isReadyToBroadcastRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M33::Result ProxyClient<ipc::capnp::messages::Chain>::isInitialBlockDownload() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M33::Result ProxyClient<ipc::capnp::messages::UnstableChain>::isInitialBlockDownload() {
     typename M33::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::isInitialBlockDownloadRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::isInitialBlockDownloadRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M34::Result ProxyClient<ipc::capnp::messages::Chain>::shutdownRequested() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M34::Result ProxyClient<ipc::capnp::messages::UnstableChain>::shutdownRequested() {
     typename M34::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::shutdownRequestedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::shutdownRequestedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M35::Result ProxyClient<ipc::capnp::messages::Chain>::initMessage(M35::Param<0> message) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::initMessageRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Message, FIELD_IN | FIELD_BOXED>>(M35::Fwd<0>(message)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M35::Result ProxyClient<ipc::capnp::messages::UnstableChain>::initMessage(M35::Param<0> message) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::initMessageRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Message, FIELD_IN | FIELD_BOXED>>(M35::Fwd<0>(message)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M36::Result ProxyClient<ipc::capnp::messages::Chain>::initWarning(M36::Param<0> message) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::initWarningRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Message, FIELD_IN | FIELD_BOXED>>(M36::Fwd<0>(message)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M36::Result ProxyClient<ipc::capnp::messages::UnstableChain>::initWarning(M36::Param<0> message) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::initWarningRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Message, FIELD_IN | FIELD_BOXED>>(M36::Fwd<0>(message)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M37::Result ProxyClient<ipc::capnp::messages::Chain>::initError(M37::Param<0> message) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::initErrorRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Message, FIELD_IN | FIELD_BOXED>>(M37::Fwd<0>(message)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M37::Result ProxyClient<ipc::capnp::messages::UnstableChain>::initError(M37::Param<0> message) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::initErrorRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Message, FIELD_IN | FIELD_BOXED>>(M37::Fwd<0>(message)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M38::Result ProxyClient<ipc::capnp::messages::Chain>::showProgress(M38::Param<0> title,M38::Param<1> progress,M38::Param<2> resumePossible) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::showProgressRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Title, FIELD_IN | FIELD_BOXED>>(M38::Fwd<0>(title)), MakeClientParam<Accessor<chain_fields::Progress, FIELD_IN>>(M38::Fwd<1>(progress)), MakeClientParam<Accessor<chain_fields::ResumePossible, FIELD_IN>>(M38::Fwd<2>(resumePossible)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M38::Result ProxyClient<ipc::capnp::messages::UnstableChain>::showProgress(M38::Param<0> title,M38::Param<1> progress,M38::Param<2> resumePossible) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::showProgressRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Title, FIELD_IN | FIELD_BOXED>>(M38::Fwd<0>(title)), MakeClientParam<Accessor<chain_fields::Progress, FIELD_IN>>(M38::Fwd<1>(progress)), MakeClientParam<Accessor<chain_fields::ResumePossible, FIELD_IN>>(M38::Fwd<2>(resumePossible)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M39::Result ProxyClient<ipc::capnp::messages::Chain>::handleNotifications(M39::Param<0> notifications) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M39::Result ProxyClient<ipc::capnp::messages::UnstableChain>::handleNotifications(M39::Param<0> notifications) {
     typename M39::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::handleNotificationsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Notifications, FIELD_IN | FIELD_BOXED>>(M39::Fwd<0>(notifications)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::handleNotificationsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Notifications, FIELD_IN | FIELD_BOXED>>(M39::Fwd<0>(notifications)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M40::Result ProxyClient<ipc::capnp::messages::Chain>::waitForNotificationsIfTipChanged(M40::Param<0> oldTip) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::waitForNotificationsIfTipChangedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::OldTip, FIELD_IN | FIELD_BOXED>>(M40::Fwd<0>(oldTip)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M40::Result ProxyClient<ipc::capnp::messages::UnstableChain>::waitForNotificationsIfTipChanged(M40::Param<0> oldTip) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::waitForNotificationsIfTipChangedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::OldTip, FIELD_IN | FIELD_BOXED>>(M40::Fwd<0>(oldTip)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M41::Result ProxyClient<ipc::capnp::messages::Chain>::waitForNotifications() {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::waitForNotificationsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
+ProxyClient<ipc::capnp::messages::UnstableChain>::M41::Result ProxyClient<ipc::capnp::messages::UnstableChain>::waitForNotifications() {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::waitForNotificationsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
 }
-ProxyClient<ipc::capnp::messages::Chain>::M42::Result ProxyClient<ipc::capnp::messages::Chain>::handleRpc(M42::Param<0> command) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M42::Result ProxyClient<ipc::capnp::messages::UnstableChain>::handleRpc(M42::Param<0> command) {
     typename M42::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::handleRpcRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Command, FIELD_IN | FIELD_BOXED>>(M42::Fwd<0>(command)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::handleRpcRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Command, FIELD_IN | FIELD_BOXED>>(M42::Fwd<0>(command)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M43::Result ProxyClient<ipc::capnp::messages::Chain>::rpcEnableDeprecated(M43::Param<0> method) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M43::Result ProxyClient<ipc::capnp::messages::UnstableChain>::rpcEnableDeprecated(M43::Param<0> method) {
     typename M43::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::rpcEnableDeprecatedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Method, FIELD_IN | FIELD_BOXED>>(M43::Fwd<0>(method)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::rpcEnableDeprecatedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Method, FIELD_IN | FIELD_BOXED>>(M43::Fwd<0>(method)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M44::Result ProxyClient<ipc::capnp::messages::Chain>::getSetting(M44::Param<0> name) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M44::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getSetting(M44::Param<0> name) {
     typename M44::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M44::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M44::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M45::Result ProxyClient<ipc::capnp::messages::Chain>::getSettingsList(M45::Param<0> name) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M45::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getSettingsList(M45::Param<0> name) {
     typename M45::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getSettingsListRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M45::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getSettingsListRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M45::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M46::Result ProxyClient<ipc::capnp::messages::Chain>::getRwSetting(M46::Param<0> name) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M46::Result ProxyClient<ipc::capnp::messages::UnstableChain>::getRwSetting(M46::Param<0> name) {
     typename M46::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::getRwSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M46::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::getRwSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M46::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M47::Result ProxyClient<ipc::capnp::messages::Chain>::updateRwSetting(M47::Param<0> name,M47::Param<1> update) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M47::Result ProxyClient<ipc::capnp::messages::UnstableChain>::updateRwSetting(M47::Param<0> name,M47::Param<1> update) {
     typename M47::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::updateRwSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M47::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Update, FIELD_IN | FIELD_BOXED>>(M47::Fwd<1>(update)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::updateRwSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M47::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Update, FIELD_IN | FIELD_BOXED>>(M47::Fwd<1>(update)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M48::Result ProxyClient<ipc::capnp::messages::Chain>::overwriteRwSetting(M48::Param<0> name,M48::Param<1> value,M48::Param<2> action) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M48::Result ProxyClient<ipc::capnp::messages::UnstableChain>::overwriteRwSetting(M48::Param<0> name,M48::Param<1> value,M48::Param<2> action) {
     typename M48::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::overwriteRwSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M48::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Value, FIELD_IN | FIELD_BOXED>>(M48::Fwd<1>(value)), MakeClientParam<Accessor<chain_fields::Action, FIELD_IN>>(M48::Fwd<2>(action)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::overwriteRwSettingRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M48::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Value, FIELD_IN | FIELD_BOXED>>(M48::Fwd<1>(value)), MakeClientParam<Accessor<chain_fields::Action, FIELD_IN>>(M48::Fwd<2>(action)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M49::Result ProxyClient<ipc::capnp::messages::Chain>::deleteRwSettings(M49::Param<0> name,M49::Param<1> action) {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M49::Result ProxyClient<ipc::capnp::messages::UnstableChain>::deleteRwSettings(M49::Param<0> name,M49::Param<1> action) {
     typename M49::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::deleteRwSettingsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M49::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Action, FIELD_IN>>(M49::Fwd<1>(action)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::deleteRwSettingsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Name, FIELD_IN | FIELD_BOXED>>(M49::Fwd<0>(name)), MakeClientParam<Accessor<chain_fields::Action, FIELD_IN>>(M49::Fwd<1>(action)), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
-ProxyClient<ipc::capnp::messages::Chain>::M50::Result ProxyClient<ipc::capnp::messages::Chain>::requestMempoolTransactions(M50::Param<0> notifications) {
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::requestMempoolTransactionsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Notifications, FIELD_IN | FIELD_BOXED>>(M50::Fwd<0>(notifications)));
+ProxyClient<ipc::capnp::messages::UnstableChain>::M50::Result ProxyClient<ipc::capnp::messages::UnstableChain>::requestMempoolTransactions(M50::Param<0> notifications) {
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::requestMempoolTransactionsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Notifications, FIELD_IN | FIELD_BOXED>>(M50::Fwd<0>(notifications)));
 }
-ProxyClient<ipc::capnp::messages::Chain>::M51::Result ProxyClient<ipc::capnp::messages::Chain>::hasAssumedValidChain() {
+ProxyClient<ipc::capnp::messages::UnstableChain>::M51::Result ProxyClient<ipc::capnp::messages::UnstableChain>::hasAssumedValidChain() {
     typename M51::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::Chain::Client::hasAssumedValidChainRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
+    clientInvoke(*this, &ipc::capnp::messages::UnstableChain::Client::hasAssumedValidChainRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
     return result;
 }
 ProxyClient<ipc::capnp::messages::ChainNotifications>::M0::Result ProxyClient<ipc::capnp::messages::ChainNotifications>::destroy(Super& super) {
@@ -281,34 +281,6 @@ ProxyClient<ipc::capnp::messages::ChainNotifications>::M5::Result ProxyClient<ip
 ProxyClient<ipc::capnp::messages::ChainNotifications>::M6::Result ProxyClient<ipc::capnp::messages::ChainNotifications>::chainStateFlushed(M6::Param<0> role,M6::Param<1> locator) {
     clientInvoke(*this, &ipc::capnp::messages::ChainNotifications::Client::chainStateFlushedRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Role, FIELD_IN | FIELD_BOXED>>(M6::Fwd<0>(role)), MakeClientParam<Accessor<chain_fields::Locator, FIELD_IN | FIELD_BOXED>>(M6::Fwd<1>(locator)));
 }
-ProxyClient<ipc::capnp::messages::ChainClient>::M0::Result ProxyClient<ipc::capnp::messages::ChainClient>::destroy(Super& super) {
-    clientInvoke(super, &ipc::capnp::messages::ChainClient::Client::destroyRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M1::Result ProxyClient<ipc::capnp::messages::ChainClient>::registerRpcs() {
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::registerRpcsRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M2::Result ProxyClient<ipc::capnp::messages::ChainClient>::verify() {
-    typename M2::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::verifyRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
-    return result;
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M3::Result ProxyClient<ipc::capnp::messages::ChainClient>::load() {
-    typename M3::Result result;
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::loadRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
-    return result;
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M4::Result ProxyClient<ipc::capnp::messages::ChainClient>::start(M4::Param<0> scheduler) {
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::startRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Scheduler, FIELD_IN>>(M4::Fwd<0>(scheduler)));
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M5::Result ProxyClient<ipc::capnp::messages::ChainClient>::stop() {
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::stopRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>());
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M6::Result ProxyClient<ipc::capnp::messages::ChainClient>::setMockTime(M6::Param<0> time) {
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::setMockTimeRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Time, FIELD_IN>>(M6::Fwd<0>(time)));
-}
-ProxyClient<ipc::capnp::messages::ChainClient>::M7::Result ProxyClient<ipc::capnp::messages::ChainClient>::schedulerMockForward(M7::Param<0> deltaSeconds) {
-    clientInvoke(*this, &ipc::capnp::messages::ChainClient::Client::schedulerMockForwardRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::DeltaSeconds, FIELD_IN>>(M7::Fwd<0>(deltaSeconds)));
-}
 ProxyClient<ipc::capnp::messages::ActorCallback>::M0::Result ProxyClient<ipc::capnp::messages::ActorCallback>::call(M0::Param<0> request,M0::Param<1> response,M0::Param<2> lastCallback) {
     typename M0::Result result;
     clientInvoke(*this, &ipc::capnp::messages::ActorCallback::Client::callRequest, MakeClientParam<Accessor<chain_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Request, FIELD_IN | FIELD_BOXED>>(M0::Fwd<0>(request)), MakeClientParam<Accessor<chain_fields::Response, FIELD_IN | FIELD_OUT | FIELD_BOXED>>(M0::Fwd<1>(response)), MakeClientParam<Accessor<chain_fields::LastCallback, FIELD_IN>>(M0::Fwd<2>(lastCallback)), ClientException<std::exception, Accessor<chain_fields::Error, FIELD_OUT | FIELD_BOXED>>(), ClientException<UniValue, Accessor<chain_fields::RpcError, FIELD_OUT | FIELD_BOXED>>(), ClientException<UniValue::type_error, Accessor<chain_fields::TypeError, FIELD_OUT | FIELD_BOXED>>(), ClientException<HelpResult, Accessor<chain_fields::HelpResult, FIELD_OUT | FIELD_BOXED>>(), MakeClientParam<Accessor<chain_fields::Result, FIELD_OUT>>(result));
@@ -323,8 +295,7 @@ ProxyClient<ipc::capnp::messages::SettingsUpdateCallback>::M1::Result ProxyClien
     return result;
 }
 namespace {
-ProxyTypeRegister t15995410751410148531{TypeList<interfaces::Chain>{}};
+ProxyTypeRegister t14059711801300773595{TypeList<interfaces::Chain>{}};
 ProxyTypeRegister t11153687057566634041{TypeList<interfaces::Chain::Notifications>{}};
-ProxyTypeRegister t16225999917376910712{TypeList<interfaces::ChainClient>{}};
 } // namespace
 } // namespace mp

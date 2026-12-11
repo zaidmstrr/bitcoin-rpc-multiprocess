@@ -17,7 +17,7 @@
 #endif
 namespace mp {
 template<>
-struct ProxyMethod<ipc::capnp::messages::Rpc::ExecuteRpcParams>
+struct ProxyMethod<ipc::capnp::messages::Rpc, ipc::capnp::messages::Rpc::ExecuteRpcParams>
 {
     static constexpr auto impl = &interfaces::Rpc::executeRpc;
 };
@@ -86,7 +86,7 @@ struct ProxyClient<ipc::capnp::messages::Rpc> final : public ProxyClientCustom<i
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Rpc::ExecuteRpcParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Rpc, ipc::capnp::messages::Rpc::ExecuteRpcParams>;
     typename M0::Result executeRpc(M0::Param<0> request,M0::Param<1> uri,M0::Param<2> user);
 };
 

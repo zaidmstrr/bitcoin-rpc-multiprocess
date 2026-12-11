@@ -59,8 +59,8 @@ static kj::Promise<UniValue> dispatch(RpcInterface& rpc, const std::string& body
     UniValue id     = req.exists("id")     ? req["id"]     : UniValue(UniValue::VNULL);
 
     if (method == "getblockhash") {
-        if (params.size() < 1 || !params[0].isNum()) {
-            return makeErrorResp(-32602, "Invalid params: height must be an integer", id);
+        if (!params.isArray() || params.size() != 1 || !params[0].isNum()) {
+            return makeErrorResp(-32602, "Invalid params: expected exactly one numeric height", id);
         }
         return attachRequestId(rpc.getBlockHash(params[0].get_int()), id);
     }
@@ -89,8 +89,8 @@ static kj::Promise<UniValue> dispatch(RpcInterface& rpc, const std::string& body
         return attachRequestId(rpc.getChainTips(), id);
     }
     if (method == "initmessage") {
-        if (params.size() < 1 || !params[0].isStr()) {
-            return makeErrorResp(-32602, "Invalid params: message must be a string", id);
+        if (!params.isArray() || params.size() != 1 || !params[0].isStr()) {
+            return makeErrorResp(-32602, "Invalid params: expected exactly one string message", id);
         }
         return attachRequestId(rpc.sendInitMessage(params[0].get_str()), id);
     }
@@ -232,10 +232,10 @@ void IpcThread::run(const std::string& socketPath, std::promise<void> ready) {
         KJ_REQUIRE(makeThreadResp.hasResult(), "No Thread capability");
         auto thread = makeThreadResp.getResult();
 
-        auto makeChainReq = initClient.makeChainRequest();
-        makeChainReq.getContext().setThread(thread);
-        auto makeChainResp = makeChainReq.send().wait(waitScope);
-        KJ_REQUIRE(makeChainResp.hasResult(), "No Chain capability");
+        auto makeUnstableChainReq = initClient.makeUnstableChainRequest();
+        makeUnstableChainReq.getContext().setThread(thread);
+        auto makeUnstableChainResp = makeUnstableChainReq.send().wait(waitScope);
+        KJ_REQUIRE(makeUnstableChainResp.hasResult(), "No UnstableChain capability");
 
         auto makeRpcReq = initClient.makeRpcRequest();
         makeRpcReq.getContext().setThread(thread);
@@ -243,7 +243,7 @@ void IpcThread::run(const std::string& socketPath, std::promise<void> ready) {
         KJ_REQUIRE(makeRpcResp.hasResult(), "No Rpc capability");
 
         auto rpcOwner = std::make_unique<RpcInterface>(
-            kj::mv(threadMap), kj::mv(thread), makeChainResp.getResult(),
+            kj::mv(threadMap), kj::mv(thread), makeUnstableChainResp.getResult(),
             makeRpcResp.getResult());
         rpc = rpcOwner.get();
 

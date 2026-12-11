@@ -17,7 +17,7 @@
 #endif
 namespace mp {
 template<>
-struct ProxyMethod<ipc::capnp::messages::Echo::EchoParams>
+struct ProxyMethod<ipc::capnp::messages::Echo, ipc::capnp::messages::Echo::EchoParams>
 {
     static constexpr auto impl = &interfaces::Echo::echo;
 };
@@ -64,9 +64,9 @@ struct ProxyClient<ipc::capnp::messages::Echo> final : public ProxyClientCustom<
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Echo::DestroyParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Echo, ipc::capnp::messages::Echo::DestroyParams>;
     static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Echo::EchoParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Echo, ipc::capnp::messages::Echo::EchoParams>;
     typename M1::Result echo(M1::Param<0> echo);
 };
 

@@ -7,7 +7,7 @@
 RpcInterface::RpcInterface(
     ::mp::ThreadMap::Client threadMap,
     ::mp::Thread::Client thread,
-    ::ipc::capnp::messages::Chain::Client chainInterface,
+    ::ipc::capnp::messages::UnstableChain::Client chainInterface,
     ::ipc::capnp::messages::Rpc::Client rpcInterface)
     : threadMap(kj::mv(threadMap)),
       thread(kj::mv(thread)),
