@@ -18,397 +18,355 @@
 #endif
 namespace mp {
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetHeightParams>
-{
-    static constexpr auto impl = &interfaces::Chain::getHeight;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetBlockHashParams>
-{
-    static constexpr auto impl = &interfaces::Chain::getBlockHash;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HaveBlockOnDiskParams>
-{
-    static constexpr auto impl = &interfaces::Chain::haveBlockOnDisk;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindLocatorForkParams>
-{
-    static constexpr auto impl = &interfaces::Chain::findLocatorFork;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HasBlockFilterIndexParams>
-{
-    static constexpr auto impl = &interfaces::Chain::hasBlockFilterIndex;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::BlockFilterMatchesAnyParams>
-{
-    static constexpr auto impl = &interfaces::Chain::blockFilterMatchesAny;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindBlockParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindBlockParams>
 {
     static constexpr auto impl = &interfaces::Chain::findBlock;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindFirstBlockWithTimeAndHeightParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindFirstBlockWithTimeAndHeightParams>
 {
     static constexpr auto impl = &interfaces::Chain::findFirstBlockWithTimeAndHeight;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindAncestorByHeightParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindAncestorByHeightParams>
 {
     static constexpr auto impl = &interfaces::Chain::findAncestorByHeight;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindAncestorByHashParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindAncestorByHashParams>
 {
     static constexpr auto impl = &interfaces::Chain::findAncestorByHash;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindCommonAncestorParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindCommonAncestorParams>
 {
     static constexpr auto impl = &interfaces::Chain::findCommonAncestor;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::FindCoinsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetHeightParams>
+{
+    static constexpr auto impl = &interfaces::Chain::getHeight;
+};
+
+template<>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetBlockHashParams>
+{
+    static constexpr auto impl = &interfaces::Chain::getBlockHash;
+};
+
+template<>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HaveBlockOnDiskParams>
+{
+    static constexpr auto impl = &interfaces::Chain::haveBlockOnDisk;
+};
+
+template<>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::FindLocatorForkParams>
+{
+    static constexpr auto impl = &interfaces::Chain::findLocatorFork;
+};
+
+template<>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasBlockFilterIndexParams>
+{
+    static constexpr auto impl = &interfaces::Chain::hasBlockFilterIndex;
+};
+
+template<>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::BlockFilterMatchesAnyParams>
+{
+    static constexpr auto impl = &interfaces::Chain::blockFilterMatchesAny;
+};
+
+template<>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::FindCoinsParams>
 {
     static constexpr auto impl = &interfaces::Chain::findCoins;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GuessVerificationProgressParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GuessVerificationProgressParams>
 {
     static constexpr auto impl = &interfaces::Chain::guessVerificationProgress;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HasBlocksParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasBlocksParams>
 {
     static constexpr auto impl = &interfaces::Chain::hasBlocks;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::IsRBFOptInParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsRBFOptInParams>
 {
     static constexpr auto impl = &interfaces::Chain::isRBFOptIn;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::IsInMempoolParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsInMempoolParams>
 {
     static constexpr auto impl = &interfaces::Chain::isInMempool;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HasDescendantsInMempoolParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasDescendantsInMempoolParams>
 {
     static constexpr auto impl = &interfaces::Chain::hasDescendantsInMempool;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::BroadcastTransactionParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::BroadcastTransactionParams>
 {
     static constexpr auto impl = &interfaces::Chain::broadcastTransaction;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetTransactionAncestryParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetTransactionAncestryParams>
 {
     static constexpr auto impl = &interfaces::Chain::getTransactionAncestry;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::CalculateIndividualBumpFeesParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::CalculateIndividualBumpFeesParams>
 {
     static constexpr auto impl = &interfaces::Chain::calculateIndividualBumpFees;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::CalculateCombinedBumpFeeParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::CalculateCombinedBumpFeeParams>
 {
     static constexpr auto impl = &interfaces::Chain::calculateCombinedBumpFee;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetPackageLimitsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetPackageLimitsParams>
 {
     static constexpr auto impl = &interfaces::Chain::getPackageLimits;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::CheckChainLimitsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::CheckChainLimitsParams>
 {
     static constexpr auto impl = &interfaces::Chain::checkChainLimits;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetFeeRateEstimateParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetFeeRateEstimateParams>
 {
     static constexpr auto impl = &interfaces::Chain::getFeeRateEstimate;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::MaximumFeeEstimationTargetBlocksParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::MaximumFeeEstimationTargetBlocksParams>
 {
     static constexpr auto impl = &interfaces::Chain::maximumFeeEstimationTargetBlocks;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::MempoolMinFeeParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::MempoolMinFeeParams>
 {
     static constexpr auto impl = &interfaces::Chain::mempoolMinFee;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::RelayMinFeeParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RelayMinFeeParams>
 {
     static constexpr auto impl = &interfaces::Chain::relayMinFee;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::RelayIncrementalFeeParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RelayIncrementalFeeParams>
 {
     static constexpr auto impl = &interfaces::Chain::relayIncrementalFee;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::RelayDustFeeParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RelayDustFeeParams>
 {
     static constexpr auto impl = &interfaces::Chain::relayDustFee;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HavePrunedParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HavePrunedParams>
 {
     static constexpr auto impl = &interfaces::Chain::havePruned;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetPruneHeightParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetPruneHeightParams>
 {
     static constexpr auto impl = &interfaces::Chain::getPruneHeight;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::IsReadyToBroadcastParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsReadyToBroadcastParams>
 {
     static constexpr auto impl = &interfaces::Chain::isReadyToBroadcast;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::IsInitialBlockDownloadParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsInitialBlockDownloadParams>
 {
     static constexpr auto impl = &interfaces::Chain::isInitialBlockDownload;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::ShutdownRequestedParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::ShutdownRequestedParams>
 {
     static constexpr auto impl = &interfaces::Chain::shutdownRequested;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::InitMessageParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::InitMessageParams>
 {
     static constexpr auto impl = &interfaces::Chain::initMessage;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::InitWarningParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::InitWarningParams>
 {
     static constexpr auto impl = &interfaces::Chain::initWarning;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::InitErrorParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::InitErrorParams>
 {
     static constexpr auto impl = &interfaces::Chain::initError;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::ShowProgressParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::ShowProgressParams>
 {
     static constexpr auto impl = &interfaces::Chain::showProgress;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HandleNotificationsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HandleNotificationsParams>
 {
     static constexpr auto impl = &interfaces::Chain::handleNotifications;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::WaitForNotificationsIfTipChangedParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::WaitForNotificationsIfTipChangedParams>
 {
     static constexpr auto impl = &interfaces::Chain::waitForNotificationsIfTipChanged;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::WaitForNotificationsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::WaitForNotificationsParams>
 {
     static constexpr auto impl = &interfaces::Chain::waitForNotifications;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HandleRpcParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HandleRpcParams>
 {
     static constexpr auto impl = &interfaces::Chain::handleRpc;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::RpcEnableDeprecatedParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RpcEnableDeprecatedParams>
 {
     static constexpr auto impl = &interfaces::Chain::rpcEnableDeprecated;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetSettingParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetSettingParams>
 {
     static constexpr auto impl = &interfaces::Chain::getSetting;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetSettingsListParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetSettingsListParams>
 {
     static constexpr auto impl = &interfaces::Chain::getSettingsList;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::GetRwSettingParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetRwSettingParams>
 {
     static constexpr auto impl = &interfaces::Chain::getRwSetting;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::UpdateRwSettingParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::UpdateRwSettingParams>
 {
     static constexpr auto impl = &interfaces::Chain::updateRwSetting;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::OverwriteRwSettingParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::OverwriteRwSettingParams>
 {
     static constexpr auto impl = &interfaces::Chain::overwriteRwSetting;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::DeleteRwSettingsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::DeleteRwSettingsParams>
 {
     static constexpr auto impl = &interfaces::Chain::deleteRwSettings;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::RequestMempoolTransactionsParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RequestMempoolTransactionsParams>
 {
     static constexpr auto impl = &interfaces::Chain::requestMempoolTransactions;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Chain::HasAssumedValidChainParams>
+struct ProxyMethod<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasAssumedValidChainParams>
 {
     static constexpr auto impl = &interfaces::Chain::hasAssumedValidChain;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainNotifications::TransactionAddedToMempoolParams>
+struct ProxyMethod<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::TransactionAddedToMempoolParams>
 {
     static constexpr auto impl = &interfaces::Chain::Notifications::transactionAddedToMempool;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainNotifications::TransactionRemovedFromMempoolParams>
+struct ProxyMethod<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::TransactionRemovedFromMempoolParams>
 {
     static constexpr auto impl = &interfaces::Chain::Notifications::transactionRemovedFromMempool;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainNotifications::BlockConnectedParams>
+struct ProxyMethod<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::BlockConnectedParams>
 {
     static constexpr auto impl = &interfaces::Chain::Notifications::blockConnected;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainNotifications::BlockDisconnectedParams>
+struct ProxyMethod<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::BlockDisconnectedParams>
 {
     static constexpr auto impl = &interfaces::Chain::Notifications::blockDisconnected;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainNotifications::UpdatedBlockTipParams>
+struct ProxyMethod<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::UpdatedBlockTipParams>
 {
     static constexpr auto impl = &interfaces::Chain::Notifications::updatedBlockTip;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainNotifications::ChainStateFlushedParams>
+struct ProxyMethod<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::ChainStateFlushedParams>
 {
     static constexpr auto impl = &interfaces::Chain::Notifications::chainStateFlushed;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::RegisterRpcsParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::registerRpcs;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::VerifyParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::verify;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::LoadParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::load;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::StartParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::start;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::StopParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::stop;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::SetMockTimeParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::setMockTime;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ChainClient::SchedulerMockForwardParams>
-{
-    static constexpr auto impl = &interfaces::ChainClient::schedulerMockForward;
-};
-
-template<>
-struct ProxyMethod<ipc::capnp::messages::ActorCallback::CallParams>
+struct ProxyMethod<ipc::capnp::messages::ActorCallback, ipc::capnp::messages::ActorCallback::CallParams>
 {
     static constexpr auto impl = &ProxyCallback<CRPCCommand::Actor>::call;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::SettingsUpdateCallback::CallParams>
+struct ProxyMethod<ipc::capnp::messages::SettingsUpdateCallback, ipc::capnp::messages::SettingsUpdateCallback::CallParams>
 {
     static constexpr auto impl = &ProxyCallback<interfaces::SettingsUpdate>::call;
 };
@@ -502,72 +460,6 @@ struct Context
     template<typename S> static bool getHas(S&& s) { return s.getHasContext(); }
     template<typename S> static void setHas(S&& s) { s.setHasContext(true); }
 };
-struct Result
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getResult()) { return s.getResult(); }
-    template<typename S> static bool has(S&& s) { return s.hasResult(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setResult(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initResult(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantResult(); }
-    template<typename S> static void setWant(S&& s) { s.setWantResult(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasResult(); }
-    template<typename S> static void setHas(S&& s) { s.setHasResult(true); }
-};
-struct Height
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getHeight()) { return s.getHeight(); }
-    template<typename S> static bool has(S&& s) { return s.hasHeight(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setHeight(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initHeight(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantHeight(); }
-    template<typename S> static void setWant(S&& s) { s.setWantHeight(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasHeight(); }
-    template<typename S> static void setHas(S&& s) { s.setHasHeight(true); }
-};
-struct Locator
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getLocator()) { return s.getLocator(); }
-    template<typename S> static bool has(S&& s) { return s.hasLocator(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setLocator(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initLocator(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantLocator(); }
-    template<typename S> static void setWant(S&& s) { s.setWantLocator(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasLocator(); }
-    template<typename S> static void setHas(S&& s) { s.setHasLocator(true); }
-};
-struct FilterType
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getFilterType()) { return s.getFilterType(); }
-    template<typename S> static bool has(S&& s) { return s.hasFilterType(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setFilterType(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initFilterType(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantFilterType(); }
-    template<typename S> static void setWant(S&& s) { s.setWantFilterType(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasFilterType(); }
-    template<typename S> static void setHas(S&& s) { s.setHasFilterType(true); }
-};
-struct BlockHash
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getBlockHash()) { return s.getBlockHash(); }
-    template<typename S> static bool has(S&& s) { return s.hasBlockHash(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setBlockHash(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initBlockHash(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantBlockHash(); }
-    template<typename S> static void setWant(S&& s) { s.setWantBlockHash(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasBlockHash(); }
-    template<typename S> static void setHas(S&& s) { s.setHasBlockHash(true); }
-};
-struct FilterSet
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getFilterSet()) { return s.getFilterSet(); }
-    template<typename S> static bool has(S&& s) { return s.hasFilterSet(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setFilterSet(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initFilterSet(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantFilterSet(); }
-    template<typename S> static void setWant(S&& s) { s.setWantFilterSet(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasFilterSet(); }
-    template<typename S> static void setHas(S&& s) { s.setHasFilterSet(true); }
-};
 struct Hash
 {
     template<typename S> static auto get(S&& s) -> decltype(s.getHash()) { return s.getHash(); }
@@ -590,6 +482,17 @@ struct Block
     template<typename S> static bool getHas(S&& s) { return s.getHasBlock(); }
     template<typename S> static void setHas(S&& s) { s.setHasBlock(true); }
 };
+struct Result
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getResult()) { return s.getResult(); }
+    template<typename S> static bool has(S&& s) { return s.hasResult(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setResult(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initResult(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantResult(); }
+    template<typename S> static void setWant(S&& s) { s.setWantResult(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasResult(); }
+    template<typename S> static void setHas(S&& s) { s.setHasResult(true); }
+};
 struct MinTime
 {
     template<typename S> static auto get(S&& s) -> decltype(s.getMinTime()) { return s.getMinTime(); }
@@ -611,6 +514,17 @@ struct MinHeight
     template<typename S> static void setWant(S&& s) { s.setWantMinHeight(true); }
     template<typename S> static bool getHas(S&& s) { return s.getHasMinHeight(); }
     template<typename S> static void setHas(S&& s) { s.setHasMinHeight(true); }
+};
+struct BlockHash
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getBlockHash()) { return s.getBlockHash(); }
+    template<typename S> static bool has(S&& s) { return s.hasBlockHash(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setBlockHash(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initBlockHash(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantBlockHash(); }
+    template<typename S> static void setWant(S&& s) { s.setWantBlockHash(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasBlockHash(); }
+    template<typename S> static void setHas(S&& s) { s.setHasBlockHash(true); }
 };
 struct AncestorHeight
 {
@@ -689,6 +603,50 @@ struct Block2
     template<typename S> static bool getHas(S&& s) { return s.getHasBlock2(); }
     template<typename S> static void setHas(S&& s) { s.setHasBlock2(true); }
 };
+struct Height
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getHeight()) { return s.getHeight(); }
+    template<typename S> static bool has(S&& s) { return s.hasHeight(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setHeight(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initHeight(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantHeight(); }
+    template<typename S> static void setWant(S&& s) { s.setWantHeight(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasHeight(); }
+    template<typename S> static void setHas(S&& s) { s.setHasHeight(true); }
+};
+struct Locator
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getLocator()) { return s.getLocator(); }
+    template<typename S> static bool has(S&& s) { return s.hasLocator(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setLocator(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initLocator(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantLocator(); }
+    template<typename S> static void setWant(S&& s) { s.setWantLocator(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasLocator(); }
+    template<typename S> static void setHas(S&& s) { s.setHasLocator(true); }
+};
+struct FilterType
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getFilterType()) { return s.getFilterType(); }
+    template<typename S> static bool has(S&& s) { return s.hasFilterType(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setFilterType(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initFilterType(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantFilterType(); }
+    template<typename S> static void setWant(S&& s) { s.setWantFilterType(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasFilterType(); }
+    template<typename S> static void setHas(S&& s) { s.setHasFilterType(true); }
+};
+struct FilterSet
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getFilterSet()) { return s.getFilterSet(); }
+    template<typename S> static bool has(S&& s) { return s.hasFilterSet(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setFilterSet(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initFilterSet(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantFilterSet(); }
+    template<typename S> static void setWant(S&& s) { s.setWantFilterSet(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasFilterSet(); }
+    template<typename S> static void setHas(S&& s) { s.setHasFilterSet(true); }
+};
 struct Coins
 {
     template<typename S> static auto get(S&& s) -> decltype(s.getCoins()) { return s.getCoins(); }
@@ -744,6 +702,17 @@ struct MaxTxFee
     template<typename S> static bool getHas(S&& s) { return s.getHasMaxTxFee(); }
     template<typename S> static void setHas(S&& s) { s.setHasMaxTxFee(true); }
 };
+struct MaxTxFeeRate
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getMaxTxFeeRate()) { return s.getMaxTxFeeRate(); }
+    template<typename S> static bool has(S&& s) { return s.hasMaxTxFeeRate(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setMaxTxFeeRate(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initMaxTxFeeRate(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantMaxTxFeeRate(); }
+    template<typename S> static void setWant(S&& s) { s.setWantMaxTxFeeRate(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasMaxTxFeeRate(); }
+    template<typename S> static void setHas(S&& s) { s.setHasMaxTxFeeRate(true); }
+};
 struct BroadcastMethod
 {
     template<typename S> static auto get(S&& s) -> decltype(s.getBroadcastMethod()) { return s.getBroadcastMethod(); }
@@ -777,16 +746,16 @@ struct Ancestors
     template<typename S> static bool getHas(S&& s) { return s.getHasAncestors(); }
     template<typename S> static void setHas(S&& s) { s.setHasAncestors(true); }
 };
-struct Descendants
+struct ClusterCount
 {
-    template<typename S> static auto get(S&& s) -> decltype(s.getDescendants()) { return s.getDescendants(); }
-    template<typename S> static bool has(S&& s) { return s.hasDescendants(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setDescendants(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initDescendants(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantDescendants(); }
-    template<typename S> static void setWant(S&& s) { s.setWantDescendants(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasDescendants(); }
-    template<typename S> static void setHas(S&& s) { s.setHasDescendants(true); }
+    template<typename S> static auto get(S&& s) -> decltype(s.getClusterCount()) { return s.getClusterCount(); }
+    template<typename S> static bool has(S&& s) { return s.hasClusterCount(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setClusterCount(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initClusterCount(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantClusterCount(); }
+    template<typename S> static void setWant(S&& s) { s.setWantClusterCount(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasClusterCount(); }
+    template<typename S> static void setHas(S&& s) { s.setHasClusterCount(true); }
 };
 struct Ancestorsize
 {
@@ -831,6 +800,17 @@ struct TargetFeerate
     template<typename S> static void setWant(S&& s) { s.setWantTargetFeerate(true); }
     template<typename S> static bool getHas(S&& s) { return s.getHasTargetFeerate(); }
     template<typename S> static void setHas(S&& s) { s.setHasTargetFeerate(true); }
+};
+struct Descendants
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getDescendants()) { return s.getDescendants(); }
+    template<typename S> static bool has(S&& s) { return s.hasDescendants(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setDescendants(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initDescendants(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantDescendants(); }
+    template<typename S> static void setWant(S&& s) { s.setWantDescendants(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasDescendants(); }
+    template<typename S> static void setHas(S&& s) { s.setHasDescendants(true); }
 };
 struct NumBlocks
 {
@@ -996,39 +976,6 @@ struct Role
     template<typename S> static void setWant(S&& s) { s.setWantRole(true); }
     template<typename S> static bool getHas(S&& s) { return s.getHasRole(); }
     template<typename S> static void setHas(S&& s) { s.setHasRole(true); }
-};
-struct Scheduler
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getScheduler()) { return s.getScheduler(); }
-    template<typename S> static bool has(S&& s) { return s.hasScheduler(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setScheduler(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initScheduler(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantScheduler(); }
-    template<typename S> static void setWant(S&& s) { s.setWantScheduler(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasScheduler(); }
-    template<typename S> static void setHas(S&& s) { s.setHasScheduler(true); }
-};
-struct Time
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getTime()) { return s.getTime(); }
-    template<typename S> static bool has(S&& s) { return s.hasTime(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setTime(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initTime(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantTime(); }
-    template<typename S> static void setWant(S&& s) { s.setWantTime(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasTime(); }
-    template<typename S> static void setHas(S&& s) { s.setHasTime(true); }
-};
-struct DeltaSeconds
-{
-    template<typename S> static auto get(S&& s) -> decltype(s.getDeltaSeconds()) { return s.getDeltaSeconds(); }
-    template<typename S> static bool has(S&& s) { return s.hasDeltaSeconds(); }
-    template<typename S, typename A> static void set(S&& s, A&& a) { s.setDeltaSeconds(std::forward<A>(a)); }
-    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initDeltaSeconds(std::forward<A>(a)...); }
-    template<typename S> static bool getWant(S&& s) { return s.getWantDeltaSeconds(); }
-    template<typename S> static void setWant(S&& s) { s.setWantDeltaSeconds(true); }
-    template<typename S> static bool getHas(S&& s) { return s.getHasDeltaSeconds(); }
-    template<typename S> static void setHas(S&& s) { s.setHasDeltaSeconds(true); }
 };
 struct Category
 {
@@ -1327,6 +1274,17 @@ struct WantData
     template<typename S> static bool getHas(S&& s) { return s.getHasWantData(); }
     template<typename S> static void setHas(S&& s) { s.setHasWantData(true); }
 };
+struct Time
+{
+    template<typename S> static auto get(S&& s) -> decltype(s.getTime()) { return s.getTime(); }
+    template<typename S> static bool has(S&& s) { return s.hasTime(); }
+    template<typename S, typename A> static void set(S&& s, A&& a) { s.setTime(std::forward<A>(a)); }
+    template<typename S, typename... A> static decltype(auto) init(S&& s, A&&... a) { return s.initTime(std::forward<A>(a)...); }
+    template<typename S> static bool getWant(S&& s) { return s.getWantTime(); }
+    template<typename S> static void setWant(S&& s) { s.setWantTime(true); }
+    template<typename S> static bool getHas(S&& s) { return s.getHasTime(); }
+    template<typename S> static void setHas(S&& s) { s.setHasTime(true); }
+};
 struct MaxTime
 {
     template<typename S> static auto get(S&& s) -> decltype(s.getMaxTime()) { return s.getMaxTime(); }
@@ -1490,135 +1448,135 @@ struct ProxyStruct<ipc::capnp::messages::FeeRateEstimationError>
 };
 
 template<>
-struct ProxyClient<ipc::capnp::messages::Chain> final : public ProxyClientCustom<ipc::capnp::messages::Chain, interfaces::Chain>
+struct ProxyClient<ipc::capnp::messages::UnstableChain> final : public ProxyClientCustom<ipc::capnp::messages::UnstableChain, interfaces::Chain>
 {
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::DestroyParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::DestroyParams>;
     static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetHeightParams>;
-    typename M1::Result getHeight();
-    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetBlockHashParams>;
-    typename M2::Result getBlockHash(M2::Param<0> height);
-    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HaveBlockOnDiskParams>;
-    typename M3::Result haveBlockOnDisk(M3::Param<0> height);
-    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindLocatorForkParams>;
-    typename M4::Result findLocatorFork(M4::Param<0> locator);
-    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HasBlockFilterIndexParams>;
-    typename M5::Result hasBlockFilterIndex(M5::Param<0> filterType);
-    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::BlockFilterMatchesAnyParams>;
-    typename M6::Result blockFilterMatchesAny(M6::Param<0> filterType,M6::Param<1> blockHash,M6::Param<2> filterSet);
-    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindBlockParams>;
-    typename M7::Result findBlock(M7::Param<0> hash,M7::Param<1> block);
-    using M8 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindFirstBlockWithTimeAndHeightParams>;
-    typename M8::Result findFirstBlockWithTimeAndHeight(M8::Param<0> minTime,M8::Param<1> minHeight,M8::Param<2> block);
-    using M9 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindAncestorByHeightParams>;
-    typename M9::Result findAncestorByHeight(M9::Param<0> blockHash,M9::Param<1> ancestorHeight,M9::Param<2> ancestor);
-    using M10 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindAncestorByHashParams>;
-    typename M10::Result findAncestorByHash(M10::Param<0> blockHash,M10::Param<1> ancestorHash,M10::Param<2> ancestor);
-    using M11 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindCommonAncestorParams>;
-    typename M11::Result findCommonAncestor(M11::Param<0> blockHash1,M11::Param<1> blockHash2,M11::Param<2> ancestor,M11::Param<3> block1,M11::Param<4> block2);
-    using M12 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::FindCoinsParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindBlockParams>;
+    typename M1::Result findBlock(M1::Param<0> hash,M1::Param<1> block);
+    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindFirstBlockWithTimeAndHeightParams>;
+    typename M2::Result findFirstBlockWithTimeAndHeight(M2::Param<0> minTime,M2::Param<1> minHeight,M2::Param<2> block);
+    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindAncestorByHeightParams>;
+    typename M3::Result findAncestorByHeight(M3::Param<0> blockHash,M3::Param<1> ancestorHeight,M3::Param<2> ancestor);
+    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindAncestorByHashParams>;
+    typename M4::Result findAncestorByHash(M4::Param<0> blockHash,M4::Param<1> ancestorHash,M4::Param<2> ancestor);
+    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::Chain::FindCommonAncestorParams>;
+    typename M5::Result findCommonAncestor(M5::Param<0> blockHash1,M5::Param<1> blockHash2,M5::Param<2> ancestor,M5::Param<3> block1,M5::Param<4> block2);
+    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetHeightParams>;
+    typename M6::Result getHeight();
+    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetBlockHashParams>;
+    typename M7::Result getBlockHash(M7::Param<0> height);
+    using M8 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HaveBlockOnDiskParams>;
+    typename M8::Result haveBlockOnDisk(M8::Param<0> height);
+    using M9 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::FindLocatorForkParams>;
+    typename M9::Result findLocatorFork(M9::Param<0> locator);
+    using M10 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasBlockFilterIndexParams>;
+    typename M10::Result hasBlockFilterIndex(M10::Param<0> filterType);
+    using M11 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::BlockFilterMatchesAnyParams>;
+    typename M11::Result blockFilterMatchesAny(M11::Param<0> filterType,M11::Param<1> blockHash,M11::Param<2> filterSet);
+    using M12 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::FindCoinsParams>;
     typename M12::Result findCoins(M12::Param<0> coins);
-    using M13 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GuessVerificationProgressParams>;
+    using M13 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GuessVerificationProgressParams>;
     typename M13::Result guessVerificationProgress(M13::Param<0> blockHash);
-    using M14 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HasBlocksParams>;
+    using M14 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasBlocksParams>;
     typename M14::Result hasBlocks(M14::Param<0> blockHash,M14::Param<1> minHeight,M14::Param<2> maxHeight);
-    using M15 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::IsRBFOptInParams>;
+    using M15 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsRBFOptInParams>;
     typename M15::Result isRBFOptIn(M15::Param<0> tx);
-    using M16 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::IsInMempoolParams>;
+    using M16 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsInMempoolParams>;
     typename M16::Result isInMempool(M16::Param<0> txid);
-    using M17 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HasDescendantsInMempoolParams>;
+    using M17 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasDescendantsInMempoolParams>;
     typename M17::Result hasDescendantsInMempool(M17::Param<0> txid);
-    using M18 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::BroadcastTransactionParams>;
-    typename M18::Result broadcastTransaction(M18::Param<0> tx,M18::Param<1> maxTxFee,M18::Param<2> broadcastMethod,M18::Param<3> error);
-    using M19 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetTransactionAncestryParams>;
-    typename M19::Result getTransactionAncestry(M19::Param<0> txid,M19::Param<1> ancestors,M19::Param<2> descendants,M19::Param<3> ancestorsize,M19::Param<4> ancestorfees);
-    using M20 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::CalculateIndividualBumpFeesParams>;
+    using M18 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::BroadcastTransactionParams>;
+    typename M18::Result broadcastTransaction(M18::Param<0> tx,M18::Param<1> maxTxFee,M18::Param<2> maxTxFeeRate,M18::Param<3> broadcastMethod,M18::Param<4> error);
+    using M19 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetTransactionAncestryParams>;
+    typename M19::Result getTransactionAncestry(M19::Param<0> txid,M19::Param<1> ancestors,M19::Param<2> clusterCount,M19::Param<3> ancestorsize,M19::Param<4> ancestorfees);
+    using M20 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::CalculateIndividualBumpFeesParams>;
     typename M20::Result calculateIndividualBumpFees(M20::Param<0> outpoints,M20::Param<1> targetFeerate);
-    using M21 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::CalculateCombinedBumpFeeParams>;
+    using M21 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::CalculateCombinedBumpFeeParams>;
     typename M21::Result calculateCombinedBumpFee(M21::Param<0> outpoints,M21::Param<1> targetFeerate);
-    using M22 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetPackageLimitsParams>;
+    using M22 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetPackageLimitsParams>;
     typename M22::Result getPackageLimits(M22::Param<0> ancestors,M22::Param<1> descendants);
-    using M23 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::CheckChainLimitsParams>;
+    using M23 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::CheckChainLimitsParams>;
     typename M23::Result checkChainLimits(M23::Param<0> tx);
-    using M24 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetFeeRateEstimateParams>;
+    using M24 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetFeeRateEstimateParams>;
     typename M24::Result getFeeRateEstimate(M24::Param<0> numBlocks,M24::Param<1> conservative);
-    using M25 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::MaximumFeeEstimationTargetBlocksParams>;
+    using M25 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::MaximumFeeEstimationTargetBlocksParams>;
     typename M25::Result maximumFeeEstimationTargetBlocks();
-    using M26 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::MempoolMinFeeParams>;
+    using M26 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::MempoolMinFeeParams>;
     typename M26::Result mempoolMinFee();
-    using M27 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::RelayMinFeeParams>;
+    using M27 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RelayMinFeeParams>;
     typename M27::Result relayMinFee();
-    using M28 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::RelayIncrementalFeeParams>;
+    using M28 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RelayIncrementalFeeParams>;
     typename M28::Result relayIncrementalFee();
-    using M29 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::RelayDustFeeParams>;
+    using M29 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RelayDustFeeParams>;
     typename M29::Result relayDustFee();
-    using M30 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HavePrunedParams>;
+    using M30 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HavePrunedParams>;
     typename M30::Result havePruned();
-    using M31 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetPruneHeightParams>;
+    using M31 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetPruneHeightParams>;
     typename M31::Result getPruneHeight();
-    using M32 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::IsReadyToBroadcastParams>;
+    using M32 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsReadyToBroadcastParams>;
     typename M32::Result isReadyToBroadcast();
-    using M33 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::IsInitialBlockDownloadParams>;
+    using M33 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::IsInitialBlockDownloadParams>;
     typename M33::Result isInitialBlockDownload();
-    using M34 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::ShutdownRequestedParams>;
+    using M34 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::ShutdownRequestedParams>;
     typename M34::Result shutdownRequested();
-    using M35 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::InitMessageParams>;
+    using M35 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::InitMessageParams>;
     typename M35::Result initMessage(M35::Param<0> message);
-    using M36 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::InitWarningParams>;
+    using M36 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::InitWarningParams>;
     typename M36::Result initWarning(M36::Param<0> message);
-    using M37 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::InitErrorParams>;
+    using M37 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::InitErrorParams>;
     typename M37::Result initError(M37::Param<0> message);
-    using M38 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::ShowProgressParams>;
+    using M38 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::ShowProgressParams>;
     typename M38::Result showProgress(M38::Param<0> title,M38::Param<1> progress,M38::Param<2> resumePossible);
-    using M39 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HandleNotificationsParams>;
+    using M39 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HandleNotificationsParams>;
     typename M39::Result handleNotifications(M39::Param<0> notifications);
-    using M40 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::WaitForNotificationsIfTipChangedParams>;
+    using M40 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::WaitForNotificationsIfTipChangedParams>;
     typename M40::Result waitForNotificationsIfTipChanged(M40::Param<0> oldTip);
-    using M41 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::WaitForNotificationsParams>;
+    using M41 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::WaitForNotificationsParams>;
     typename M41::Result waitForNotifications();
-    using M42 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HandleRpcParams>;
+    using M42 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HandleRpcParams>;
     typename M42::Result handleRpc(M42::Param<0> command);
-    using M43 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::RpcEnableDeprecatedParams>;
+    using M43 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RpcEnableDeprecatedParams>;
     typename M43::Result rpcEnableDeprecated(M43::Param<0> method);
-    using M44 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetSettingParams>;
+    using M44 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetSettingParams>;
     typename M44::Result getSetting(M44::Param<0> name);
-    using M45 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetSettingsListParams>;
+    using M45 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetSettingsListParams>;
     typename M45::Result getSettingsList(M45::Param<0> name);
-    using M46 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::GetRwSettingParams>;
+    using M46 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::GetRwSettingParams>;
     typename M46::Result getRwSetting(M46::Param<0> name);
-    using M47 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::UpdateRwSettingParams>;
+    using M47 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::UpdateRwSettingParams>;
     typename M47::Result updateRwSetting(M47::Param<0> name,M47::Param<1> update);
-    using M48 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::OverwriteRwSettingParams>;
+    using M48 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::OverwriteRwSettingParams>;
     typename M48::Result overwriteRwSetting(M48::Param<0> name,M48::Param<1> value,M48::Param<2> action);
-    using M49 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::DeleteRwSettingsParams>;
+    using M49 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::DeleteRwSettingsParams>;
     typename M49::Result deleteRwSettings(M49::Param<0> name,M49::Param<1> action);
-    using M50 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::RequestMempoolTransactionsParams>;
+    using M50 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::RequestMempoolTransactionsParams>;
     typename M50::Result requestMempoolTransactions(M50::Param<0> notifications);
-    using M51 = ProxyClientMethodTraits<ipc::capnp::messages::Chain::HasAssumedValidChainParams>;
+    using M51 = ProxyClientMethodTraits<ipc::capnp::messages::UnstableChain, ipc::capnp::messages::UnstableChain::HasAssumedValidChainParams>;
     typename M51::Result hasAssumedValidChain();
 };
 
 template<>
-struct ProxyServer<ipc::capnp::messages::Chain> : public ProxyServerCustom<ipc::capnp::messages::Chain, interfaces::Chain>
+struct ProxyServer<ipc::capnp::messages::UnstableChain> : public ProxyServerCustom<ipc::capnp::messages::UnstableChain, interfaces::Chain>
 {
 public:
     using ProxyServerCustom::ProxyServerCustom;
     ~ProxyServer();
     kj::Promise<void> destroy(DestroyContext call_context) override;
+    kj::Promise<void> findBlock(FindBlockContext call_context) override;
+    kj::Promise<void> findFirstBlockWithTimeAndHeight(FindFirstBlockWithTimeAndHeightContext call_context) override;
+    kj::Promise<void> findAncestorByHeight(FindAncestorByHeightContext call_context) override;
+    kj::Promise<void> findAncestorByHash(FindAncestorByHashContext call_context) override;
+    kj::Promise<void> findCommonAncestor(FindCommonAncestorContext call_context) override;
     kj::Promise<void> getHeight(GetHeightContext call_context) override;
     kj::Promise<void> getBlockHash(GetBlockHashContext call_context) override;
     kj::Promise<void> haveBlockOnDisk(HaveBlockOnDiskContext call_context) override;
     kj::Promise<void> findLocatorFork(FindLocatorForkContext call_context) override;
     kj::Promise<void> hasBlockFilterIndex(HasBlockFilterIndexContext call_context) override;
     kj::Promise<void> blockFilterMatchesAny(BlockFilterMatchesAnyContext call_context) override;
-    kj::Promise<void> findBlock(FindBlockContext call_context) override;
-    kj::Promise<void> findFirstBlockWithTimeAndHeight(FindFirstBlockWithTimeAndHeightContext call_context) override;
-    kj::Promise<void> findAncestorByHeight(FindAncestorByHeightContext call_context) override;
-    kj::Promise<void> findAncestorByHash(FindAncestorByHashContext call_context) override;
-    kj::Promise<void> findCommonAncestor(FindCommonAncestorContext call_context) override;
     kj::Promise<void> findCoins(FindCoinsContext call_context) override;
     kj::Promise<void> guessVerificationProgress(GuessVerificationProgressContext call_context) override;
     kj::Promise<void> hasBlocks(HasBlocksContext call_context) override;
@@ -1665,7 +1623,7 @@ template<>
 struct ProxyType<interfaces::Chain>
 {
     using Type = interfaces::Chain;
-    using Message = ipc::capnp::messages::Chain;
+    using Message = ipc::capnp::messages::UnstableChain;
     using Client = ProxyClient<Message>;
     using Server = ProxyServer<Message>;
 };
@@ -1676,19 +1634,19 @@ struct ProxyClient<ipc::capnp::messages::ChainNotifications> final : public Prox
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::DestroyParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::DestroyParams>;
     static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::TransactionAddedToMempoolParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::TransactionAddedToMempoolParams>;
     typename M1::Result transactionAddedToMempool(M1::Param<0> tx);
-    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::TransactionRemovedFromMempoolParams>;
+    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::TransactionRemovedFromMempoolParams>;
     typename M2::Result transactionRemovedFromMempool(M2::Param<0> tx,M2::Param<1> reason);
-    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::BlockConnectedParams>;
+    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::BlockConnectedParams>;
     typename M3::Result blockConnected(M3::Param<0> role,M3::Param<1> block);
-    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::BlockDisconnectedParams>;
+    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::BlockDisconnectedParams>;
     typename M4::Result blockDisconnected(M4::Param<0> block);
-    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::UpdatedBlockTipParams>;
+    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::UpdatedBlockTipParams>;
     typename M5::Result updatedBlockTip();
-    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications::ChainStateFlushedParams>;
+    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::ChainNotifications, ipc::capnp::messages::ChainNotifications::ChainStateFlushedParams>;
     typename M6::Result chainStateFlushed(M6::Param<0> role,M6::Param<1> locator);
 };
 
@@ -1712,55 +1670,6 @@ struct ProxyType<interfaces::Chain::Notifications>
 {
     using Type = interfaces::Chain::Notifications;
     using Message = ipc::capnp::messages::ChainNotifications;
-    using Client = ProxyClient<Message>;
-    using Server = ProxyServer<Message>;
-};
-
-template<>
-struct ProxyClient<ipc::capnp::messages::ChainClient> final : public ProxyClientCustom<ipc::capnp::messages::ChainClient, interfaces::ChainClient>
-{
-public:
-    using ProxyClientCustom::ProxyClientCustom;
-    ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::DestroyParams>;
-    static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::RegisterRpcsParams>;
-    typename M1::Result registerRpcs();
-    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::VerifyParams>;
-    typename M2::Result verify();
-    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::LoadParams>;
-    typename M3::Result load();
-    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::StartParams>;
-    typename M4::Result start(M4::Param<0> scheduler);
-    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::StopParams>;
-    typename M5::Result stop();
-    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::SetMockTimeParams>;
-    typename M6::Result setMockTime(M6::Param<0> time);
-    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::ChainClient::SchedulerMockForwardParams>;
-    typename M7::Result schedulerMockForward(M7::Param<0> deltaSeconds);
-};
-
-template<>
-struct ProxyServer<ipc::capnp::messages::ChainClient> : public ProxyServerCustom<ipc::capnp::messages::ChainClient, interfaces::ChainClient>
-{
-public:
-    using ProxyServerCustom::ProxyServerCustom;
-    ~ProxyServer();
-    kj::Promise<void> destroy(DestroyContext call_context) override;
-    kj::Promise<void> registerRpcs(RegisterRpcsContext call_context) override;
-    kj::Promise<void> verify(VerifyContext call_context) override;
-    kj::Promise<void> load(LoadContext call_context) override;
-    kj::Promise<void> start(StartContext call_context) override;
-    kj::Promise<void> stop(StopContext call_context) override;
-    kj::Promise<void> setMockTime(SetMockTimeContext call_context) override;
-    kj::Promise<void> schedulerMockForward(SchedulerMockForwardContext call_context) override;
-};
-
-template<>
-struct ProxyType<interfaces::ChainClient>
-{
-    using Type = interfaces::ChainClient;
-    using Message = ipc::capnp::messages::ChainClient;
     using Client = ProxyClient<Message>;
     using Server = ProxyServer<Message>;
 };
@@ -1792,7 +1701,7 @@ struct ProxyClient<ipc::capnp::messages::ActorCallback> final : public ProxyClie
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::ActorCallback::CallParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::ActorCallback, ipc::capnp::messages::ActorCallback::CallParams>;
     typename M0::Result call(M0::Param<0> request,M0::Param<1> response,M0::Param<2> lastCallback);
 };
 
@@ -1892,9 +1801,9 @@ struct ProxyClient<ipc::capnp::messages::SettingsUpdateCallback> final : public 
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::SettingsUpdateCallback::DestroyParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::SettingsUpdateCallback, ipc::capnp::messages::SettingsUpdateCallback::DestroyParams>;
     static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::SettingsUpdateCallback::CallParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::SettingsUpdateCallback, ipc::capnp::messages::SettingsUpdateCallback::CallParams>;
     typename M1::Result call(M1::Param<0> value);
 };
 

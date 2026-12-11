@@ -16,7 +16,7 @@ class RpcInterface {
 public:
     RpcInterface(::mp::ThreadMap::Client threadMap,
                  ::mp::Thread::Client thread,
-                 ::ipc::capnp::messages::Chain::Client chainInterface,
+                 ::ipc::capnp::messages::UnstableChain::Client chainInterface,
                  ::ipc::capnp::messages::Rpc::Client rpcInterface);
 
     kj::Promise<UniValue> getBlockHash(int32_t height);
@@ -31,7 +31,7 @@ private:
 
     ::mp::ThreadMap::Client threadMap;
     ::mp::Thread::Client thread;
-    ::ipc::capnp::messages::Chain::Client chainInterface;
+    ::ipc::capnp::messages::UnstableChain::Client chainInterface;
     ::ipc::capnp::messages::Rpc::Client rpcInterface;
 };
 

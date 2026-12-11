@@ -40,98 +40,99 @@ CAPNP_DECLARE_SCHEMA(bd1525d866cd3046);
 CAPNP_DECLARE_SCHEMA(a0fad0ea361b9981);
 CAPNP_DECLARE_SCHEMA(af9a1e34a5cae359);
 CAPNP_DECLARE_SCHEMA(e1c1ba3b3f91009b);
-CAPNP_DECLARE_SCHEMA(fd1399c0f4d9cb90);
-CAPNP_DECLARE_SCHEMA(88d07e2356e0b7bb);
-CAPNP_DECLARE_SCHEMA(927f47fa6dbd882b);
-CAPNP_DECLARE_SCHEMA(a84866d020728a26);
-CAPNP_DECLARE_SCHEMA(dc86772749090338);
-CAPNP_DECLARE_SCHEMA(8cc90209ecd4f212);
-CAPNP_DECLARE_SCHEMA(fc49f074b7134ce8);
-CAPNP_DECLARE_SCHEMA(e634c98fac8648a9);
-CAPNP_DECLARE_SCHEMA(bf69d7b72c465db2);
-CAPNP_DECLARE_SCHEMA(c35c727bf870d31e);
-CAPNP_DECLARE_SCHEMA(d4dee6041f96ffdc);
-CAPNP_DECLARE_SCHEMA(b7e8c3cec61cc2b6);
-CAPNP_DECLARE_SCHEMA(e97ee1bacd429544);
-CAPNP_DECLARE_SCHEMA(b15f5b6fa1145db8);
-CAPNP_DECLARE_SCHEMA(b1d1338ddf248fcf);
-CAPNP_DECLARE_SCHEMA(b53f818b95db3500);
-CAPNP_DECLARE_SCHEMA(ba4d1ec0fd0fb191);
-CAPNP_DECLARE_SCHEMA(ac27adb393dd972c);
-CAPNP_DECLARE_SCHEMA(d13695b5c0e7f162);
-CAPNP_DECLARE_SCHEMA(ad07cde451bb55da);
-CAPNP_DECLARE_SCHEMA(b021795afb52a3be);
-CAPNP_DECLARE_SCHEMA(a878eb2d9fd71672);
-CAPNP_DECLARE_SCHEMA(99157fbc6dea042e);
-CAPNP_DECLARE_SCHEMA(87cf3c829afea937);
-CAPNP_DECLARE_SCHEMA(8a740cd45d901432);
-CAPNP_DECLARE_SCHEMA(fee41a0cdd4b6137);
-CAPNP_DECLARE_SCHEMA(8992d54b029fa059);
-CAPNP_DECLARE_SCHEMA(cd91e603a145b324);
-CAPNP_DECLARE_SCHEMA(fd4e472b9e23248d);
-CAPNP_DECLARE_SCHEMA(adb1fd513ce0a43e);
-CAPNP_DECLARE_SCHEMA(cf65cdc10881f7a0);
-CAPNP_DECLARE_SCHEMA(fa2e3f4e5b9bc224);
-CAPNP_DECLARE_SCHEMA(afae52ad19d26b84);
-CAPNP_DECLARE_SCHEMA(f3217112077bcc43);
-CAPNP_DECLARE_SCHEMA(81587a2e94140229);
-CAPNP_DECLARE_SCHEMA(cfea2e86ed42ebe3);
-CAPNP_DECLARE_SCHEMA(d888b015c2fc0b1f);
-CAPNP_DECLARE_SCHEMA(bbd26e43c970f3ca);
-CAPNP_DECLARE_SCHEMA(903e01a761eb43e8);
-CAPNP_DECLARE_SCHEMA(94b212197c6f8400);
-CAPNP_DECLARE_SCHEMA(99a850de2d74024c);
-CAPNP_DECLARE_SCHEMA(a9e90a6c044e3fed);
-CAPNP_DECLARE_SCHEMA(ecb09777f642a0fb);
-CAPNP_DECLARE_SCHEMA(e8598d179641a635);
-CAPNP_DECLARE_SCHEMA(d57d2b05f815e833);
-CAPNP_DECLARE_SCHEMA(a4169a4c771c080d);
-CAPNP_DECLARE_SCHEMA(8d6c280c8a190a4a);
-CAPNP_DECLARE_SCHEMA(cabc9d37f47be255);
-CAPNP_DECLARE_SCHEMA(ca4402cf19cd76a0);
-CAPNP_DECLARE_SCHEMA(c6c469852cbc148f);
-CAPNP_DECLARE_SCHEMA(e2e96a91c6e0f853);
-CAPNP_DECLARE_SCHEMA(d114851be2a468c4);
-CAPNP_DECLARE_SCHEMA(a02d0d464eb9790f);
-CAPNP_DECLARE_SCHEMA(bcc779d9f1a3be56);
-CAPNP_DECLARE_SCHEMA(8f0563e4e96da276);
-CAPNP_DECLARE_SCHEMA(cc3025ced81bec22);
-CAPNP_DECLARE_SCHEMA(b87b455494bb15e3);
-CAPNP_DECLARE_SCHEMA(e3862c447c3467c8);
-CAPNP_DECLARE_SCHEMA(9a55784320a8b4ad);
-CAPNP_DECLARE_SCHEMA(ef6664aea6ea9dd2);
-CAPNP_DECLARE_SCHEMA(8639d472fa766702);
-CAPNP_DECLARE_SCHEMA(8631e66b88321dbd);
-CAPNP_DECLARE_SCHEMA(9be2b99e6805ed93);
-CAPNP_DECLARE_SCHEMA(a41100dace8f6862);
-CAPNP_DECLARE_SCHEMA(fb20e81fad00db17);
-CAPNP_DECLARE_SCHEMA(a2fc06de1146ab56);
-CAPNP_DECLARE_SCHEMA(a2255cdd442070dc);
-CAPNP_DECLARE_SCHEMA(806121fc88fc0ffa);
-CAPNP_DECLARE_SCHEMA(b9fd6e0c0b821bcc);
-CAPNP_DECLARE_SCHEMA(d14ecbdbc7a11b28);
-CAPNP_DECLARE_SCHEMA(871e82b6ddcad596);
-CAPNP_DECLARE_SCHEMA(a8ea11695815410e);
-CAPNP_DECLARE_SCHEMA(e9330ca0a091134e);
-CAPNP_DECLARE_SCHEMA(e1e38afc108e6e9e);
-CAPNP_DECLARE_SCHEMA(9f5d40ca3c7aa8ce);
-CAPNP_DECLARE_SCHEMA(ca9b4173d6555a3a);
-CAPNP_DECLARE_SCHEMA(8a7cb38770ea1dc7);
-CAPNP_DECLARE_SCHEMA(cb2d74a781da45fb);
-CAPNP_DECLARE_SCHEMA(d6c79a2b011687a4);
-CAPNP_DECLARE_SCHEMA(f4df0de0d5fcfa9f);
-CAPNP_DECLARE_SCHEMA(9cab47bb6fb688ed);
-CAPNP_DECLARE_SCHEMA(f46b18464e6581b4);
-CAPNP_DECLARE_SCHEMA(edc5de233d78be56);
-CAPNP_DECLARE_SCHEMA(e433806291673abc);
-CAPNP_DECLARE_SCHEMA(b0739496216e3f0a);
-CAPNP_DECLARE_SCHEMA(c3290a8c65fc071a);
-CAPNP_DECLARE_SCHEMA(991e051a66900948);
-CAPNP_DECLARE_SCHEMA(b84228226750d1ae);
-CAPNP_DECLARE_SCHEMA(abbfa71ec513d736);
-CAPNP_DECLARE_SCHEMA(f43104fc2dce8958);
-CAPNP_DECLARE_SCHEMA(9a96c8b9d2494f8e);
-CAPNP_DECLARE_SCHEMA(dd00f6ed4c209748);
+CAPNP_DECLARE_SCHEMA(c31e216448e66adb);
+CAPNP_DECLARE_SCHEMA(fa0eb0903a037b04);
+CAPNP_DECLARE_SCHEMA(faf696e4adc44c41);
+CAPNP_DECLARE_SCHEMA(9a7a479ead4931bf);
+CAPNP_DECLARE_SCHEMA(b5264e2f2782c651);
+CAPNP_DECLARE_SCHEMA(f18ca5ab198d5c6a);
+CAPNP_DECLARE_SCHEMA(ed5f698917215f85);
+CAPNP_DECLARE_SCHEMA(c0a43fd5abd1a8ef);
+CAPNP_DECLARE_SCHEMA(f1877886f2c19eb6);
+CAPNP_DECLARE_SCHEMA(be877e66c2e27c68);
+CAPNP_DECLARE_SCHEMA(ccdc1c16ce375b90);
+CAPNP_DECLARE_SCHEMA(8725f1709fb97e3f);
+CAPNP_DECLARE_SCHEMA(9fcdff5a3372c943);
+CAPNP_DECLARE_SCHEMA(b65c089c8b3174af);
+CAPNP_DECLARE_SCHEMA(d565f9fd301c1874);
+CAPNP_DECLARE_SCHEMA(f4b8b0f9e98a09d4);
+CAPNP_DECLARE_SCHEMA(d578858b86196271);
+CAPNP_DECLARE_SCHEMA(8134af6ec4dfdba0);
+CAPNP_DECLARE_SCHEMA(9dabf1d398c40d1a);
+CAPNP_DECLARE_SCHEMA(ff7fafe944d8b20f);
+CAPNP_DECLARE_SCHEMA(dc995cbcad27f0a6);
+CAPNP_DECLARE_SCHEMA(f2fd24f8c22e57e2);
+CAPNP_DECLARE_SCHEMA(9188b9f7e50e29d3);
+CAPNP_DECLARE_SCHEMA(d971bf289552e00a);
+CAPNP_DECLARE_SCHEMA(95d70a115759cb65);
+CAPNP_DECLARE_SCHEMA(a871b50cbc7ef3b8);
+CAPNP_DECLARE_SCHEMA(853d59e1b410857a);
+CAPNP_DECLARE_SCHEMA(842a7f24f5bb097a);
+CAPNP_DECLARE_SCHEMA(8ca8d50db5666c04);
+CAPNP_DECLARE_SCHEMA(ce7afbd7a123d76e);
+CAPNP_DECLARE_SCHEMA(9dfae38c8e50d1a5);
+CAPNP_DECLARE_SCHEMA(ba8ff92b86b5f809);
+CAPNP_DECLARE_SCHEMA(de97d2a486042358);
+CAPNP_DECLARE_SCHEMA(df6ad1836e7723ca);
+CAPNP_DECLARE_SCHEMA(cb7ad260c14f327b);
+CAPNP_DECLARE_SCHEMA(b4f654de61b41145);
+CAPNP_DECLARE_SCHEMA(e1edde9929140297);
+CAPNP_DECLARE_SCHEMA(e0c9d6bbc835898d);
+CAPNP_DECLARE_SCHEMA(e01b5d7e3f37ffac);
+CAPNP_DECLARE_SCHEMA(e5355f85117b82c6);
+CAPNP_DECLARE_SCHEMA(cde0d070d0529b10);
+CAPNP_DECLARE_SCHEMA(e8ca93597fa52cde);
+CAPNP_DECLARE_SCHEMA(bd8b50fad880e0c9);
+CAPNP_DECLARE_SCHEMA(96662494101138d3);
+CAPNP_DECLARE_SCHEMA(f5479596a74b6ec8);
+CAPNP_DECLARE_SCHEMA(a7548e8b7ea81fee);
+CAPNP_DECLARE_SCHEMA(bb2f2ced1a667810);
+CAPNP_DECLARE_SCHEMA(fac9176922267f0e);
+CAPNP_DECLARE_SCHEMA(da01774dea373f0b);
+CAPNP_DECLARE_SCHEMA(e7cf341de9c98033);
+CAPNP_DECLARE_SCHEMA(c91b0ab30f16f327);
+CAPNP_DECLARE_SCHEMA(f25f3b483de6a938);
+CAPNP_DECLARE_SCHEMA(9ec50d518f7fbd1c);
+CAPNP_DECLARE_SCHEMA(92a4fc57f2f31e77);
+CAPNP_DECLARE_SCHEMA(b6b1cf5be719e111);
+CAPNP_DECLARE_SCHEMA(dbb7d063cae752e4);
+CAPNP_DECLARE_SCHEMA(c8d10b8afb40f8ea);
+CAPNP_DECLARE_SCHEMA(94cf4c7eb1c05a58);
+CAPNP_DECLARE_SCHEMA(993039338da701fa);
+CAPNP_DECLARE_SCHEMA(845d6ad1d283487e);
+CAPNP_DECLARE_SCHEMA(c5b95110c09623cf);
+CAPNP_DECLARE_SCHEMA(85fe3eb5fa9b2b46);
+CAPNP_DECLARE_SCHEMA(85fb1a284f587793);
+CAPNP_DECLARE_SCHEMA(a93ccffd1726330b);
+CAPNP_DECLARE_SCHEMA(96ae9662cb8f667d);
+CAPNP_DECLARE_SCHEMA(85962aa9f705fc17);
+CAPNP_DECLARE_SCHEMA(9975ef8a0c9fc496);
+CAPNP_DECLARE_SCHEMA(fdef4eb695489d72);
+CAPNP_DECLARE_SCHEMA(e239340d0eedff58);
+CAPNP_DECLARE_SCHEMA(a7aa156329e2ab16);
+CAPNP_DECLARE_SCHEMA(cefccb3ce2cc589c);
+CAPNP_DECLARE_SCHEMA(a297d6e279956fc0);
+CAPNP_DECLARE_SCHEMA(87b750183cfa4d81);
+CAPNP_DECLARE_SCHEMA(8676c3a936d05729);
+CAPNP_DECLARE_SCHEMA(e4d263762e60e848);
+CAPNP_DECLARE_SCHEMA(aee21e1bb260f48e);
+CAPNP_DECLARE_SCHEMA(b60a4cf7af868b8c);
+CAPNP_DECLARE_SCHEMA(9fab9c204b9915db);
+CAPNP_DECLARE_SCHEMA(fc565397147cd120);
+CAPNP_DECLARE_SCHEMA(956af5fa0cbcf92a);
+CAPNP_DECLARE_SCHEMA(b73f2bac49f46520);
+CAPNP_DECLARE_SCHEMA(8e13773a4976d751);
+CAPNP_DECLARE_SCHEMA(dc30414a24a706f7);
+CAPNP_DECLARE_SCHEMA(b7549b4c9f4098cd);
+CAPNP_DECLARE_SCHEMA(d28e65d7ed8d5024);
+CAPNP_DECLARE_SCHEMA(c4c01d5be4506ba3);
+CAPNP_DECLARE_SCHEMA(d5d1ffb267097225);
+CAPNP_DECLARE_SCHEMA(99874c1f29c4588f);
+CAPNP_DECLARE_SCHEMA(daddd3ab76de5447);
+CAPNP_DECLARE_SCHEMA(c1f9672f7316a4d1);
+CAPNP_DECLARE_SCHEMA(b9da1e6f9a9e0652);
+CAPNP_DECLARE_SCHEMA(c20ca9c4005198f0);
+CAPNP_DECLARE_SCHEMA(f202747f8796027a);
 CAPNP_DECLARE_SCHEMA(9ac9db48ba219039);
 CAPNP_DECLARE_SCHEMA(e409d194f53361f7);
 CAPNP_DECLARE_SCHEMA(d82d194c8f8a817c);
@@ -147,23 +148,6 @@ CAPNP_DECLARE_SCHEMA(8e1428b38b104062);
 CAPNP_DECLARE_SCHEMA(9e54107dd3fdc9a8);
 CAPNP_DECLARE_SCHEMA(e4ca2f8afbec333f);
 CAPNP_DECLARE_SCHEMA(9825c86e314bccac);
-CAPNP_DECLARE_SCHEMA(e12e54f4b0c4b578);
-CAPNP_DECLARE_SCHEMA(e8f9f8bf27e95fc1);
-CAPNP_DECLARE_SCHEMA(f9c53a9e790c564e);
-CAPNP_DECLARE_SCHEMA(d34f6e52e70db164);
-CAPNP_DECLARE_SCHEMA(8f4b15df7098474c);
-CAPNP_DECLARE_SCHEMA(bf3e25c1bfcfa70e);
-CAPNP_DECLARE_SCHEMA(ed57f56e163ab031);
-CAPNP_DECLARE_SCHEMA(b42ede140fb264c2);
-CAPNP_DECLARE_SCHEMA(88bf004c8e0970a5);
-CAPNP_DECLARE_SCHEMA(f3a8e892655b137c);
-CAPNP_DECLARE_SCHEMA(8437ab7ac0a25ecf);
-CAPNP_DECLARE_SCHEMA(8466a3d3782b6520);
-CAPNP_DECLARE_SCHEMA(c223290e66ec5104);
-CAPNP_DECLARE_SCHEMA(d88aef3ba6d1ddec);
-CAPNP_DECLARE_SCHEMA(a21751776afcf485);
-CAPNP_DECLARE_SCHEMA(bcb385f23ea5b1c6);
-CAPNP_DECLARE_SCHEMA(eaf54c797a607fd5);
 CAPNP_DECLARE_SCHEMA(cf447f100da2859a);
 CAPNP_DECLARE_SCHEMA(8cb8812c575d5584);
 CAPNP_DECLARE_SCHEMA(ef421ff8403487a5);
@@ -243,6 +227,213 @@ struct Chain {
 
   struct DestroyParams;
   struct DestroyResults;
+  struct FindBlockParams;
+  struct FindBlockResults;
+  struct FindFirstBlockWithTimeAndHeightParams;
+  struct FindFirstBlockWithTimeAndHeightResults;
+  struct FindAncestorByHeightParams;
+  struct FindAncestorByHeightResults;
+  struct FindAncestorByHashParams;
+  struct FindAncestorByHashResults;
+  struct FindCommonAncestorParams;
+  struct FindCommonAncestorResults;
+
+  #if !CAPNP_LITE
+  struct _capnpPrivate {
+    CAPNP_DECLARE_INTERFACE_HEADER(ddfb1d54c24414b3)
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+  };
+  #endif  // !CAPNP_LITE
+};
+
+struct Chain::DestroyParams {
+  DestroyParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(fbe5afe509594fb1, 0, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::DestroyResults {
+  DestroyResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(f96a75c60924a0a9, 0, 0)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindBlockParams {
+  FindBlockParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(839dd860f5e68f6c, 0, 3)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindBlockResults {
+  FindBlockResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(b8f5f6088793526e, 1, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindFirstBlockWithTimeAndHeightParams {
+  FindFirstBlockWithTimeAndHeightParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(997490ee37508689, 2, 2)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindFirstBlockWithTimeAndHeightResults {
+  FindFirstBlockWithTimeAndHeightResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(b9d80f6127a840cd, 1, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindAncestorByHeightParams {
+  FindAncestorByHeightParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(9422973fac6ada43, 1, 3)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindAncestorByHeightResults {
+  FindAncestorByHeightResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(9c8f870fa7600329, 1, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindAncestorByHashParams {
+  FindAncestorByHashParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(bd1525d866cd3046, 0, 4)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindAncestorByHashResults {
+  FindAncestorByHashResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(a0fad0ea361b9981, 1, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindCommonAncestorParams {
+  FindCommonAncestorParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(af9a1e34a5cae359, 0, 6)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Chain::FindCommonAncestorResults {
+  FindCommonAncestorResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(e1c1ba3b3f91009b, 1, 3)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct UnstableChain {
+  UnstableChain() = delete;
+
+#if !CAPNP_LITE
+  class Client;
+  class Server;
+#endif  // !CAPNP_LITE
+
   struct GetHeightParams;
   struct GetHeightResults;
   struct GetBlockHashParams;
@@ -255,16 +446,6 @@ struct Chain {
   struct HasBlockFilterIndexResults;
   struct BlockFilterMatchesAnyParams;
   struct BlockFilterMatchesAnyResults;
-  struct FindBlockParams;
-  struct FindBlockResults;
-  struct FindFirstBlockWithTimeAndHeightParams;
-  struct FindFirstBlockWithTimeAndHeightResults;
-  struct FindAncestorByHeightParams;
-  struct FindAncestorByHeightResults;
-  struct FindAncestorByHashParams;
-  struct FindAncestorByHashResults;
-  struct FindCommonAncestorParams;
-  struct FindCommonAncestorResults;
   struct FindCoinsParams;
   struct FindCoinsResults;
   struct GuessVerificationProgressParams;
@@ -348,43 +529,13 @@ struct Chain {
 
   #if !CAPNP_LITE
   struct _capnpPrivate {
-    CAPNP_DECLARE_INTERFACE_HEADER(ddfb1d54c24414b3)
+    CAPNP_DECLARE_INTERFACE_HEADER(c31e216448e66adb)
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
   };
   #endif  // !CAPNP_LITE
 };
 
-struct Chain::DestroyParams {
-  DestroyParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fbe5afe509594fb1, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::DestroyResults {
-  DestroyResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f96a75c60924a0a9, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::GetHeightParams {
+struct UnstableChain::GetHeightParams {
   GetHeightParams() = delete;
 
   class Reader;
@@ -392,14 +543,14 @@ struct Chain::GetHeightParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(839dd860f5e68f6c, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(fa0eb0903a037b04, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetHeightResults {
+struct UnstableChain::GetHeightResults {
   GetHeightResults() = delete;
 
   class Reader;
@@ -407,14 +558,14 @@ struct Chain::GetHeightResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b8f5f6088793526e, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(faf696e4adc44c41, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetBlockHashParams {
+struct UnstableChain::GetBlockHashParams {
   GetBlockHashParams() = delete;
 
   class Reader;
@@ -422,14 +573,14 @@ struct Chain::GetBlockHashParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(997490ee37508689, 1, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(9a7a479ead4931bf, 1, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetBlockHashResults {
+struct UnstableChain::GetBlockHashResults {
   GetBlockHashResults() = delete;
 
   class Reader;
@@ -437,14 +588,14 @@ struct Chain::GetBlockHashResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b9d80f6127a840cd, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(b5264e2f2782c651, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HaveBlockOnDiskParams {
+struct UnstableChain::HaveBlockOnDiskParams {
   HaveBlockOnDiskParams() = delete;
 
   class Reader;
@@ -452,14 +603,14 @@ struct Chain::HaveBlockOnDiskParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9422973fac6ada43, 1, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(f18ca5ab198d5c6a, 1, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HaveBlockOnDiskResults {
+struct UnstableChain::HaveBlockOnDiskResults {
   HaveBlockOnDiskResults() = delete;
 
   class Reader;
@@ -467,14 +618,14 @@ struct Chain::HaveBlockOnDiskResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9c8f870fa7600329, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(ed5f698917215f85, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::FindLocatorForkParams {
+struct UnstableChain::FindLocatorForkParams {
   FindLocatorForkParams() = delete;
 
   class Reader;
@@ -482,14 +633,14 @@ struct Chain::FindLocatorForkParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(bd1525d866cd3046, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(c0a43fd5abd1a8ef, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::FindLocatorForkResults {
+struct UnstableChain::FindLocatorForkResults {
   FindLocatorForkResults() = delete;
 
   class Reader;
@@ -497,14 +648,14 @@ struct Chain::FindLocatorForkResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a0fad0ea361b9981, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(f1877886f2c19eb6, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasBlockFilterIndexParams {
+struct UnstableChain::HasBlockFilterIndexParams {
   HasBlockFilterIndexParams() = delete;
 
   class Reader;
@@ -512,14 +663,14 @@ struct Chain::HasBlockFilterIndexParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(af9a1e34a5cae359, 1, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(be877e66c2e27c68, 1, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasBlockFilterIndexResults {
+struct UnstableChain::HasBlockFilterIndexResults {
   HasBlockFilterIndexResults() = delete;
 
   class Reader;
@@ -527,14 +678,14 @@ struct Chain::HasBlockFilterIndexResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e1c1ba3b3f91009b, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(ccdc1c16ce375b90, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::BlockFilterMatchesAnyParams {
+struct UnstableChain::BlockFilterMatchesAnyParams {
   BlockFilterMatchesAnyParams() = delete;
 
   class Reader;
@@ -542,14 +693,14 @@ struct Chain::BlockFilterMatchesAnyParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fd1399c0f4d9cb90, 1, 3)
+    CAPNP_DECLARE_STRUCT_HEADER(8725f1709fb97e3f, 1, 3)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::BlockFilterMatchesAnyResults {
+struct UnstableChain::BlockFilterMatchesAnyResults {
   BlockFilterMatchesAnyResults() = delete;
 
   class Reader;
@@ -557,164 +708,14 @@ struct Chain::BlockFilterMatchesAnyResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(88d07e2356e0b7bb, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(9fcdff5a3372c943, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::FindBlockParams {
-  FindBlockParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(927f47fa6dbd882b, 0, 3)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindBlockResults {
-  FindBlockResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a84866d020728a26, 1, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindFirstBlockWithTimeAndHeightParams {
-  FindFirstBlockWithTimeAndHeightParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(dc86772749090338, 2, 2)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindFirstBlockWithTimeAndHeightResults {
-  FindFirstBlockWithTimeAndHeightResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8cc90209ecd4f212, 1, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindAncestorByHeightParams {
-  FindAncestorByHeightParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fc49f074b7134ce8, 1, 3)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindAncestorByHeightResults {
-  FindAncestorByHeightResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e634c98fac8648a9, 1, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindAncestorByHashParams {
-  FindAncestorByHashParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(bf69d7b72c465db2, 0, 4)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindAncestorByHashResults {
-  FindAncestorByHashResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(c35c727bf870d31e, 1, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindCommonAncestorParams {
-  FindCommonAncestorParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d4dee6041f96ffdc, 0, 6)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindCommonAncestorResults {
-  FindCommonAncestorResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b7e8c3cec61cc2b6, 1, 3)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct Chain::FindCoinsParams {
+struct UnstableChain::FindCoinsParams {
   FindCoinsParams() = delete;
 
   class Reader;
@@ -722,14 +723,14 @@ struct Chain::FindCoinsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e97ee1bacd429544, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(b65c089c8b3174af, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::FindCoinsResults {
+struct UnstableChain::FindCoinsResults {
   FindCoinsResults() = delete;
 
   class Reader;
@@ -737,14 +738,14 @@ struct Chain::FindCoinsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b15f5b6fa1145db8, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(d565f9fd301c1874, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GuessVerificationProgressParams {
+struct UnstableChain::GuessVerificationProgressParams {
   GuessVerificationProgressParams() = delete;
 
   class Reader;
@@ -752,14 +753,14 @@ struct Chain::GuessVerificationProgressParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b1d1338ddf248fcf, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(f4b8b0f9e98a09d4, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GuessVerificationProgressResults {
+struct UnstableChain::GuessVerificationProgressResults {
   GuessVerificationProgressResults() = delete;
 
   class Reader;
@@ -767,14 +768,14 @@ struct Chain::GuessVerificationProgressResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b53f818b95db3500, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(d578858b86196271, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasBlocksParams {
+struct UnstableChain::HasBlocksParams {
   HasBlocksParams() = delete;
 
   class Reader;
@@ -782,14 +783,14 @@ struct Chain::HasBlocksParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ba4d1ec0fd0fb191, 2, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(8134af6ec4dfdba0, 2, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasBlocksResults {
+struct UnstableChain::HasBlocksResults {
   HasBlocksResults() = delete;
 
   class Reader;
@@ -797,14 +798,14 @@ struct Chain::HasBlocksResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ac27adb393dd972c, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(9dabf1d398c40d1a, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsRBFOptInParams {
+struct UnstableChain::IsRBFOptInParams {
   IsRBFOptInParams() = delete;
 
   class Reader;
@@ -812,14 +813,14 @@ struct Chain::IsRBFOptInParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d13695b5c0e7f162, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(ff7fafe944d8b20f, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsRBFOptInResults {
+struct UnstableChain::IsRBFOptInResults {
   IsRBFOptInResults() = delete;
 
   class Reader;
@@ -827,14 +828,14 @@ struct Chain::IsRBFOptInResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ad07cde451bb55da, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(dc995cbcad27f0a6, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsInMempoolParams {
+struct UnstableChain::IsInMempoolParams {
   IsInMempoolParams() = delete;
 
   class Reader;
@@ -842,14 +843,14 @@ struct Chain::IsInMempoolParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b021795afb52a3be, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(f2fd24f8c22e57e2, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsInMempoolResults {
+struct UnstableChain::IsInMempoolResults {
   IsInMempoolResults() = delete;
 
   class Reader;
@@ -857,14 +858,14 @@ struct Chain::IsInMempoolResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a878eb2d9fd71672, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(9188b9f7e50e29d3, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasDescendantsInMempoolParams {
+struct UnstableChain::HasDescendantsInMempoolParams {
   HasDescendantsInMempoolParams() = delete;
 
   class Reader;
@@ -872,14 +873,14 @@ struct Chain::HasDescendantsInMempoolParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(99157fbc6dea042e, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(d971bf289552e00a, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasDescendantsInMempoolResults {
+struct UnstableChain::HasDescendantsInMempoolResults {
   HasDescendantsInMempoolResults() = delete;
 
   class Reader;
@@ -887,14 +888,14 @@ struct Chain::HasDescendantsInMempoolResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(87cf3c829afea937, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(95d70a115759cb65, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::BroadcastTransactionParams {
+struct UnstableChain::BroadcastTransactionParams {
   BroadcastTransactionParams() = delete;
 
   class Reader;
@@ -902,14 +903,14 @@ struct Chain::BroadcastTransactionParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8a740cd45d901432, 2, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(a871b50cbc7ef3b8, 2, 3)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::BroadcastTransactionResults {
+struct UnstableChain::BroadcastTransactionResults {
   BroadcastTransactionResults() = delete;
 
   class Reader;
@@ -917,14 +918,14 @@ struct Chain::BroadcastTransactionResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fee41a0cdd4b6137, 1, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(853d59e1b410857a, 1, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetTransactionAncestryParams {
+struct UnstableChain::GetTransactionAncestryParams {
   GetTransactionAncestryParams() = delete;
 
   class Reader;
@@ -932,14 +933,14 @@ struct Chain::GetTransactionAncestryParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8992d54b029fa059, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(842a7f24f5bb097a, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetTransactionAncestryResults {
+struct UnstableChain::GetTransactionAncestryResults {
   GetTransactionAncestryResults() = delete;
 
   class Reader;
@@ -947,14 +948,14 @@ struct Chain::GetTransactionAncestryResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(cd91e603a145b324, 4, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(8ca8d50db5666c04, 4, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::CalculateIndividualBumpFeesParams {
+struct UnstableChain::CalculateIndividualBumpFeesParams {
   CalculateIndividualBumpFeesParams() = delete;
 
   class Reader;
@@ -962,14 +963,14 @@ struct Chain::CalculateIndividualBumpFeesParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fd4e472b9e23248d, 0, 3)
+    CAPNP_DECLARE_STRUCT_HEADER(ce7afbd7a123d76e, 0, 3)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::CalculateIndividualBumpFeesResults {
+struct UnstableChain::CalculateIndividualBumpFeesResults {
   CalculateIndividualBumpFeesResults() = delete;
 
   class Reader;
@@ -977,14 +978,14 @@ struct Chain::CalculateIndividualBumpFeesResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(adb1fd513ce0a43e, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(9dfae38c8e50d1a5, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::CalculateCombinedBumpFeeParams {
+struct UnstableChain::CalculateCombinedBumpFeeParams {
   CalculateCombinedBumpFeeParams() = delete;
 
   class Reader;
@@ -992,14 +993,14 @@ struct Chain::CalculateCombinedBumpFeeParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(cf65cdc10881f7a0, 0, 3)
+    CAPNP_DECLARE_STRUCT_HEADER(ba8ff92b86b5f809, 0, 3)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::CalculateCombinedBumpFeeResults {
+struct UnstableChain::CalculateCombinedBumpFeeResults {
   CalculateCombinedBumpFeeResults() = delete;
 
   class Reader;
@@ -1007,14 +1008,14 @@ struct Chain::CalculateCombinedBumpFeeResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fa2e3f4e5b9bc224, 2, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(de97d2a486042358, 2, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetPackageLimitsParams {
+struct UnstableChain::GetPackageLimitsParams {
   GetPackageLimitsParams() = delete;
 
   class Reader;
@@ -1022,14 +1023,14 @@ struct Chain::GetPackageLimitsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(afae52ad19d26b84, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(df6ad1836e7723ca, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetPackageLimitsResults {
+struct UnstableChain::GetPackageLimitsResults {
   GetPackageLimitsResults() = delete;
 
   class Reader;
@@ -1037,14 +1038,14 @@ struct Chain::GetPackageLimitsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f3217112077bcc43, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(cb7ad260c14f327b, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::CheckChainLimitsParams {
+struct UnstableChain::CheckChainLimitsParams {
   CheckChainLimitsParams() = delete;
 
   class Reader;
@@ -1052,14 +1053,14 @@ struct Chain::CheckChainLimitsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(81587a2e94140229, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(b4f654de61b41145, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::CheckChainLimitsResults {
+struct UnstableChain::CheckChainLimitsResults {
   CheckChainLimitsResults() = delete;
 
   class Reader;
@@ -1067,14 +1068,14 @@ struct Chain::CheckChainLimitsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(cfea2e86ed42ebe3, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e1edde9929140297, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetFeeRateEstimateParams {
+struct UnstableChain::GetFeeRateEstimateParams {
   GetFeeRateEstimateParams() = delete;
 
   class Reader;
@@ -1082,14 +1083,14 @@ struct Chain::GetFeeRateEstimateParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d888b015c2fc0b1f, 1, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e0c9d6bbc835898d, 1, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetFeeRateEstimateResults {
+struct UnstableChain::GetFeeRateEstimateResults {
   GetFeeRateEstimateResults() = delete;
 
   class Reader;
@@ -1097,14 +1098,14 @@ struct Chain::GetFeeRateEstimateResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(bbd26e43c970f3ca, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e01b5d7e3f37ffac, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::MaximumFeeEstimationTargetBlocksParams {
+struct UnstableChain::MaximumFeeEstimationTargetBlocksParams {
   MaximumFeeEstimationTargetBlocksParams() = delete;
 
   class Reader;
@@ -1112,14 +1113,14 @@ struct Chain::MaximumFeeEstimationTargetBlocksParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(903e01a761eb43e8, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e5355f85117b82c6, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::MaximumFeeEstimationTargetBlocksResults {
+struct UnstableChain::MaximumFeeEstimationTargetBlocksResults {
   MaximumFeeEstimationTargetBlocksResults() = delete;
 
   class Reader;
@@ -1127,14 +1128,14 @@ struct Chain::MaximumFeeEstimationTargetBlocksResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(94b212197c6f8400, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(cde0d070d0529b10, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::MempoolMinFeeParams {
+struct UnstableChain::MempoolMinFeeParams {
   MempoolMinFeeParams() = delete;
 
   class Reader;
@@ -1142,14 +1143,14 @@ struct Chain::MempoolMinFeeParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(99a850de2d74024c, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e8ca93597fa52cde, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::MempoolMinFeeResults {
+struct UnstableChain::MempoolMinFeeResults {
   MempoolMinFeeResults() = delete;
 
   class Reader;
@@ -1157,14 +1158,14 @@ struct Chain::MempoolMinFeeResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a9e90a6c044e3fed, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(bd8b50fad880e0c9, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RelayMinFeeParams {
+struct UnstableChain::RelayMinFeeParams {
   RelayMinFeeParams() = delete;
 
   class Reader;
@@ -1172,14 +1173,14 @@ struct Chain::RelayMinFeeParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ecb09777f642a0fb, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(96662494101138d3, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RelayMinFeeResults {
+struct UnstableChain::RelayMinFeeResults {
   RelayMinFeeResults() = delete;
 
   class Reader;
@@ -1187,14 +1188,14 @@ struct Chain::RelayMinFeeResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e8598d179641a635, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(f5479596a74b6ec8, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RelayIncrementalFeeParams {
+struct UnstableChain::RelayIncrementalFeeParams {
   RelayIncrementalFeeParams() = delete;
 
   class Reader;
@@ -1202,14 +1203,14 @@ struct Chain::RelayIncrementalFeeParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d57d2b05f815e833, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(a7548e8b7ea81fee, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RelayIncrementalFeeResults {
+struct UnstableChain::RelayIncrementalFeeResults {
   RelayIncrementalFeeResults() = delete;
 
   class Reader;
@@ -1217,14 +1218,14 @@ struct Chain::RelayIncrementalFeeResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a4169a4c771c080d, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(bb2f2ced1a667810, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RelayDustFeeParams {
+struct UnstableChain::RelayDustFeeParams {
   RelayDustFeeParams() = delete;
 
   class Reader;
@@ -1232,14 +1233,14 @@ struct Chain::RelayDustFeeParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8d6c280c8a190a4a, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(fac9176922267f0e, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RelayDustFeeResults {
+struct UnstableChain::RelayDustFeeResults {
   RelayDustFeeResults() = delete;
 
   class Reader;
@@ -1247,14 +1248,14 @@ struct Chain::RelayDustFeeResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(cabc9d37f47be255, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(da01774dea373f0b, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HavePrunedParams {
+struct UnstableChain::HavePrunedParams {
   HavePrunedParams() = delete;
 
   class Reader;
@@ -1262,14 +1263,14 @@ struct Chain::HavePrunedParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ca4402cf19cd76a0, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e7cf341de9c98033, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HavePrunedResults {
+struct UnstableChain::HavePrunedResults {
   HavePrunedResults() = delete;
 
   class Reader;
@@ -1277,14 +1278,14 @@ struct Chain::HavePrunedResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(c6c469852cbc148f, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(c91b0ab30f16f327, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetPruneHeightParams {
+struct UnstableChain::GetPruneHeightParams {
   GetPruneHeightParams() = delete;
 
   class Reader;
@@ -1292,14 +1293,14 @@ struct Chain::GetPruneHeightParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e2e96a91c6e0f853, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(f25f3b483de6a938, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetPruneHeightResults {
+struct UnstableChain::GetPruneHeightResults {
   GetPruneHeightResults() = delete;
 
   class Reader;
@@ -1307,14 +1308,14 @@ struct Chain::GetPruneHeightResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d114851be2a468c4, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(9ec50d518f7fbd1c, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsReadyToBroadcastParams {
+struct UnstableChain::IsReadyToBroadcastParams {
   IsReadyToBroadcastParams() = delete;
 
   class Reader;
@@ -1322,14 +1323,14 @@ struct Chain::IsReadyToBroadcastParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a02d0d464eb9790f, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(92a4fc57f2f31e77, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsReadyToBroadcastResults {
+struct UnstableChain::IsReadyToBroadcastResults {
   IsReadyToBroadcastResults() = delete;
 
   class Reader;
@@ -1337,14 +1338,14 @@ struct Chain::IsReadyToBroadcastResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(bcc779d9f1a3be56, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(b6b1cf5be719e111, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsInitialBlockDownloadParams {
+struct UnstableChain::IsInitialBlockDownloadParams {
   IsInitialBlockDownloadParams() = delete;
 
   class Reader;
@@ -1352,14 +1353,14 @@ struct Chain::IsInitialBlockDownloadParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8f0563e4e96da276, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(dbb7d063cae752e4, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::IsInitialBlockDownloadResults {
+struct UnstableChain::IsInitialBlockDownloadResults {
   IsInitialBlockDownloadResults() = delete;
 
   class Reader;
@@ -1367,14 +1368,14 @@ struct Chain::IsInitialBlockDownloadResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(cc3025ced81bec22, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(c8d10b8afb40f8ea, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::ShutdownRequestedParams {
+struct UnstableChain::ShutdownRequestedParams {
   ShutdownRequestedParams() = delete;
 
   class Reader;
@@ -1382,14 +1383,14 @@ struct Chain::ShutdownRequestedParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b87b455494bb15e3, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(94cf4c7eb1c05a58, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::ShutdownRequestedResults {
+struct UnstableChain::ShutdownRequestedResults {
   ShutdownRequestedResults() = delete;
 
   class Reader;
@@ -1397,14 +1398,14 @@ struct Chain::ShutdownRequestedResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e3862c447c3467c8, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(993039338da701fa, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::InitMessageParams {
+struct UnstableChain::InitMessageParams {
   InitMessageParams() = delete;
 
   class Reader;
@@ -1412,14 +1413,14 @@ struct Chain::InitMessageParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9a55784320a8b4ad, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(845d6ad1d283487e, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::InitMessageResults {
+struct UnstableChain::InitMessageResults {
   InitMessageResults() = delete;
 
   class Reader;
@@ -1427,14 +1428,14 @@ struct Chain::InitMessageResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ef6664aea6ea9dd2, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(c5b95110c09623cf, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::InitWarningParams {
+struct UnstableChain::InitWarningParams {
   InitWarningParams() = delete;
 
   class Reader;
@@ -1442,14 +1443,14 @@ struct Chain::InitWarningParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8639d472fa766702, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(85fe3eb5fa9b2b46, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::InitWarningResults {
+struct UnstableChain::InitWarningResults {
   InitWarningResults() = delete;
 
   class Reader;
@@ -1457,14 +1458,14 @@ struct Chain::InitWarningResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8631e66b88321dbd, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(85fb1a284f587793, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::InitErrorParams {
+struct UnstableChain::InitErrorParams {
   InitErrorParams() = delete;
 
   class Reader;
@@ -1472,14 +1473,14 @@ struct Chain::InitErrorParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9be2b99e6805ed93, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(a93ccffd1726330b, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::InitErrorResults {
+struct UnstableChain::InitErrorResults {
   InitErrorResults() = delete;
 
   class Reader;
@@ -1487,14 +1488,14 @@ struct Chain::InitErrorResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a41100dace8f6862, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(96ae9662cb8f667d, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::ShowProgressParams {
+struct UnstableChain::ShowProgressParams {
   ShowProgressParams() = delete;
 
   class Reader;
@@ -1502,14 +1503,14 @@ struct Chain::ShowProgressParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(fb20e81fad00db17, 1, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(85962aa9f705fc17, 1, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::ShowProgressResults {
+struct UnstableChain::ShowProgressResults {
   ShowProgressResults() = delete;
 
   class Reader;
@@ -1517,14 +1518,14 @@ struct Chain::ShowProgressResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a2fc06de1146ab56, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(9975ef8a0c9fc496, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HandleNotificationsParams {
+struct UnstableChain::HandleNotificationsParams {
   HandleNotificationsParams() = delete;
 
   class Reader;
@@ -1532,14 +1533,14 @@ struct Chain::HandleNotificationsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a2255cdd442070dc, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(fdef4eb695489d72, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HandleNotificationsResults {
+struct UnstableChain::HandleNotificationsResults {
   HandleNotificationsResults() = delete;
 
   class Reader;
@@ -1547,14 +1548,14 @@ struct Chain::HandleNotificationsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(806121fc88fc0ffa, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e239340d0eedff58, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::WaitForNotificationsIfTipChangedParams {
+struct UnstableChain::WaitForNotificationsIfTipChangedParams {
   WaitForNotificationsIfTipChangedParams() = delete;
 
   class Reader;
@@ -1562,14 +1563,14 @@ struct Chain::WaitForNotificationsIfTipChangedParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b9fd6e0c0b821bcc, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(a7aa156329e2ab16, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::WaitForNotificationsIfTipChangedResults {
+struct UnstableChain::WaitForNotificationsIfTipChangedResults {
   WaitForNotificationsIfTipChangedResults() = delete;
 
   class Reader;
@@ -1577,14 +1578,14 @@ struct Chain::WaitForNotificationsIfTipChangedResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d14ecbdbc7a11b28, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(cefccb3ce2cc589c, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::WaitForNotificationsParams {
+struct UnstableChain::WaitForNotificationsParams {
   WaitForNotificationsParams() = delete;
 
   class Reader;
@@ -1592,14 +1593,14 @@ struct Chain::WaitForNotificationsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(871e82b6ddcad596, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(a297d6e279956fc0, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::WaitForNotificationsResults {
+struct UnstableChain::WaitForNotificationsResults {
   WaitForNotificationsResults() = delete;
 
   class Reader;
@@ -1607,14 +1608,14 @@ struct Chain::WaitForNotificationsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a8ea11695815410e, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(87b750183cfa4d81, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HandleRpcParams {
+struct UnstableChain::HandleRpcParams {
   HandleRpcParams() = delete;
 
   class Reader;
@@ -1622,14 +1623,14 @@ struct Chain::HandleRpcParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e9330ca0a091134e, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(8676c3a936d05729, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HandleRpcResults {
+struct UnstableChain::HandleRpcResults {
   HandleRpcResults() = delete;
 
   class Reader;
@@ -1637,14 +1638,14 @@ struct Chain::HandleRpcResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e1e38afc108e6e9e, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(e4d263762e60e848, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RpcEnableDeprecatedParams {
+struct UnstableChain::RpcEnableDeprecatedParams {
   RpcEnableDeprecatedParams() = delete;
 
   class Reader;
@@ -1652,14 +1653,14 @@ struct Chain::RpcEnableDeprecatedParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9f5d40ca3c7aa8ce, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(aee21e1bb260f48e, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RpcEnableDeprecatedResults {
+struct UnstableChain::RpcEnableDeprecatedResults {
   RpcEnableDeprecatedResults() = delete;
 
   class Reader;
@@ -1667,14 +1668,14 @@ struct Chain::RpcEnableDeprecatedResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ca9b4173d6555a3a, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(b60a4cf7af868b8c, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetSettingParams {
+struct UnstableChain::GetSettingParams {
   GetSettingParams() = delete;
 
   class Reader;
@@ -1682,14 +1683,14 @@ struct Chain::GetSettingParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8a7cb38770ea1dc7, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(9fab9c204b9915db, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetSettingResults {
+struct UnstableChain::GetSettingResults {
   GetSettingResults() = delete;
 
   class Reader;
@@ -1697,14 +1698,14 @@ struct Chain::GetSettingResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(cb2d74a781da45fb, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(fc565397147cd120, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetSettingsListParams {
+struct UnstableChain::GetSettingsListParams {
   GetSettingsListParams() = delete;
 
   class Reader;
@@ -1712,14 +1713,14 @@ struct Chain::GetSettingsListParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d6c79a2b011687a4, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(956af5fa0cbcf92a, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetSettingsListResults {
+struct UnstableChain::GetSettingsListResults {
   GetSettingsListResults() = delete;
 
   class Reader;
@@ -1727,14 +1728,14 @@ struct Chain::GetSettingsListResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f4df0de0d5fcfa9f, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(b73f2bac49f46520, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetRwSettingParams {
+struct UnstableChain::GetRwSettingParams {
   GetRwSettingParams() = delete;
 
   class Reader;
@@ -1742,14 +1743,14 @@ struct Chain::GetRwSettingParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9cab47bb6fb688ed, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(8e13773a4976d751, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::GetRwSettingResults {
+struct UnstableChain::GetRwSettingResults {
   GetRwSettingResults() = delete;
 
   class Reader;
@@ -1757,14 +1758,14 @@ struct Chain::GetRwSettingResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f46b18464e6581b4, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(dc30414a24a706f7, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::UpdateRwSettingParams {
+struct UnstableChain::UpdateRwSettingParams {
   UpdateRwSettingParams() = delete;
 
   class Reader;
@@ -1772,14 +1773,14 @@ struct Chain::UpdateRwSettingParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(edc5de233d78be56, 0, 3)
+    CAPNP_DECLARE_STRUCT_HEADER(b7549b4c9f4098cd, 0, 3)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::UpdateRwSettingResults {
+struct UnstableChain::UpdateRwSettingResults {
   UpdateRwSettingResults() = delete;
 
   class Reader;
@@ -1787,14 +1788,14 @@ struct Chain::UpdateRwSettingResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e433806291673abc, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(d28e65d7ed8d5024, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::OverwriteRwSettingParams {
+struct UnstableChain::OverwriteRwSettingParams {
   OverwriteRwSettingParams() = delete;
 
   class Reader;
@@ -1802,14 +1803,14 @@ struct Chain::OverwriteRwSettingParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b0739496216e3f0a, 1, 3)
+    CAPNP_DECLARE_STRUCT_HEADER(c4c01d5be4506ba3, 1, 3)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::OverwriteRwSettingResults {
+struct UnstableChain::OverwriteRwSettingResults {
   OverwriteRwSettingResults() = delete;
 
   class Reader;
@@ -1817,14 +1818,14 @@ struct Chain::OverwriteRwSettingResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(c3290a8c65fc071a, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(d5d1ffb267097225, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::DeleteRwSettingsParams {
+struct UnstableChain::DeleteRwSettingsParams {
   DeleteRwSettingsParams() = delete;
 
   class Reader;
@@ -1832,14 +1833,14 @@ struct Chain::DeleteRwSettingsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(991e051a66900948, 1, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(99874c1f29c4588f, 1, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::DeleteRwSettingsResults {
+struct UnstableChain::DeleteRwSettingsResults {
   DeleteRwSettingsResults() = delete;
 
   class Reader;
@@ -1847,14 +1848,14 @@ struct Chain::DeleteRwSettingsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b84228226750d1ae, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(daddd3ab76de5447, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RequestMempoolTransactionsParams {
+struct UnstableChain::RequestMempoolTransactionsParams {
   RequestMempoolTransactionsParams() = delete;
 
   class Reader;
@@ -1862,14 +1863,14 @@ struct Chain::RequestMempoolTransactionsParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(abbfa71ec513d736, 0, 2)
+    CAPNP_DECLARE_STRUCT_HEADER(c1f9672f7316a4d1, 0, 2)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::RequestMempoolTransactionsResults {
+struct UnstableChain::RequestMempoolTransactionsResults {
   RequestMempoolTransactionsResults() = delete;
 
   class Reader;
@@ -1877,14 +1878,14 @@ struct Chain::RequestMempoolTransactionsResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f43104fc2dce8958, 0, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(b9da1e6f9a9e0652, 0, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasAssumedValidChainParams {
+struct UnstableChain::HasAssumedValidChainParams {
   HasAssumedValidChainParams() = delete;
 
   class Reader;
@@ -1892,14 +1893,14 @@ struct Chain::HasAssumedValidChainParams {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9a96c8b9d2494f8e, 0, 1)
+    CAPNP_DECLARE_STRUCT_HEADER(c20ca9c4005198f0, 0, 1)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
   };
 };
 
-struct Chain::HasAssumedValidChainResults {
+struct UnstableChain::HasAssumedValidChainResults {
   HasAssumedValidChainResults() = delete;
 
   class Reader;
@@ -1907,7 +1908,7 @@ struct Chain::HasAssumedValidChainResults {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(dd00f6ed4c209748, 1, 0)
+    CAPNP_DECLARE_STRUCT_HEADER(f202747f8796027a, 1, 0)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
@@ -2155,279 +2156,6 @@ struct ChainNotifications::ChainStateFlushedResults {
   };
 };
 
-struct ChainClient {
-  ChainClient() = delete;
-
-#if !CAPNP_LITE
-  class Client;
-  class Server;
-#endif  // !CAPNP_LITE
-
-  struct DestroyParams;
-  struct DestroyResults;
-  struct RegisterRpcsParams;
-  struct RegisterRpcsResults;
-  struct VerifyParams;
-  struct VerifyResults;
-  struct LoadParams;
-  struct LoadResults;
-  struct StartParams;
-  struct StartResults;
-  struct StopParams;
-  struct StopResults;
-  struct SetMockTimeParams;
-  struct SetMockTimeResults;
-  struct SchedulerMockForwardParams;
-  struct SchedulerMockForwardResults;
-
-  #if !CAPNP_LITE
-  struct _capnpPrivate {
-    CAPNP_DECLARE_INTERFACE_HEADER(e12e54f4b0c4b578)
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-  };
-  #endif  // !CAPNP_LITE
-};
-
-struct ChainClient::DestroyParams {
-  DestroyParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(e8f9f8bf27e95fc1, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::DestroyResults {
-  DestroyResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f9c53a9e790c564e, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::RegisterRpcsParams {
-  RegisterRpcsParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d34f6e52e70db164, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::RegisterRpcsResults {
-  RegisterRpcsResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8f4b15df7098474c, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::VerifyParams {
-  VerifyParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(bf3e25c1bfcfa70e, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::VerifyResults {
-  VerifyResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(ed57f56e163ab031, 1, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::LoadParams {
-  LoadParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(b42ede140fb264c2, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::LoadResults {
-  LoadResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(88bf004c8e0970a5, 1, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::StartParams {
-  StartParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(f3a8e892655b137c, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::StartResults {
-  StartResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8437ab7ac0a25ecf, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::StopParams {
-  StopParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(8466a3d3782b6520, 0, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::StopResults {
-  StopResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(c223290e66ec5104, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::SetMockTimeParams {
-  SetMockTimeParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(d88aef3ba6d1ddec, 1, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::SetMockTimeResults {
-  SetMockTimeResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(a21751776afcf485, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::SchedulerMockForwardParams {
-  SchedulerMockForwardParams() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(bcb385f23ea5b1c6, 1, 1)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
-struct ChainClient::SchedulerMockForwardResults {
-  SchedulerMockForwardResults() = delete;
-
-  class Reader;
-  class Builder;
-  class Pipeline;
-
-  struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(eaf54c797a607fd5, 0, 0)
-    #if !CAPNP_LITE
-    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
-    #endif  // !CAPNP_LITE
-  };
-};
-
 struct RPCCommand {
   RPCCommand() = delete;
 
@@ -2575,7 +2303,7 @@ struct BlockInfo {
   class Pipeline;
 
   struct _capnpPrivate {
-    CAPNP_DECLARE_STRUCT_HEADER(9515caf33b457880, 2, 4)
+    CAPNP_DECLARE_STRUCT_HEADER(9515caf33b457880, 3, 4)
     #if !CAPNP_LITE
     static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
     #endif  // !CAPNP_LITE
@@ -2966,18 +2694,6 @@ public:
 
   ::capnp::Request< ::ipc::capnp::messages::Chain::DestroyParams,  ::ipc::capnp::messages::Chain::DestroyResults> destroyRequest(
       ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetHeightParams,  ::ipc::capnp::messages::Chain::GetHeightResults> getHeightRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetBlockHashParams,  ::ipc::capnp::messages::Chain::GetBlockHashResults> getBlockHashRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HaveBlockOnDiskParams,  ::ipc::capnp::messages::Chain::HaveBlockOnDiskResults> haveBlockOnDiskRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::FindLocatorForkParams,  ::ipc::capnp::messages::Chain::FindLocatorForkResults> findLocatorForkRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HasBlockFilterIndexParams,  ::ipc::capnp::messages::Chain::HasBlockFilterIndexResults> hasBlockFilterIndexRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::BlockFilterMatchesAnyParams,  ::ipc::capnp::messages::Chain::BlockFilterMatchesAnyResults> blockFilterMatchesAnyRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
   ::capnp::Request< ::ipc::capnp::messages::Chain::FindBlockParams,  ::ipc::capnp::messages::Chain::FindBlockResults> findBlockRequest(
       ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
   ::capnp::Request< ::ipc::capnp::messages::Chain::FindFirstBlockWithTimeAndHeightParams,  ::ipc::capnp::messages::Chain::FindFirstBlockWithTimeAndHeightResults> findFirstBlockWithTimeAndHeightRequest(
@@ -2987,86 +2703,6 @@ public:
   ::capnp::Request< ::ipc::capnp::messages::Chain::FindAncestorByHashParams,  ::ipc::capnp::messages::Chain::FindAncestorByHashResults> findAncestorByHashRequest(
       ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
   ::capnp::Request< ::ipc::capnp::messages::Chain::FindCommonAncestorParams,  ::ipc::capnp::messages::Chain::FindCommonAncestorResults> findCommonAncestorRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::FindCoinsParams,  ::ipc::capnp::messages::Chain::FindCoinsResults> findCoinsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GuessVerificationProgressParams,  ::ipc::capnp::messages::Chain::GuessVerificationProgressResults> guessVerificationProgressRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HasBlocksParams,  ::ipc::capnp::messages::Chain::HasBlocksResults> hasBlocksRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::IsRBFOptInParams,  ::ipc::capnp::messages::Chain::IsRBFOptInResults> isRBFOptInRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::IsInMempoolParams,  ::ipc::capnp::messages::Chain::IsInMempoolResults> isInMempoolRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HasDescendantsInMempoolParams,  ::ipc::capnp::messages::Chain::HasDescendantsInMempoolResults> hasDescendantsInMempoolRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::BroadcastTransactionParams,  ::ipc::capnp::messages::Chain::BroadcastTransactionResults> broadcastTransactionRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetTransactionAncestryParams,  ::ipc::capnp::messages::Chain::GetTransactionAncestryResults> getTransactionAncestryRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::CalculateIndividualBumpFeesParams,  ::ipc::capnp::messages::Chain::CalculateIndividualBumpFeesResults> calculateIndividualBumpFeesRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::CalculateCombinedBumpFeeParams,  ::ipc::capnp::messages::Chain::CalculateCombinedBumpFeeResults> calculateCombinedBumpFeeRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetPackageLimitsParams,  ::ipc::capnp::messages::Chain::GetPackageLimitsResults> getPackageLimitsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::CheckChainLimitsParams,  ::ipc::capnp::messages::Chain::CheckChainLimitsResults> checkChainLimitsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetFeeRateEstimateParams,  ::ipc::capnp::messages::Chain::GetFeeRateEstimateResults> getFeeRateEstimateRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::MaximumFeeEstimationTargetBlocksParams,  ::ipc::capnp::messages::Chain::MaximumFeeEstimationTargetBlocksResults> maximumFeeEstimationTargetBlocksRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::MempoolMinFeeParams,  ::ipc::capnp::messages::Chain::MempoolMinFeeResults> mempoolMinFeeRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::RelayMinFeeParams,  ::ipc::capnp::messages::Chain::RelayMinFeeResults> relayMinFeeRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::RelayIncrementalFeeParams,  ::ipc::capnp::messages::Chain::RelayIncrementalFeeResults> relayIncrementalFeeRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::RelayDustFeeParams,  ::ipc::capnp::messages::Chain::RelayDustFeeResults> relayDustFeeRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HavePrunedParams,  ::ipc::capnp::messages::Chain::HavePrunedResults> havePrunedRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetPruneHeightParams,  ::ipc::capnp::messages::Chain::GetPruneHeightResults> getPruneHeightRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::IsReadyToBroadcastParams,  ::ipc::capnp::messages::Chain::IsReadyToBroadcastResults> isReadyToBroadcastRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::IsInitialBlockDownloadParams,  ::ipc::capnp::messages::Chain::IsInitialBlockDownloadResults> isInitialBlockDownloadRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::ShutdownRequestedParams,  ::ipc::capnp::messages::Chain::ShutdownRequestedResults> shutdownRequestedRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::InitMessageParams,  ::ipc::capnp::messages::Chain::InitMessageResults> initMessageRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::InitWarningParams,  ::ipc::capnp::messages::Chain::InitWarningResults> initWarningRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::InitErrorParams,  ::ipc::capnp::messages::Chain::InitErrorResults> initErrorRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::ShowProgressParams,  ::ipc::capnp::messages::Chain::ShowProgressResults> showProgressRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HandleNotificationsParams,  ::ipc::capnp::messages::Chain::HandleNotificationsResults> handleNotificationsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::WaitForNotificationsIfTipChangedParams,  ::ipc::capnp::messages::Chain::WaitForNotificationsIfTipChangedResults> waitForNotificationsIfTipChangedRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::WaitForNotificationsParams,  ::ipc::capnp::messages::Chain::WaitForNotificationsResults> waitForNotificationsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HandleRpcParams,  ::ipc::capnp::messages::Chain::HandleRpcResults> handleRpcRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::RpcEnableDeprecatedParams,  ::ipc::capnp::messages::Chain::RpcEnableDeprecatedResults> rpcEnableDeprecatedRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetSettingParams,  ::ipc::capnp::messages::Chain::GetSettingResults> getSettingRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetSettingsListParams,  ::ipc::capnp::messages::Chain::GetSettingsListResults> getSettingsListRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::GetRwSettingParams,  ::ipc::capnp::messages::Chain::GetRwSettingResults> getRwSettingRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::UpdateRwSettingParams,  ::ipc::capnp::messages::Chain::UpdateRwSettingResults> updateRwSettingRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::OverwriteRwSettingParams,  ::ipc::capnp::messages::Chain::OverwriteRwSettingResults> overwriteRwSettingRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::DeleteRwSettingsParams,  ::ipc::capnp::messages::Chain::DeleteRwSettingsResults> deleteRwSettingsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::RequestMempoolTransactionsParams,  ::ipc::capnp::messages::Chain::RequestMempoolTransactionsResults> requestMempoolTransactionsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::Chain::HasAssumedValidChainParams,  ::ipc::capnp::messages::Chain::HasAssumedValidChainResults> hasAssumedValidChainRequest(
       ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
 
 protected:
@@ -3088,30 +2724,6 @@ protected:
   typedef  ::ipc::capnp::messages::Chain::DestroyResults DestroyResults;
   typedef ::capnp::CallContext<DestroyParams, DestroyResults> DestroyContext;
   virtual ::kj::Promise<void> destroy(DestroyContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetHeightParams GetHeightParams;
-  typedef  ::ipc::capnp::messages::Chain::GetHeightResults GetHeightResults;
-  typedef ::capnp::CallContext<GetHeightParams, GetHeightResults> GetHeightContext;
-  virtual ::kj::Promise<void> getHeight(GetHeightContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetBlockHashParams GetBlockHashParams;
-  typedef  ::ipc::capnp::messages::Chain::GetBlockHashResults GetBlockHashResults;
-  typedef ::capnp::CallContext<GetBlockHashParams, GetBlockHashResults> GetBlockHashContext;
-  virtual ::kj::Promise<void> getBlockHash(GetBlockHashContext context);
-  typedef  ::ipc::capnp::messages::Chain::HaveBlockOnDiskParams HaveBlockOnDiskParams;
-  typedef  ::ipc::capnp::messages::Chain::HaveBlockOnDiskResults HaveBlockOnDiskResults;
-  typedef ::capnp::CallContext<HaveBlockOnDiskParams, HaveBlockOnDiskResults> HaveBlockOnDiskContext;
-  virtual ::kj::Promise<void> haveBlockOnDisk(HaveBlockOnDiskContext context);
-  typedef  ::ipc::capnp::messages::Chain::FindLocatorForkParams FindLocatorForkParams;
-  typedef  ::ipc::capnp::messages::Chain::FindLocatorForkResults FindLocatorForkResults;
-  typedef ::capnp::CallContext<FindLocatorForkParams, FindLocatorForkResults> FindLocatorForkContext;
-  virtual ::kj::Promise<void> findLocatorFork(FindLocatorForkContext context);
-  typedef  ::ipc::capnp::messages::Chain::HasBlockFilterIndexParams HasBlockFilterIndexParams;
-  typedef  ::ipc::capnp::messages::Chain::HasBlockFilterIndexResults HasBlockFilterIndexResults;
-  typedef ::capnp::CallContext<HasBlockFilterIndexParams, HasBlockFilterIndexResults> HasBlockFilterIndexContext;
-  virtual ::kj::Promise<void> hasBlockFilterIndex(HasBlockFilterIndexContext context);
-  typedef  ::ipc::capnp::messages::Chain::BlockFilterMatchesAnyParams BlockFilterMatchesAnyParams;
-  typedef  ::ipc::capnp::messages::Chain::BlockFilterMatchesAnyResults BlockFilterMatchesAnyResults;
-  typedef ::capnp::CallContext<BlockFilterMatchesAnyParams, BlockFilterMatchesAnyResults> BlockFilterMatchesAnyContext;
-  virtual ::kj::Promise<void> blockFilterMatchesAny(BlockFilterMatchesAnyContext context);
   typedef  ::ipc::capnp::messages::Chain::FindBlockParams FindBlockParams;
   typedef  ::ipc::capnp::messages::Chain::FindBlockResults FindBlockResults;
   typedef ::capnp::CallContext<FindBlockParams, FindBlockResults> FindBlockContext;
@@ -3132,166 +2744,6 @@ protected:
   typedef  ::ipc::capnp::messages::Chain::FindCommonAncestorResults FindCommonAncestorResults;
   typedef ::capnp::CallContext<FindCommonAncestorParams, FindCommonAncestorResults> FindCommonAncestorContext;
   virtual ::kj::Promise<void> findCommonAncestor(FindCommonAncestorContext context);
-  typedef  ::ipc::capnp::messages::Chain::FindCoinsParams FindCoinsParams;
-  typedef  ::ipc::capnp::messages::Chain::FindCoinsResults FindCoinsResults;
-  typedef ::capnp::CallContext<FindCoinsParams, FindCoinsResults> FindCoinsContext;
-  virtual ::kj::Promise<void> findCoins(FindCoinsContext context);
-  typedef  ::ipc::capnp::messages::Chain::GuessVerificationProgressParams GuessVerificationProgressParams;
-  typedef  ::ipc::capnp::messages::Chain::GuessVerificationProgressResults GuessVerificationProgressResults;
-  typedef ::capnp::CallContext<GuessVerificationProgressParams, GuessVerificationProgressResults> GuessVerificationProgressContext;
-  virtual ::kj::Promise<void> guessVerificationProgress(GuessVerificationProgressContext context);
-  typedef  ::ipc::capnp::messages::Chain::HasBlocksParams HasBlocksParams;
-  typedef  ::ipc::capnp::messages::Chain::HasBlocksResults HasBlocksResults;
-  typedef ::capnp::CallContext<HasBlocksParams, HasBlocksResults> HasBlocksContext;
-  virtual ::kj::Promise<void> hasBlocks(HasBlocksContext context);
-  typedef  ::ipc::capnp::messages::Chain::IsRBFOptInParams IsRBFOptInParams;
-  typedef  ::ipc::capnp::messages::Chain::IsRBFOptInResults IsRBFOptInResults;
-  typedef ::capnp::CallContext<IsRBFOptInParams, IsRBFOptInResults> IsRBFOptInContext;
-  virtual ::kj::Promise<void> isRBFOptIn(IsRBFOptInContext context);
-  typedef  ::ipc::capnp::messages::Chain::IsInMempoolParams IsInMempoolParams;
-  typedef  ::ipc::capnp::messages::Chain::IsInMempoolResults IsInMempoolResults;
-  typedef ::capnp::CallContext<IsInMempoolParams, IsInMempoolResults> IsInMempoolContext;
-  virtual ::kj::Promise<void> isInMempool(IsInMempoolContext context);
-  typedef  ::ipc::capnp::messages::Chain::HasDescendantsInMempoolParams HasDescendantsInMempoolParams;
-  typedef  ::ipc::capnp::messages::Chain::HasDescendantsInMempoolResults HasDescendantsInMempoolResults;
-  typedef ::capnp::CallContext<HasDescendantsInMempoolParams, HasDescendantsInMempoolResults> HasDescendantsInMempoolContext;
-  virtual ::kj::Promise<void> hasDescendantsInMempool(HasDescendantsInMempoolContext context);
-  typedef  ::ipc::capnp::messages::Chain::BroadcastTransactionParams BroadcastTransactionParams;
-  typedef  ::ipc::capnp::messages::Chain::BroadcastTransactionResults BroadcastTransactionResults;
-  typedef ::capnp::CallContext<BroadcastTransactionParams, BroadcastTransactionResults> BroadcastTransactionContext;
-  virtual ::kj::Promise<void> broadcastTransaction(BroadcastTransactionContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetTransactionAncestryParams GetTransactionAncestryParams;
-  typedef  ::ipc::capnp::messages::Chain::GetTransactionAncestryResults GetTransactionAncestryResults;
-  typedef ::capnp::CallContext<GetTransactionAncestryParams, GetTransactionAncestryResults> GetTransactionAncestryContext;
-  virtual ::kj::Promise<void> getTransactionAncestry(GetTransactionAncestryContext context);
-  typedef  ::ipc::capnp::messages::Chain::CalculateIndividualBumpFeesParams CalculateIndividualBumpFeesParams;
-  typedef  ::ipc::capnp::messages::Chain::CalculateIndividualBumpFeesResults CalculateIndividualBumpFeesResults;
-  typedef ::capnp::CallContext<CalculateIndividualBumpFeesParams, CalculateIndividualBumpFeesResults> CalculateIndividualBumpFeesContext;
-  virtual ::kj::Promise<void> calculateIndividualBumpFees(CalculateIndividualBumpFeesContext context);
-  typedef  ::ipc::capnp::messages::Chain::CalculateCombinedBumpFeeParams CalculateCombinedBumpFeeParams;
-  typedef  ::ipc::capnp::messages::Chain::CalculateCombinedBumpFeeResults CalculateCombinedBumpFeeResults;
-  typedef ::capnp::CallContext<CalculateCombinedBumpFeeParams, CalculateCombinedBumpFeeResults> CalculateCombinedBumpFeeContext;
-  virtual ::kj::Promise<void> calculateCombinedBumpFee(CalculateCombinedBumpFeeContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetPackageLimitsParams GetPackageLimitsParams;
-  typedef  ::ipc::capnp::messages::Chain::GetPackageLimitsResults GetPackageLimitsResults;
-  typedef ::capnp::CallContext<GetPackageLimitsParams, GetPackageLimitsResults> GetPackageLimitsContext;
-  virtual ::kj::Promise<void> getPackageLimits(GetPackageLimitsContext context);
-  typedef  ::ipc::capnp::messages::Chain::CheckChainLimitsParams CheckChainLimitsParams;
-  typedef  ::ipc::capnp::messages::Chain::CheckChainLimitsResults CheckChainLimitsResults;
-  typedef ::capnp::CallContext<CheckChainLimitsParams, CheckChainLimitsResults> CheckChainLimitsContext;
-  virtual ::kj::Promise<void> checkChainLimits(CheckChainLimitsContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetFeeRateEstimateParams GetFeeRateEstimateParams;
-  typedef  ::ipc::capnp::messages::Chain::GetFeeRateEstimateResults GetFeeRateEstimateResults;
-  typedef ::capnp::CallContext<GetFeeRateEstimateParams, GetFeeRateEstimateResults> GetFeeRateEstimateContext;
-  virtual ::kj::Promise<void> getFeeRateEstimate(GetFeeRateEstimateContext context);
-  typedef  ::ipc::capnp::messages::Chain::MaximumFeeEstimationTargetBlocksParams MaximumFeeEstimationTargetBlocksParams;
-  typedef  ::ipc::capnp::messages::Chain::MaximumFeeEstimationTargetBlocksResults MaximumFeeEstimationTargetBlocksResults;
-  typedef ::capnp::CallContext<MaximumFeeEstimationTargetBlocksParams, MaximumFeeEstimationTargetBlocksResults> MaximumFeeEstimationTargetBlocksContext;
-  virtual ::kj::Promise<void> maximumFeeEstimationTargetBlocks(MaximumFeeEstimationTargetBlocksContext context);
-  typedef  ::ipc::capnp::messages::Chain::MempoolMinFeeParams MempoolMinFeeParams;
-  typedef  ::ipc::capnp::messages::Chain::MempoolMinFeeResults MempoolMinFeeResults;
-  typedef ::capnp::CallContext<MempoolMinFeeParams, MempoolMinFeeResults> MempoolMinFeeContext;
-  virtual ::kj::Promise<void> mempoolMinFee(MempoolMinFeeContext context);
-  typedef  ::ipc::capnp::messages::Chain::RelayMinFeeParams RelayMinFeeParams;
-  typedef  ::ipc::capnp::messages::Chain::RelayMinFeeResults RelayMinFeeResults;
-  typedef ::capnp::CallContext<RelayMinFeeParams, RelayMinFeeResults> RelayMinFeeContext;
-  virtual ::kj::Promise<void> relayMinFee(RelayMinFeeContext context);
-  typedef  ::ipc::capnp::messages::Chain::RelayIncrementalFeeParams RelayIncrementalFeeParams;
-  typedef  ::ipc::capnp::messages::Chain::RelayIncrementalFeeResults RelayIncrementalFeeResults;
-  typedef ::capnp::CallContext<RelayIncrementalFeeParams, RelayIncrementalFeeResults> RelayIncrementalFeeContext;
-  virtual ::kj::Promise<void> relayIncrementalFee(RelayIncrementalFeeContext context);
-  typedef  ::ipc::capnp::messages::Chain::RelayDustFeeParams RelayDustFeeParams;
-  typedef  ::ipc::capnp::messages::Chain::RelayDustFeeResults RelayDustFeeResults;
-  typedef ::capnp::CallContext<RelayDustFeeParams, RelayDustFeeResults> RelayDustFeeContext;
-  virtual ::kj::Promise<void> relayDustFee(RelayDustFeeContext context);
-  typedef  ::ipc::capnp::messages::Chain::HavePrunedParams HavePrunedParams;
-  typedef  ::ipc::capnp::messages::Chain::HavePrunedResults HavePrunedResults;
-  typedef ::capnp::CallContext<HavePrunedParams, HavePrunedResults> HavePrunedContext;
-  virtual ::kj::Promise<void> havePruned(HavePrunedContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetPruneHeightParams GetPruneHeightParams;
-  typedef  ::ipc::capnp::messages::Chain::GetPruneHeightResults GetPruneHeightResults;
-  typedef ::capnp::CallContext<GetPruneHeightParams, GetPruneHeightResults> GetPruneHeightContext;
-  virtual ::kj::Promise<void> getPruneHeight(GetPruneHeightContext context);
-  typedef  ::ipc::capnp::messages::Chain::IsReadyToBroadcastParams IsReadyToBroadcastParams;
-  typedef  ::ipc::capnp::messages::Chain::IsReadyToBroadcastResults IsReadyToBroadcastResults;
-  typedef ::capnp::CallContext<IsReadyToBroadcastParams, IsReadyToBroadcastResults> IsReadyToBroadcastContext;
-  virtual ::kj::Promise<void> isReadyToBroadcast(IsReadyToBroadcastContext context);
-  typedef  ::ipc::capnp::messages::Chain::IsInitialBlockDownloadParams IsInitialBlockDownloadParams;
-  typedef  ::ipc::capnp::messages::Chain::IsInitialBlockDownloadResults IsInitialBlockDownloadResults;
-  typedef ::capnp::CallContext<IsInitialBlockDownloadParams, IsInitialBlockDownloadResults> IsInitialBlockDownloadContext;
-  virtual ::kj::Promise<void> isInitialBlockDownload(IsInitialBlockDownloadContext context);
-  typedef  ::ipc::capnp::messages::Chain::ShutdownRequestedParams ShutdownRequestedParams;
-  typedef  ::ipc::capnp::messages::Chain::ShutdownRequestedResults ShutdownRequestedResults;
-  typedef ::capnp::CallContext<ShutdownRequestedParams, ShutdownRequestedResults> ShutdownRequestedContext;
-  virtual ::kj::Promise<void> shutdownRequested(ShutdownRequestedContext context);
-  typedef  ::ipc::capnp::messages::Chain::InitMessageParams InitMessageParams;
-  typedef  ::ipc::capnp::messages::Chain::InitMessageResults InitMessageResults;
-  typedef ::capnp::CallContext<InitMessageParams, InitMessageResults> InitMessageContext;
-  virtual ::kj::Promise<void> initMessage(InitMessageContext context);
-  typedef  ::ipc::capnp::messages::Chain::InitWarningParams InitWarningParams;
-  typedef  ::ipc::capnp::messages::Chain::InitWarningResults InitWarningResults;
-  typedef ::capnp::CallContext<InitWarningParams, InitWarningResults> InitWarningContext;
-  virtual ::kj::Promise<void> initWarning(InitWarningContext context);
-  typedef  ::ipc::capnp::messages::Chain::InitErrorParams InitErrorParams;
-  typedef  ::ipc::capnp::messages::Chain::InitErrorResults InitErrorResults;
-  typedef ::capnp::CallContext<InitErrorParams, InitErrorResults> InitErrorContext;
-  virtual ::kj::Promise<void> initError(InitErrorContext context);
-  typedef  ::ipc::capnp::messages::Chain::ShowProgressParams ShowProgressParams;
-  typedef  ::ipc::capnp::messages::Chain::ShowProgressResults ShowProgressResults;
-  typedef ::capnp::CallContext<ShowProgressParams, ShowProgressResults> ShowProgressContext;
-  virtual ::kj::Promise<void> showProgress(ShowProgressContext context);
-  typedef  ::ipc::capnp::messages::Chain::HandleNotificationsParams HandleNotificationsParams;
-  typedef  ::ipc::capnp::messages::Chain::HandleNotificationsResults HandleNotificationsResults;
-  typedef ::capnp::CallContext<HandleNotificationsParams, HandleNotificationsResults> HandleNotificationsContext;
-  virtual ::kj::Promise<void> handleNotifications(HandleNotificationsContext context);
-  typedef  ::ipc::capnp::messages::Chain::WaitForNotificationsIfTipChangedParams WaitForNotificationsIfTipChangedParams;
-  typedef  ::ipc::capnp::messages::Chain::WaitForNotificationsIfTipChangedResults WaitForNotificationsIfTipChangedResults;
-  typedef ::capnp::CallContext<WaitForNotificationsIfTipChangedParams, WaitForNotificationsIfTipChangedResults> WaitForNotificationsIfTipChangedContext;
-  virtual ::kj::Promise<void> waitForNotificationsIfTipChanged(WaitForNotificationsIfTipChangedContext context);
-  typedef  ::ipc::capnp::messages::Chain::WaitForNotificationsParams WaitForNotificationsParams;
-  typedef  ::ipc::capnp::messages::Chain::WaitForNotificationsResults WaitForNotificationsResults;
-  typedef ::capnp::CallContext<WaitForNotificationsParams, WaitForNotificationsResults> WaitForNotificationsContext;
-  virtual ::kj::Promise<void> waitForNotifications(WaitForNotificationsContext context);
-  typedef  ::ipc::capnp::messages::Chain::HandleRpcParams HandleRpcParams;
-  typedef  ::ipc::capnp::messages::Chain::HandleRpcResults HandleRpcResults;
-  typedef ::capnp::CallContext<HandleRpcParams, HandleRpcResults> HandleRpcContext;
-  virtual ::kj::Promise<void> handleRpc(HandleRpcContext context);
-  typedef  ::ipc::capnp::messages::Chain::RpcEnableDeprecatedParams RpcEnableDeprecatedParams;
-  typedef  ::ipc::capnp::messages::Chain::RpcEnableDeprecatedResults RpcEnableDeprecatedResults;
-  typedef ::capnp::CallContext<RpcEnableDeprecatedParams, RpcEnableDeprecatedResults> RpcEnableDeprecatedContext;
-  virtual ::kj::Promise<void> rpcEnableDeprecated(RpcEnableDeprecatedContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetSettingParams GetSettingParams;
-  typedef  ::ipc::capnp::messages::Chain::GetSettingResults GetSettingResults;
-  typedef ::capnp::CallContext<GetSettingParams, GetSettingResults> GetSettingContext;
-  virtual ::kj::Promise<void> getSetting(GetSettingContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetSettingsListParams GetSettingsListParams;
-  typedef  ::ipc::capnp::messages::Chain::GetSettingsListResults GetSettingsListResults;
-  typedef ::capnp::CallContext<GetSettingsListParams, GetSettingsListResults> GetSettingsListContext;
-  virtual ::kj::Promise<void> getSettingsList(GetSettingsListContext context);
-  typedef  ::ipc::capnp::messages::Chain::GetRwSettingParams GetRwSettingParams;
-  typedef  ::ipc::capnp::messages::Chain::GetRwSettingResults GetRwSettingResults;
-  typedef ::capnp::CallContext<GetRwSettingParams, GetRwSettingResults> GetRwSettingContext;
-  virtual ::kj::Promise<void> getRwSetting(GetRwSettingContext context);
-  typedef  ::ipc::capnp::messages::Chain::UpdateRwSettingParams UpdateRwSettingParams;
-  typedef  ::ipc::capnp::messages::Chain::UpdateRwSettingResults UpdateRwSettingResults;
-  typedef ::capnp::CallContext<UpdateRwSettingParams, UpdateRwSettingResults> UpdateRwSettingContext;
-  virtual ::kj::Promise<void> updateRwSetting(UpdateRwSettingContext context);
-  typedef  ::ipc::capnp::messages::Chain::OverwriteRwSettingParams OverwriteRwSettingParams;
-  typedef  ::ipc::capnp::messages::Chain::OverwriteRwSettingResults OverwriteRwSettingResults;
-  typedef ::capnp::CallContext<OverwriteRwSettingParams, OverwriteRwSettingResults> OverwriteRwSettingContext;
-  virtual ::kj::Promise<void> overwriteRwSetting(OverwriteRwSettingContext context);
-  typedef  ::ipc::capnp::messages::Chain::DeleteRwSettingsParams DeleteRwSettingsParams;
-  typedef  ::ipc::capnp::messages::Chain::DeleteRwSettingsResults DeleteRwSettingsResults;
-  typedef ::capnp::CallContext<DeleteRwSettingsParams, DeleteRwSettingsResults> DeleteRwSettingsContext;
-  virtual ::kj::Promise<void> deleteRwSettings(DeleteRwSettingsContext context);
-  typedef  ::ipc::capnp::messages::Chain::RequestMempoolTransactionsParams RequestMempoolTransactionsParams;
-  typedef  ::ipc::capnp::messages::Chain::RequestMempoolTransactionsResults RequestMempoolTransactionsResults;
-  typedef ::capnp::CallContext<RequestMempoolTransactionsParams, RequestMempoolTransactionsResults> RequestMempoolTransactionsContext;
-  virtual ::kj::Promise<void> requestMempoolTransactions(RequestMempoolTransactionsContext context);
-  typedef  ::ipc::capnp::messages::Chain::HasAssumedValidChainParams HasAssumedValidChainParams;
-  typedef  ::ipc::capnp::messages::Chain::HasAssumedValidChainResults HasAssumedValidChainResults;
-  typedef ::capnp::CallContext<HasAssumedValidChainParams, HasAssumedValidChainResults> HasAssumedValidChainContext;
-  virtual ::kj::Promise<void> hasAssumedValidChain(HasAssumedValidChainContext context);
 
   inline  ::ipc::capnp::messages::Chain::Client thisCap() {
     return ::capnp::Capability::Server::thisCap()
@@ -3444,1025 +2896,6 @@ private:
 class Chain::DestroyResults::Pipeline {
 public:
   typedef DestroyResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::GetHeightParams::Reader {
-public:
-  typedef GetHeightParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::GetHeightParams::Builder {
-public:
-  typedef GetHeightParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::GetHeightParams::Pipeline {
-public:
-  typedef GetHeightParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::GetHeightResults::Reader {
-public:
-  typedef GetHeightResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline  ::int32_t getResult() const;
-
-  inline bool getHasResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::GetHeightResults::Builder {
-public:
-  typedef GetHeightResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline  ::int32_t getResult();
-  inline void setResult( ::int32_t value);
-
-  inline bool getHasResult();
-  inline void setHasResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::GetHeightResults::Pipeline {
-public:
-  typedef GetHeightResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::GetBlockHashParams::Reader {
-public:
-  typedef GetBlockHashParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::int32_t getHeight() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::GetBlockHashParams::Builder {
-public:
-  typedef GetBlockHashParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::int32_t getHeight();
-  inline void setHeight( ::int32_t value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::GetBlockHashParams::Pipeline {
-public:
-  typedef GetBlockHashParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::GetBlockHashResults::Reader {
-public:
-  typedef GetBlockHashResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasResult() const;
-  inline  ::capnp::Data::Reader getResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::GetBlockHashResults::Builder {
-public:
-  typedef GetBlockHashResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasResult();
-  inline  ::capnp::Data::Builder getResult();
-  inline void setResult( ::capnp::Data::Reader value);
-  inline  ::capnp::Data::Builder initResult(unsigned int size);
-  inline void adoptResult(::capnp::Orphan< ::capnp::Data>&& value);
-  inline ::capnp::Orphan< ::capnp::Data> disownResult();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::GetBlockHashResults::Pipeline {
-public:
-  typedef GetBlockHashResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::HaveBlockOnDiskParams::Reader {
-public:
-  typedef HaveBlockOnDiskParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::int32_t getHeight() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::HaveBlockOnDiskParams::Builder {
-public:
-  typedef HaveBlockOnDiskParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::int32_t getHeight();
-  inline void setHeight( ::int32_t value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::HaveBlockOnDiskParams::Pipeline {
-public:
-  typedef HaveBlockOnDiskParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::HaveBlockOnDiskResults::Reader {
-public:
-  typedef HaveBlockOnDiskResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::HaveBlockOnDiskResults::Builder {
-public:
-  typedef HaveBlockOnDiskResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult();
-  inline void setResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::HaveBlockOnDiskResults::Pipeline {
-public:
-  typedef HaveBlockOnDiskResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::FindLocatorForkParams::Reader {
-public:
-  typedef FindLocatorForkParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline bool hasLocator() const;
-  inline  ::capnp::Data::Reader getLocator() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::FindLocatorForkParams::Builder {
-public:
-  typedef FindLocatorForkParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline bool hasLocator();
-  inline  ::capnp::Data::Builder getLocator();
-  inline void setLocator( ::capnp::Data::Reader value);
-  inline  ::capnp::Data::Builder initLocator(unsigned int size);
-  inline void adoptLocator(::capnp::Orphan< ::capnp::Data>&& value);
-  inline ::capnp::Orphan< ::capnp::Data> disownLocator();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::FindLocatorForkParams::Pipeline {
-public:
-  typedef FindLocatorForkParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::FindLocatorForkResults::Reader {
-public:
-  typedef FindLocatorForkResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline  ::int32_t getResult() const;
-
-  inline bool getHasResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::FindLocatorForkResults::Builder {
-public:
-  typedef FindLocatorForkResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline  ::int32_t getResult();
-  inline void setResult( ::int32_t value);
-
-  inline bool getHasResult();
-  inline void setHasResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::FindLocatorForkResults::Pipeline {
-public:
-  typedef FindLocatorForkResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::HasBlockFilterIndexParams::Reader {
-public:
-  typedef HasBlockFilterIndexParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::uint8_t getFilterType() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::HasBlockFilterIndexParams::Builder {
-public:
-  typedef HasBlockFilterIndexParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::uint8_t getFilterType();
-  inline void setFilterType( ::uint8_t value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::HasBlockFilterIndexParams::Pipeline {
-public:
-  typedef HasBlockFilterIndexParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::HasBlockFilterIndexResults::Reader {
-public:
-  typedef HasBlockFilterIndexResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::HasBlockFilterIndexResults::Builder {
-public:
-  typedef HasBlockFilterIndexResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult();
-  inline void setResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::HasBlockFilterIndexResults::Pipeline {
-public:
-  typedef HasBlockFilterIndexResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::BlockFilterMatchesAnyParams::Reader {
-public:
-  typedef BlockFilterMatchesAnyParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::uint8_t getFilterType() const;
-
-  inline bool hasBlockHash() const;
-  inline  ::capnp::Data::Reader getBlockHash() const;
-
-  inline bool hasFilterSet() const;
-  inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader getFilterSet() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::BlockFilterMatchesAnyParams::Builder {
-public:
-  typedef BlockFilterMatchesAnyParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::uint8_t getFilterType();
-  inline void setFilterType( ::uint8_t value);
-
-  inline bool hasBlockHash();
-  inline  ::capnp::Data::Builder getBlockHash();
-  inline void setBlockHash( ::capnp::Data::Reader value);
-  inline  ::capnp::Data::Builder initBlockHash(unsigned int size);
-  inline void adoptBlockHash(::capnp::Orphan< ::capnp::Data>&& value);
-  inline ::capnp::Orphan< ::capnp::Data> disownBlockHash();
-
-  inline bool hasFilterSet();
-  inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder getFilterSet();
-  inline void setFilterSet( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value);
-  inline void setFilterSet(::kj::ArrayPtr<const  ::capnp::Data::Reader> value);
-  inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder initFilterSet(unsigned int size);
-  inline void adoptFilterSet(::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>&& value);
-  inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> disownFilterSet();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::BlockFilterMatchesAnyParams::Pipeline {
-public:
-  typedef BlockFilterMatchesAnyParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class Chain::BlockFilterMatchesAnyResults::Reader {
-public:
-  typedef BlockFilterMatchesAnyResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult() const;
-
-  inline bool getHasResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class Chain::BlockFilterMatchesAnyResults::Builder {
-public:
-  typedef BlockFilterMatchesAnyResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult();
-  inline void setResult(bool value);
-
-  inline bool getHasResult();
-  inline void setHasResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class Chain::BlockFilterMatchesAnyResults::Pipeline {
-public:
-  typedef BlockFilterMatchesAnyResults Pipelines;
 
   inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
   inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
@@ -5495,7 +3928,1351 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::FindCoinsParams::Reader {
+#if !CAPNP_LITE
+class UnstableChain::Client
+    : public virtual ::capnp::Capability::Client,
+      public virtual  ::ipc::capnp::messages::Chain::Client {
+public:
+  typedef UnstableChain Calls;
+  typedef UnstableChain Reads;
+
+  Client(decltype(nullptr));
+  explicit Client(::kj::Own< ::capnp::ClientHook>&& hook);
+  template <typename _t, typename = ::kj::EnableIf< ::kj::canConvert<_t*, Server*>()>>
+  Client(::kj::Own<_t>&& server);
+  template <typename _t, typename = ::kj::EnableIf< ::kj::canConvert<_t*, Client*>()>>
+  Client(::kj::Promise<_t>&& promise);
+  Client(::kj::Exception&& exception);
+  Client(Client&) = default;
+  Client(Client&&) = default;
+  Client& operator=(Client& other);
+  Client& operator=(Client&& other);
+
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetHeightParams,  ::ipc::capnp::messages::UnstableChain::GetHeightResults> getHeightRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetBlockHashParams,  ::ipc::capnp::messages::UnstableChain::GetBlockHashResults> getBlockHashRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HaveBlockOnDiskParams,  ::ipc::capnp::messages::UnstableChain::HaveBlockOnDiskResults> haveBlockOnDiskRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::FindLocatorForkParams,  ::ipc::capnp::messages::UnstableChain::FindLocatorForkResults> findLocatorForkRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HasBlockFilterIndexParams,  ::ipc::capnp::messages::UnstableChain::HasBlockFilterIndexResults> hasBlockFilterIndexRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::BlockFilterMatchesAnyParams,  ::ipc::capnp::messages::UnstableChain::BlockFilterMatchesAnyResults> blockFilterMatchesAnyRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::FindCoinsParams,  ::ipc::capnp::messages::UnstableChain::FindCoinsResults> findCoinsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GuessVerificationProgressParams,  ::ipc::capnp::messages::UnstableChain::GuessVerificationProgressResults> guessVerificationProgressRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HasBlocksParams,  ::ipc::capnp::messages::UnstableChain::HasBlocksResults> hasBlocksRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::IsRBFOptInParams,  ::ipc::capnp::messages::UnstableChain::IsRBFOptInResults> isRBFOptInRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::IsInMempoolParams,  ::ipc::capnp::messages::UnstableChain::IsInMempoolResults> isInMempoolRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HasDescendantsInMempoolParams,  ::ipc::capnp::messages::UnstableChain::HasDescendantsInMempoolResults> hasDescendantsInMempoolRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::BroadcastTransactionParams,  ::ipc::capnp::messages::UnstableChain::BroadcastTransactionResults> broadcastTransactionRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetTransactionAncestryParams,  ::ipc::capnp::messages::UnstableChain::GetTransactionAncestryResults> getTransactionAncestryRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::CalculateIndividualBumpFeesParams,  ::ipc::capnp::messages::UnstableChain::CalculateIndividualBumpFeesResults> calculateIndividualBumpFeesRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::CalculateCombinedBumpFeeParams,  ::ipc::capnp::messages::UnstableChain::CalculateCombinedBumpFeeResults> calculateCombinedBumpFeeRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetPackageLimitsParams,  ::ipc::capnp::messages::UnstableChain::GetPackageLimitsResults> getPackageLimitsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::CheckChainLimitsParams,  ::ipc::capnp::messages::UnstableChain::CheckChainLimitsResults> checkChainLimitsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetFeeRateEstimateParams,  ::ipc::capnp::messages::UnstableChain::GetFeeRateEstimateResults> getFeeRateEstimateRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::MaximumFeeEstimationTargetBlocksParams,  ::ipc::capnp::messages::UnstableChain::MaximumFeeEstimationTargetBlocksResults> maximumFeeEstimationTargetBlocksRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::MempoolMinFeeParams,  ::ipc::capnp::messages::UnstableChain::MempoolMinFeeResults> mempoolMinFeeRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::RelayMinFeeParams,  ::ipc::capnp::messages::UnstableChain::RelayMinFeeResults> relayMinFeeRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::RelayIncrementalFeeParams,  ::ipc::capnp::messages::UnstableChain::RelayIncrementalFeeResults> relayIncrementalFeeRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::RelayDustFeeParams,  ::ipc::capnp::messages::UnstableChain::RelayDustFeeResults> relayDustFeeRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HavePrunedParams,  ::ipc::capnp::messages::UnstableChain::HavePrunedResults> havePrunedRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetPruneHeightParams,  ::ipc::capnp::messages::UnstableChain::GetPruneHeightResults> getPruneHeightRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::IsReadyToBroadcastParams,  ::ipc::capnp::messages::UnstableChain::IsReadyToBroadcastResults> isReadyToBroadcastRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::IsInitialBlockDownloadParams,  ::ipc::capnp::messages::UnstableChain::IsInitialBlockDownloadResults> isInitialBlockDownloadRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::ShutdownRequestedParams,  ::ipc::capnp::messages::UnstableChain::ShutdownRequestedResults> shutdownRequestedRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::InitMessageParams,  ::ipc::capnp::messages::UnstableChain::InitMessageResults> initMessageRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::InitWarningParams,  ::ipc::capnp::messages::UnstableChain::InitWarningResults> initWarningRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::InitErrorParams,  ::ipc::capnp::messages::UnstableChain::InitErrorResults> initErrorRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::ShowProgressParams,  ::ipc::capnp::messages::UnstableChain::ShowProgressResults> showProgressRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HandleNotificationsParams,  ::ipc::capnp::messages::UnstableChain::HandleNotificationsResults> handleNotificationsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::WaitForNotificationsIfTipChangedParams,  ::ipc::capnp::messages::UnstableChain::WaitForNotificationsIfTipChangedResults> waitForNotificationsIfTipChangedRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::WaitForNotificationsParams,  ::ipc::capnp::messages::UnstableChain::WaitForNotificationsResults> waitForNotificationsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HandleRpcParams,  ::ipc::capnp::messages::UnstableChain::HandleRpcResults> handleRpcRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::RpcEnableDeprecatedParams,  ::ipc::capnp::messages::UnstableChain::RpcEnableDeprecatedResults> rpcEnableDeprecatedRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetSettingParams,  ::ipc::capnp::messages::UnstableChain::GetSettingResults> getSettingRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetSettingsListParams,  ::ipc::capnp::messages::UnstableChain::GetSettingsListResults> getSettingsListRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::GetRwSettingParams,  ::ipc::capnp::messages::UnstableChain::GetRwSettingResults> getRwSettingRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::UpdateRwSettingParams,  ::ipc::capnp::messages::UnstableChain::UpdateRwSettingResults> updateRwSettingRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::OverwriteRwSettingParams,  ::ipc::capnp::messages::UnstableChain::OverwriteRwSettingResults> overwriteRwSettingRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::DeleteRwSettingsParams,  ::ipc::capnp::messages::UnstableChain::DeleteRwSettingsResults> deleteRwSettingsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::RequestMempoolTransactionsParams,  ::ipc::capnp::messages::UnstableChain::RequestMempoolTransactionsResults> requestMempoolTransactionsRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::UnstableChain::HasAssumedValidChainParams,  ::ipc::capnp::messages::UnstableChain::HasAssumedValidChainResults> hasAssumedValidChainRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+
+protected:
+  Client() = default;
+};
+
+class UnstableChain::Server
+    : public virtual ::capnp::Capability::Server,
+      public virtual  ::ipc::capnp::messages::Chain::Server {
+public:
+  typedef UnstableChain Serves;
+
+  ::capnp::Capability::Server::DispatchCallResult dispatchCall(
+      uint64_t interfaceId, uint16_t methodId,
+      ::capnp::CallContext< ::capnp::AnyPointer, ::capnp::AnyPointer> context)
+      override;
+
+protected:
+  typedef  ::ipc::capnp::messages::UnstableChain::GetHeightParams GetHeightParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetHeightResults GetHeightResults;
+  typedef ::capnp::CallContext<GetHeightParams, GetHeightResults> GetHeightContext;
+  virtual ::kj::Promise<void> getHeight(GetHeightContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetBlockHashParams GetBlockHashParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetBlockHashResults GetBlockHashResults;
+  typedef ::capnp::CallContext<GetBlockHashParams, GetBlockHashResults> GetBlockHashContext;
+  virtual ::kj::Promise<void> getBlockHash(GetBlockHashContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HaveBlockOnDiskParams HaveBlockOnDiskParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HaveBlockOnDiskResults HaveBlockOnDiskResults;
+  typedef ::capnp::CallContext<HaveBlockOnDiskParams, HaveBlockOnDiskResults> HaveBlockOnDiskContext;
+  virtual ::kj::Promise<void> haveBlockOnDisk(HaveBlockOnDiskContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::FindLocatorForkParams FindLocatorForkParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::FindLocatorForkResults FindLocatorForkResults;
+  typedef ::capnp::CallContext<FindLocatorForkParams, FindLocatorForkResults> FindLocatorForkContext;
+  virtual ::kj::Promise<void> findLocatorFork(FindLocatorForkContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HasBlockFilterIndexParams HasBlockFilterIndexParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HasBlockFilterIndexResults HasBlockFilterIndexResults;
+  typedef ::capnp::CallContext<HasBlockFilterIndexParams, HasBlockFilterIndexResults> HasBlockFilterIndexContext;
+  virtual ::kj::Promise<void> hasBlockFilterIndex(HasBlockFilterIndexContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::BlockFilterMatchesAnyParams BlockFilterMatchesAnyParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::BlockFilterMatchesAnyResults BlockFilterMatchesAnyResults;
+  typedef ::capnp::CallContext<BlockFilterMatchesAnyParams, BlockFilterMatchesAnyResults> BlockFilterMatchesAnyContext;
+  virtual ::kj::Promise<void> blockFilterMatchesAny(BlockFilterMatchesAnyContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::FindCoinsParams FindCoinsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::FindCoinsResults FindCoinsResults;
+  typedef ::capnp::CallContext<FindCoinsParams, FindCoinsResults> FindCoinsContext;
+  virtual ::kj::Promise<void> findCoins(FindCoinsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GuessVerificationProgressParams GuessVerificationProgressParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GuessVerificationProgressResults GuessVerificationProgressResults;
+  typedef ::capnp::CallContext<GuessVerificationProgressParams, GuessVerificationProgressResults> GuessVerificationProgressContext;
+  virtual ::kj::Promise<void> guessVerificationProgress(GuessVerificationProgressContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HasBlocksParams HasBlocksParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HasBlocksResults HasBlocksResults;
+  typedef ::capnp::CallContext<HasBlocksParams, HasBlocksResults> HasBlocksContext;
+  virtual ::kj::Promise<void> hasBlocks(HasBlocksContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::IsRBFOptInParams IsRBFOptInParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::IsRBFOptInResults IsRBFOptInResults;
+  typedef ::capnp::CallContext<IsRBFOptInParams, IsRBFOptInResults> IsRBFOptInContext;
+  virtual ::kj::Promise<void> isRBFOptIn(IsRBFOptInContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::IsInMempoolParams IsInMempoolParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::IsInMempoolResults IsInMempoolResults;
+  typedef ::capnp::CallContext<IsInMempoolParams, IsInMempoolResults> IsInMempoolContext;
+  virtual ::kj::Promise<void> isInMempool(IsInMempoolContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HasDescendantsInMempoolParams HasDescendantsInMempoolParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HasDescendantsInMempoolResults HasDescendantsInMempoolResults;
+  typedef ::capnp::CallContext<HasDescendantsInMempoolParams, HasDescendantsInMempoolResults> HasDescendantsInMempoolContext;
+  virtual ::kj::Promise<void> hasDescendantsInMempool(HasDescendantsInMempoolContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::BroadcastTransactionParams BroadcastTransactionParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::BroadcastTransactionResults BroadcastTransactionResults;
+  typedef ::capnp::CallContext<BroadcastTransactionParams, BroadcastTransactionResults> BroadcastTransactionContext;
+  virtual ::kj::Promise<void> broadcastTransaction(BroadcastTransactionContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetTransactionAncestryParams GetTransactionAncestryParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetTransactionAncestryResults GetTransactionAncestryResults;
+  typedef ::capnp::CallContext<GetTransactionAncestryParams, GetTransactionAncestryResults> GetTransactionAncestryContext;
+  virtual ::kj::Promise<void> getTransactionAncestry(GetTransactionAncestryContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::CalculateIndividualBumpFeesParams CalculateIndividualBumpFeesParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::CalculateIndividualBumpFeesResults CalculateIndividualBumpFeesResults;
+  typedef ::capnp::CallContext<CalculateIndividualBumpFeesParams, CalculateIndividualBumpFeesResults> CalculateIndividualBumpFeesContext;
+  virtual ::kj::Promise<void> calculateIndividualBumpFees(CalculateIndividualBumpFeesContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::CalculateCombinedBumpFeeParams CalculateCombinedBumpFeeParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::CalculateCombinedBumpFeeResults CalculateCombinedBumpFeeResults;
+  typedef ::capnp::CallContext<CalculateCombinedBumpFeeParams, CalculateCombinedBumpFeeResults> CalculateCombinedBumpFeeContext;
+  virtual ::kj::Promise<void> calculateCombinedBumpFee(CalculateCombinedBumpFeeContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetPackageLimitsParams GetPackageLimitsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetPackageLimitsResults GetPackageLimitsResults;
+  typedef ::capnp::CallContext<GetPackageLimitsParams, GetPackageLimitsResults> GetPackageLimitsContext;
+  virtual ::kj::Promise<void> getPackageLimits(GetPackageLimitsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::CheckChainLimitsParams CheckChainLimitsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::CheckChainLimitsResults CheckChainLimitsResults;
+  typedef ::capnp::CallContext<CheckChainLimitsParams, CheckChainLimitsResults> CheckChainLimitsContext;
+  virtual ::kj::Promise<void> checkChainLimits(CheckChainLimitsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetFeeRateEstimateParams GetFeeRateEstimateParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetFeeRateEstimateResults GetFeeRateEstimateResults;
+  typedef ::capnp::CallContext<GetFeeRateEstimateParams, GetFeeRateEstimateResults> GetFeeRateEstimateContext;
+  virtual ::kj::Promise<void> getFeeRateEstimate(GetFeeRateEstimateContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::MaximumFeeEstimationTargetBlocksParams MaximumFeeEstimationTargetBlocksParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::MaximumFeeEstimationTargetBlocksResults MaximumFeeEstimationTargetBlocksResults;
+  typedef ::capnp::CallContext<MaximumFeeEstimationTargetBlocksParams, MaximumFeeEstimationTargetBlocksResults> MaximumFeeEstimationTargetBlocksContext;
+  virtual ::kj::Promise<void> maximumFeeEstimationTargetBlocks(MaximumFeeEstimationTargetBlocksContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::MempoolMinFeeParams MempoolMinFeeParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::MempoolMinFeeResults MempoolMinFeeResults;
+  typedef ::capnp::CallContext<MempoolMinFeeParams, MempoolMinFeeResults> MempoolMinFeeContext;
+  virtual ::kj::Promise<void> mempoolMinFee(MempoolMinFeeContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::RelayMinFeeParams RelayMinFeeParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::RelayMinFeeResults RelayMinFeeResults;
+  typedef ::capnp::CallContext<RelayMinFeeParams, RelayMinFeeResults> RelayMinFeeContext;
+  virtual ::kj::Promise<void> relayMinFee(RelayMinFeeContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::RelayIncrementalFeeParams RelayIncrementalFeeParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::RelayIncrementalFeeResults RelayIncrementalFeeResults;
+  typedef ::capnp::CallContext<RelayIncrementalFeeParams, RelayIncrementalFeeResults> RelayIncrementalFeeContext;
+  virtual ::kj::Promise<void> relayIncrementalFee(RelayIncrementalFeeContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::RelayDustFeeParams RelayDustFeeParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::RelayDustFeeResults RelayDustFeeResults;
+  typedef ::capnp::CallContext<RelayDustFeeParams, RelayDustFeeResults> RelayDustFeeContext;
+  virtual ::kj::Promise<void> relayDustFee(RelayDustFeeContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HavePrunedParams HavePrunedParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HavePrunedResults HavePrunedResults;
+  typedef ::capnp::CallContext<HavePrunedParams, HavePrunedResults> HavePrunedContext;
+  virtual ::kj::Promise<void> havePruned(HavePrunedContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetPruneHeightParams GetPruneHeightParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetPruneHeightResults GetPruneHeightResults;
+  typedef ::capnp::CallContext<GetPruneHeightParams, GetPruneHeightResults> GetPruneHeightContext;
+  virtual ::kj::Promise<void> getPruneHeight(GetPruneHeightContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::IsReadyToBroadcastParams IsReadyToBroadcastParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::IsReadyToBroadcastResults IsReadyToBroadcastResults;
+  typedef ::capnp::CallContext<IsReadyToBroadcastParams, IsReadyToBroadcastResults> IsReadyToBroadcastContext;
+  virtual ::kj::Promise<void> isReadyToBroadcast(IsReadyToBroadcastContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::IsInitialBlockDownloadParams IsInitialBlockDownloadParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::IsInitialBlockDownloadResults IsInitialBlockDownloadResults;
+  typedef ::capnp::CallContext<IsInitialBlockDownloadParams, IsInitialBlockDownloadResults> IsInitialBlockDownloadContext;
+  virtual ::kj::Promise<void> isInitialBlockDownload(IsInitialBlockDownloadContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::ShutdownRequestedParams ShutdownRequestedParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::ShutdownRequestedResults ShutdownRequestedResults;
+  typedef ::capnp::CallContext<ShutdownRequestedParams, ShutdownRequestedResults> ShutdownRequestedContext;
+  virtual ::kj::Promise<void> shutdownRequested(ShutdownRequestedContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::InitMessageParams InitMessageParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::InitMessageResults InitMessageResults;
+  typedef ::capnp::CallContext<InitMessageParams, InitMessageResults> InitMessageContext;
+  virtual ::kj::Promise<void> initMessage(InitMessageContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::InitWarningParams InitWarningParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::InitWarningResults InitWarningResults;
+  typedef ::capnp::CallContext<InitWarningParams, InitWarningResults> InitWarningContext;
+  virtual ::kj::Promise<void> initWarning(InitWarningContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::InitErrorParams InitErrorParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::InitErrorResults InitErrorResults;
+  typedef ::capnp::CallContext<InitErrorParams, InitErrorResults> InitErrorContext;
+  virtual ::kj::Promise<void> initError(InitErrorContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::ShowProgressParams ShowProgressParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::ShowProgressResults ShowProgressResults;
+  typedef ::capnp::CallContext<ShowProgressParams, ShowProgressResults> ShowProgressContext;
+  virtual ::kj::Promise<void> showProgress(ShowProgressContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HandleNotificationsParams HandleNotificationsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HandleNotificationsResults HandleNotificationsResults;
+  typedef ::capnp::CallContext<HandleNotificationsParams, HandleNotificationsResults> HandleNotificationsContext;
+  virtual ::kj::Promise<void> handleNotifications(HandleNotificationsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::WaitForNotificationsIfTipChangedParams WaitForNotificationsIfTipChangedParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::WaitForNotificationsIfTipChangedResults WaitForNotificationsIfTipChangedResults;
+  typedef ::capnp::CallContext<WaitForNotificationsIfTipChangedParams, WaitForNotificationsIfTipChangedResults> WaitForNotificationsIfTipChangedContext;
+  virtual ::kj::Promise<void> waitForNotificationsIfTipChanged(WaitForNotificationsIfTipChangedContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::WaitForNotificationsParams WaitForNotificationsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::WaitForNotificationsResults WaitForNotificationsResults;
+  typedef ::capnp::CallContext<WaitForNotificationsParams, WaitForNotificationsResults> WaitForNotificationsContext;
+  virtual ::kj::Promise<void> waitForNotifications(WaitForNotificationsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HandleRpcParams HandleRpcParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HandleRpcResults HandleRpcResults;
+  typedef ::capnp::CallContext<HandleRpcParams, HandleRpcResults> HandleRpcContext;
+  virtual ::kj::Promise<void> handleRpc(HandleRpcContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::RpcEnableDeprecatedParams RpcEnableDeprecatedParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::RpcEnableDeprecatedResults RpcEnableDeprecatedResults;
+  typedef ::capnp::CallContext<RpcEnableDeprecatedParams, RpcEnableDeprecatedResults> RpcEnableDeprecatedContext;
+  virtual ::kj::Promise<void> rpcEnableDeprecated(RpcEnableDeprecatedContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetSettingParams GetSettingParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetSettingResults GetSettingResults;
+  typedef ::capnp::CallContext<GetSettingParams, GetSettingResults> GetSettingContext;
+  virtual ::kj::Promise<void> getSetting(GetSettingContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetSettingsListParams GetSettingsListParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetSettingsListResults GetSettingsListResults;
+  typedef ::capnp::CallContext<GetSettingsListParams, GetSettingsListResults> GetSettingsListContext;
+  virtual ::kj::Promise<void> getSettingsList(GetSettingsListContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::GetRwSettingParams GetRwSettingParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::GetRwSettingResults GetRwSettingResults;
+  typedef ::capnp::CallContext<GetRwSettingParams, GetRwSettingResults> GetRwSettingContext;
+  virtual ::kj::Promise<void> getRwSetting(GetRwSettingContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::UpdateRwSettingParams UpdateRwSettingParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::UpdateRwSettingResults UpdateRwSettingResults;
+  typedef ::capnp::CallContext<UpdateRwSettingParams, UpdateRwSettingResults> UpdateRwSettingContext;
+  virtual ::kj::Promise<void> updateRwSetting(UpdateRwSettingContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::OverwriteRwSettingParams OverwriteRwSettingParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::OverwriteRwSettingResults OverwriteRwSettingResults;
+  typedef ::capnp::CallContext<OverwriteRwSettingParams, OverwriteRwSettingResults> OverwriteRwSettingContext;
+  virtual ::kj::Promise<void> overwriteRwSetting(OverwriteRwSettingContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::DeleteRwSettingsParams DeleteRwSettingsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::DeleteRwSettingsResults DeleteRwSettingsResults;
+  typedef ::capnp::CallContext<DeleteRwSettingsParams, DeleteRwSettingsResults> DeleteRwSettingsContext;
+  virtual ::kj::Promise<void> deleteRwSettings(DeleteRwSettingsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::RequestMempoolTransactionsParams RequestMempoolTransactionsParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::RequestMempoolTransactionsResults RequestMempoolTransactionsResults;
+  typedef ::capnp::CallContext<RequestMempoolTransactionsParams, RequestMempoolTransactionsResults> RequestMempoolTransactionsContext;
+  virtual ::kj::Promise<void> requestMempoolTransactions(RequestMempoolTransactionsContext context);
+  typedef  ::ipc::capnp::messages::UnstableChain::HasAssumedValidChainParams HasAssumedValidChainParams;
+  typedef  ::ipc::capnp::messages::UnstableChain::HasAssumedValidChainResults HasAssumedValidChainResults;
+  typedef ::capnp::CallContext<HasAssumedValidChainParams, HasAssumedValidChainResults> HasAssumedValidChainContext;
+  virtual ::kj::Promise<void> hasAssumedValidChain(HasAssumedValidChainContext context);
+
+  inline  ::ipc::capnp::messages::UnstableChain::Client thisCap() {
+    return ::capnp::Capability::Server::thisCap()
+        .template castAs< ::ipc::capnp::messages::UnstableChain>();
+  }
+
+  ::capnp::Capability::Server::DispatchCallResult dispatchCallInternal(
+      uint16_t methodId,
+      ::capnp::CallContext< ::capnp::AnyPointer, ::capnp::AnyPointer> context);
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::GetHeightParams::Reader {
+public:
+  typedef GetHeightParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::GetHeightParams::Builder {
+public:
+  typedef GetHeightParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::GetHeightParams::Pipeline {
+public:
+  typedef GetHeightParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::GetHeightResults::Reader {
+public:
+  typedef GetHeightResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline  ::int32_t getResult() const;
+
+  inline bool getHasResult() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::GetHeightResults::Builder {
+public:
+  typedef GetHeightResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline  ::int32_t getResult();
+  inline void setResult( ::int32_t value);
+
+  inline bool getHasResult();
+  inline void setHasResult(bool value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::GetHeightResults::Pipeline {
+public:
+  typedef GetHeightResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::GetBlockHashParams::Reader {
+public:
+  typedef GetBlockHashParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+  inline  ::int32_t getHeight() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::GetBlockHashParams::Builder {
+public:
+  typedef GetBlockHashParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+  inline  ::int32_t getHeight();
+  inline void setHeight( ::int32_t value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::GetBlockHashParams::Pipeline {
+public:
+  typedef GetBlockHashParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::GetBlockHashResults::Reader {
+public:
+  typedef GetBlockHashResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasResult() const;
+  inline  ::capnp::Data::Reader getResult() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::GetBlockHashResults::Builder {
+public:
+  typedef GetBlockHashResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasResult();
+  inline  ::capnp::Data::Builder getResult();
+  inline void setResult( ::capnp::Data::Reader value);
+  inline  ::capnp::Data::Builder initResult(unsigned int size);
+  inline void adoptResult(::capnp::Orphan< ::capnp::Data>&& value);
+  inline ::capnp::Orphan< ::capnp::Data> disownResult();
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::GetBlockHashResults::Pipeline {
+public:
+  typedef GetBlockHashResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::HaveBlockOnDiskParams::Reader {
+public:
+  typedef HaveBlockOnDiskParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+  inline  ::int32_t getHeight() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::HaveBlockOnDiskParams::Builder {
+public:
+  typedef HaveBlockOnDiskParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+  inline  ::int32_t getHeight();
+  inline void setHeight( ::int32_t value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::HaveBlockOnDiskParams::Pipeline {
+public:
+  typedef HaveBlockOnDiskParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::HaveBlockOnDiskResults::Reader {
+public:
+  typedef HaveBlockOnDiskResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool getResult() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::HaveBlockOnDiskResults::Builder {
+public:
+  typedef HaveBlockOnDiskResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool getResult();
+  inline void setResult(bool value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::HaveBlockOnDiskResults::Pipeline {
+public:
+  typedef HaveBlockOnDiskResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::FindLocatorForkParams::Reader {
+public:
+  typedef FindLocatorForkParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+  inline bool hasLocator() const;
+  inline  ::capnp::Data::Reader getLocator() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::FindLocatorForkParams::Builder {
+public:
+  typedef FindLocatorForkParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+  inline bool hasLocator();
+  inline  ::capnp::Data::Builder getLocator();
+  inline void setLocator( ::capnp::Data::Reader value);
+  inline  ::capnp::Data::Builder initLocator(unsigned int size);
+  inline void adoptLocator(::capnp::Orphan< ::capnp::Data>&& value);
+  inline ::capnp::Orphan< ::capnp::Data> disownLocator();
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::FindLocatorForkParams::Pipeline {
+public:
+  typedef FindLocatorForkParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::FindLocatorForkResults::Reader {
+public:
+  typedef FindLocatorForkResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline  ::int32_t getResult() const;
+
+  inline bool getHasResult() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::FindLocatorForkResults::Builder {
+public:
+  typedef FindLocatorForkResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline  ::int32_t getResult();
+  inline void setResult( ::int32_t value);
+
+  inline bool getHasResult();
+  inline void setHasResult(bool value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::FindLocatorForkResults::Pipeline {
+public:
+  typedef FindLocatorForkResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::HasBlockFilterIndexParams::Reader {
+public:
+  typedef HasBlockFilterIndexParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+  inline  ::uint8_t getFilterType() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::HasBlockFilterIndexParams::Builder {
+public:
+  typedef HasBlockFilterIndexParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+  inline  ::uint8_t getFilterType();
+  inline void setFilterType( ::uint8_t value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::HasBlockFilterIndexParams::Pipeline {
+public:
+  typedef HasBlockFilterIndexParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::HasBlockFilterIndexResults::Reader {
+public:
+  typedef HasBlockFilterIndexResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool getResult() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::HasBlockFilterIndexResults::Builder {
+public:
+  typedef HasBlockFilterIndexResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool getResult();
+  inline void setResult(bool value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::HasBlockFilterIndexResults::Pipeline {
+public:
+  typedef HasBlockFilterIndexResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::BlockFilterMatchesAnyParams::Reader {
+public:
+  typedef BlockFilterMatchesAnyParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+  inline  ::uint8_t getFilterType() const;
+
+  inline bool hasBlockHash() const;
+  inline  ::capnp::Data::Reader getBlockHash() const;
+
+  inline bool hasFilterSet() const;
+  inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader getFilterSet() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::BlockFilterMatchesAnyParams::Builder {
+public:
+  typedef BlockFilterMatchesAnyParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+  inline  ::uint8_t getFilterType();
+  inline void setFilterType( ::uint8_t value);
+
+  inline bool hasBlockHash();
+  inline  ::capnp::Data::Builder getBlockHash();
+  inline void setBlockHash( ::capnp::Data::Reader value);
+  inline  ::capnp::Data::Builder initBlockHash(unsigned int size);
+  inline void adoptBlockHash(::capnp::Orphan< ::capnp::Data>&& value);
+  inline ::capnp::Orphan< ::capnp::Data> disownBlockHash();
+
+  inline bool hasFilterSet();
+  inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder getFilterSet();
+  inline void setFilterSet( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value);
+  inline void setFilterSet(::kj::ArrayPtr<const  ::capnp::Data::Reader> value);
+  inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder initFilterSet(unsigned int size);
+  inline void adoptFilterSet(::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>&& value);
+  inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> disownFilterSet();
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::BlockFilterMatchesAnyParams::Pipeline {
+public:
+  typedef BlockFilterMatchesAnyParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::BlockFilterMatchesAnyResults::Reader {
+public:
+  typedef BlockFilterMatchesAnyResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool getResult() const;
+
+  inline bool getHasResult() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class UnstableChain::BlockFilterMatchesAnyResults::Builder {
+public:
+  typedef BlockFilterMatchesAnyResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool getResult();
+  inline void setResult(bool value);
+
+  inline bool getHasResult();
+  inline void setHasResult(bool value);
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class UnstableChain::BlockFilterMatchesAnyResults::Pipeline {
+public:
+  typedef BlockFilterMatchesAnyResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class UnstableChain::FindCoinsParams::Reader {
 public:
   typedef FindCoinsParams Reads;
 
@@ -5530,7 +5307,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::FindCoinsParams::Builder {
+class UnstableChain::FindCoinsParams::Builder {
 public:
   typedef FindCoinsParams Builds;
 
@@ -5570,7 +5347,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::FindCoinsParams::Pipeline {
+class UnstableChain::FindCoinsParams::Pipeline {
 public:
   typedef FindCoinsParams Pipelines;
 
@@ -5587,7 +5364,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::FindCoinsResults::Reader {
+class UnstableChain::FindCoinsResults::Reader {
 public:
   typedef FindCoinsResults Reads;
 
@@ -5619,7 +5396,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::FindCoinsResults::Builder {
+class UnstableChain::FindCoinsResults::Builder {
 public:
   typedef FindCoinsResults Builds;
 
@@ -5652,7 +5429,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::FindCoinsResults::Pipeline {
+class UnstableChain::FindCoinsResults::Pipeline {
 public:
   typedef FindCoinsResults Pipelines;
 
@@ -5668,7 +5445,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GuessVerificationProgressParams::Reader {
+class UnstableChain::GuessVerificationProgressParams::Reader {
 public:
   typedef GuessVerificationProgressParams Reads;
 
@@ -5703,7 +5480,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GuessVerificationProgressParams::Builder {
+class UnstableChain::GuessVerificationProgressParams::Builder {
 public:
   typedef GuessVerificationProgressParams Builds;
 
@@ -5743,7 +5520,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GuessVerificationProgressParams::Pipeline {
+class UnstableChain::GuessVerificationProgressParams::Pipeline {
 public:
   typedef GuessVerificationProgressParams Pipelines;
 
@@ -5760,7 +5537,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GuessVerificationProgressResults::Reader {
+class UnstableChain::GuessVerificationProgressResults::Reader {
 public:
   typedef GuessVerificationProgressResults Reads;
 
@@ -5791,7 +5568,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GuessVerificationProgressResults::Builder {
+class UnstableChain::GuessVerificationProgressResults::Builder {
 public:
   typedef GuessVerificationProgressResults Builds;
 
@@ -5820,7 +5597,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GuessVerificationProgressResults::Pipeline {
+class UnstableChain::GuessVerificationProgressResults::Pipeline {
 public:
   typedef GuessVerificationProgressResults Pipelines;
 
@@ -5836,7 +5613,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HasBlocksParams::Reader {
+class UnstableChain::HasBlocksParams::Reader {
 public:
   typedef HasBlocksParams Reads;
 
@@ -5877,7 +5654,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HasBlocksParams::Builder {
+class UnstableChain::HasBlocksParams::Builder {
 public:
   typedef HasBlocksParams Builds;
 
@@ -5926,7 +5703,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HasBlocksParams::Pipeline {
+class UnstableChain::HasBlocksParams::Pipeline {
 public:
   typedef HasBlocksParams Pipelines;
 
@@ -5943,7 +5720,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HasBlocksResults::Reader {
+class UnstableChain::HasBlocksResults::Reader {
 public:
   typedef HasBlocksResults Reads;
 
@@ -5974,7 +5751,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HasBlocksResults::Builder {
+class UnstableChain::HasBlocksResults::Builder {
 public:
   typedef HasBlocksResults Builds;
 
@@ -6003,7 +5780,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HasBlocksResults::Pipeline {
+class UnstableChain::HasBlocksResults::Pipeline {
 public:
   typedef HasBlocksResults Pipelines;
 
@@ -6019,7 +5796,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsRBFOptInParams::Reader {
+class UnstableChain::IsRBFOptInParams::Reader {
 public:
   typedef IsRBFOptInParams Reads;
 
@@ -6054,7 +5831,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsRBFOptInParams::Builder {
+class UnstableChain::IsRBFOptInParams::Builder {
 public:
   typedef IsRBFOptInParams Builds;
 
@@ -6094,7 +5871,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsRBFOptInParams::Pipeline {
+class UnstableChain::IsRBFOptInParams::Pipeline {
 public:
   typedef IsRBFOptInParams Pipelines;
 
@@ -6111,7 +5888,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsRBFOptInResults::Reader {
+class UnstableChain::IsRBFOptInResults::Reader {
 public:
   typedef IsRBFOptInResults Reads;
 
@@ -6142,7 +5919,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsRBFOptInResults::Builder {
+class UnstableChain::IsRBFOptInResults::Builder {
 public:
   typedef IsRBFOptInResults Builds;
 
@@ -6171,7 +5948,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsRBFOptInResults::Pipeline {
+class UnstableChain::IsRBFOptInResults::Pipeline {
 public:
   typedef IsRBFOptInResults Pipelines;
 
@@ -6187,7 +5964,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsInMempoolParams::Reader {
+class UnstableChain::IsInMempoolParams::Reader {
 public:
   typedef IsInMempoolParams Reads;
 
@@ -6222,7 +5999,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsInMempoolParams::Builder {
+class UnstableChain::IsInMempoolParams::Builder {
 public:
   typedef IsInMempoolParams Builds;
 
@@ -6262,7 +6039,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsInMempoolParams::Pipeline {
+class UnstableChain::IsInMempoolParams::Pipeline {
 public:
   typedef IsInMempoolParams Pipelines;
 
@@ -6279,7 +6056,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsInMempoolResults::Reader {
+class UnstableChain::IsInMempoolResults::Reader {
 public:
   typedef IsInMempoolResults Reads;
 
@@ -6310,7 +6087,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsInMempoolResults::Builder {
+class UnstableChain::IsInMempoolResults::Builder {
 public:
   typedef IsInMempoolResults Builds;
 
@@ -6339,7 +6116,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsInMempoolResults::Pipeline {
+class UnstableChain::IsInMempoolResults::Pipeline {
 public:
   typedef IsInMempoolResults Pipelines;
 
@@ -6355,7 +6132,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HasDescendantsInMempoolParams::Reader {
+class UnstableChain::HasDescendantsInMempoolParams::Reader {
 public:
   typedef HasDescendantsInMempoolParams Reads;
 
@@ -6390,7 +6167,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HasDescendantsInMempoolParams::Builder {
+class UnstableChain::HasDescendantsInMempoolParams::Builder {
 public:
   typedef HasDescendantsInMempoolParams Builds;
 
@@ -6430,7 +6207,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HasDescendantsInMempoolParams::Pipeline {
+class UnstableChain::HasDescendantsInMempoolParams::Pipeline {
 public:
   typedef HasDescendantsInMempoolParams Pipelines;
 
@@ -6447,7 +6224,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HasDescendantsInMempoolResults::Reader {
+class UnstableChain::HasDescendantsInMempoolResults::Reader {
 public:
   typedef HasDescendantsInMempoolResults Reads;
 
@@ -6478,7 +6255,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HasDescendantsInMempoolResults::Builder {
+class UnstableChain::HasDescendantsInMempoolResults::Builder {
 public:
   typedef HasDescendantsInMempoolResults Builds;
 
@@ -6507,7 +6284,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HasDescendantsInMempoolResults::Pipeline {
+class UnstableChain::HasDescendantsInMempoolResults::Pipeline {
 public:
   typedef HasDescendantsInMempoolResults Pipelines;
 
@@ -6523,7 +6300,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::BroadcastTransactionParams::Reader {
+class UnstableChain::BroadcastTransactionParams::Reader {
 public:
   typedef BroadcastTransactionParams Reads;
 
@@ -6548,7 +6325,10 @@ public:
 
   inline  ::int64_t getMaxTxFee() const;
 
-  inline  ::int32_t getBroadcastMethod() const;
+  inline bool hasMaxTxFeeRate() const;
+  inline  ::capnp::Data::Reader getMaxTxFeeRate() const;
+
+  inline  ::uint8_t getBroadcastMethod() const;
 
 private:
   ::capnp::_::StructReader _reader;
@@ -6562,7 +6342,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::BroadcastTransactionParams::Builder {
+class UnstableChain::BroadcastTransactionParams::Builder {
 public:
   typedef BroadcastTransactionParams Builds;
 
@@ -6595,8 +6375,15 @@ public:
   inline  ::int64_t getMaxTxFee();
   inline void setMaxTxFee( ::int64_t value);
 
-  inline  ::int32_t getBroadcastMethod();
-  inline void setBroadcastMethod( ::int32_t value);
+  inline bool hasMaxTxFeeRate();
+  inline  ::capnp::Data::Builder getMaxTxFeeRate();
+  inline void setMaxTxFeeRate( ::capnp::Data::Reader value);
+  inline  ::capnp::Data::Builder initMaxTxFeeRate(unsigned int size);
+  inline void adoptMaxTxFeeRate(::capnp::Orphan< ::capnp::Data>&& value);
+  inline ::capnp::Orphan< ::capnp::Data> disownMaxTxFeeRate();
+
+  inline  ::uint8_t getBroadcastMethod();
+  inline void setBroadcastMethod( ::uint8_t value);
 
 private:
   ::capnp::_::StructBuilder _builder;
@@ -6608,7 +6395,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::BroadcastTransactionParams::Pipeline {
+class UnstableChain::BroadcastTransactionParams::Pipeline {
 public:
   typedef BroadcastTransactionParams Pipelines;
 
@@ -6625,7 +6412,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::BroadcastTransactionResults::Reader {
+class UnstableChain::BroadcastTransactionResults::Reader {
 public:
   typedef BroadcastTransactionResults Reads;
 
@@ -6659,7 +6446,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::BroadcastTransactionResults::Builder {
+class UnstableChain::BroadcastTransactionResults::Builder {
 public:
   typedef BroadcastTransactionResults Builds;
 
@@ -6695,7 +6482,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::BroadcastTransactionResults::Pipeline {
+class UnstableChain::BroadcastTransactionResults::Pipeline {
 public:
   typedef BroadcastTransactionResults Pipelines;
 
@@ -6711,7 +6498,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetTransactionAncestryParams::Reader {
+class UnstableChain::GetTransactionAncestryParams::Reader {
 public:
   typedef GetTransactionAncestryParams Reads;
 
@@ -6746,7 +6533,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetTransactionAncestryParams::Builder {
+class UnstableChain::GetTransactionAncestryParams::Builder {
 public:
   typedef GetTransactionAncestryParams Builds;
 
@@ -6786,7 +6573,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetTransactionAncestryParams::Pipeline {
+class UnstableChain::GetTransactionAncestryParams::Pipeline {
 public:
   typedef GetTransactionAncestryParams Pipelines;
 
@@ -6803,7 +6590,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetTransactionAncestryResults::Reader {
+class UnstableChain::GetTransactionAncestryResults::Reader {
 public:
   typedef GetTransactionAncestryResults Reads;
 
@@ -6822,7 +6609,7 @@ public:
 
   inline  ::uint64_t getAncestors() const;
 
-  inline  ::uint64_t getDescendants() const;
+  inline  ::uint64_t getClusterCount() const;
 
   inline  ::uint64_t getAncestorsize() const;
 
@@ -6840,7 +6627,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetTransactionAncestryResults::Builder {
+class UnstableChain::GetTransactionAncestryResults::Builder {
 public:
   typedef GetTransactionAncestryResults Builds;
 
@@ -6859,8 +6646,8 @@ public:
   inline  ::uint64_t getAncestors();
   inline void setAncestors( ::uint64_t value);
 
-  inline  ::uint64_t getDescendants();
-  inline void setDescendants( ::uint64_t value);
+  inline  ::uint64_t getClusterCount();
+  inline void setClusterCount( ::uint64_t value);
 
   inline  ::uint64_t getAncestorsize();
   inline void setAncestorsize( ::uint64_t value);
@@ -6878,7 +6665,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetTransactionAncestryResults::Pipeline {
+class UnstableChain::GetTransactionAncestryResults::Pipeline {
 public:
   typedef GetTransactionAncestryResults Pipelines;
 
@@ -6894,7 +6681,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::CalculateIndividualBumpFeesParams::Reader {
+class UnstableChain::CalculateIndividualBumpFeesParams::Reader {
 public:
   typedef CalculateIndividualBumpFeesParams Reads;
 
@@ -6932,7 +6719,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::CalculateIndividualBumpFeesParams::Builder {
+class UnstableChain::CalculateIndividualBumpFeesParams::Builder {
 public:
   typedef CalculateIndividualBumpFeesParams Builds;
 
@@ -6980,7 +6767,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::CalculateIndividualBumpFeesParams::Pipeline {
+class UnstableChain::CalculateIndividualBumpFeesParams::Pipeline {
 public:
   typedef CalculateIndividualBumpFeesParams Pipelines;
 
@@ -6997,7 +6784,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::CalculateIndividualBumpFeesResults::Reader {
+class UnstableChain::CalculateIndividualBumpFeesResults::Reader {
 public:
   typedef CalculateIndividualBumpFeesResults Reads;
 
@@ -7029,7 +6816,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::CalculateIndividualBumpFeesResults::Builder {
+class UnstableChain::CalculateIndividualBumpFeesResults::Builder {
 public:
   typedef CalculateIndividualBumpFeesResults Builds;
 
@@ -7062,7 +6849,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::CalculateIndividualBumpFeesResults::Pipeline {
+class UnstableChain::CalculateIndividualBumpFeesResults::Pipeline {
 public:
   typedef CalculateIndividualBumpFeesResults Pipelines;
 
@@ -7078,7 +6865,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::CalculateCombinedBumpFeeParams::Reader {
+class UnstableChain::CalculateCombinedBumpFeeParams::Reader {
 public:
   typedef CalculateCombinedBumpFeeParams Reads;
 
@@ -7116,7 +6903,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::CalculateCombinedBumpFeeParams::Builder {
+class UnstableChain::CalculateCombinedBumpFeeParams::Builder {
 public:
   typedef CalculateCombinedBumpFeeParams Builds;
 
@@ -7164,7 +6951,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::CalculateCombinedBumpFeeParams::Pipeline {
+class UnstableChain::CalculateCombinedBumpFeeParams::Pipeline {
 public:
   typedef CalculateCombinedBumpFeeParams Pipelines;
 
@@ -7181,7 +6968,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::CalculateCombinedBumpFeeResults::Reader {
+class UnstableChain::CalculateCombinedBumpFeeResults::Reader {
 public:
   typedef CalculateCombinedBumpFeeResults Reads;
 
@@ -7214,7 +7001,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::CalculateCombinedBumpFeeResults::Builder {
+class UnstableChain::CalculateCombinedBumpFeeResults::Builder {
 public:
   typedef CalculateCombinedBumpFeeResults Builds;
 
@@ -7246,7 +7033,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::CalculateCombinedBumpFeeResults::Pipeline {
+class UnstableChain::CalculateCombinedBumpFeeResults::Pipeline {
 public:
   typedef CalculateCombinedBumpFeeResults Pipelines;
 
@@ -7262,7 +7049,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetPackageLimitsParams::Reader {
+class UnstableChain::GetPackageLimitsParams::Reader {
 public:
   typedef GetPackageLimitsParams Reads;
 
@@ -7294,7 +7081,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetPackageLimitsParams::Builder {
+class UnstableChain::GetPackageLimitsParams::Builder {
 public:
   typedef GetPackageLimitsParams Builds;
 
@@ -7327,7 +7114,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetPackageLimitsParams::Pipeline {
+class UnstableChain::GetPackageLimitsParams::Pipeline {
 public:
   typedef GetPackageLimitsParams Pipelines;
 
@@ -7344,7 +7131,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetPackageLimitsResults::Reader {
+class UnstableChain::GetPackageLimitsResults::Reader {
 public:
   typedef GetPackageLimitsResults Reads;
 
@@ -7377,7 +7164,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetPackageLimitsResults::Builder {
+class UnstableChain::GetPackageLimitsResults::Builder {
 public:
   typedef GetPackageLimitsResults Builds;
 
@@ -7409,7 +7196,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetPackageLimitsResults::Pipeline {
+class UnstableChain::GetPackageLimitsResults::Pipeline {
 public:
   typedef GetPackageLimitsResults Pipelines;
 
@@ -7425,7 +7212,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::CheckChainLimitsParams::Reader {
+class UnstableChain::CheckChainLimitsParams::Reader {
 public:
   typedef CheckChainLimitsParams Reads;
 
@@ -7460,7 +7247,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::CheckChainLimitsParams::Builder {
+class UnstableChain::CheckChainLimitsParams::Builder {
 public:
   typedef CheckChainLimitsParams Builds;
 
@@ -7500,7 +7287,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::CheckChainLimitsParams::Pipeline {
+class UnstableChain::CheckChainLimitsParams::Pipeline {
 public:
   typedef CheckChainLimitsParams Pipelines;
 
@@ -7517,7 +7304,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::CheckChainLimitsResults::Reader {
+class UnstableChain::CheckChainLimitsResults::Reader {
 public:
   typedef CheckChainLimitsResults Reads;
 
@@ -7549,7 +7336,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::CheckChainLimitsResults::Builder {
+class UnstableChain::CheckChainLimitsResults::Builder {
 public:
   typedef CheckChainLimitsResults Builds;
 
@@ -7582,7 +7369,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::CheckChainLimitsResults::Pipeline {
+class UnstableChain::CheckChainLimitsResults::Pipeline {
 public:
   typedef CheckChainLimitsResults Pipelines;
 
@@ -7599,7 +7386,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetFeeRateEstimateParams::Reader {
+class UnstableChain::GetFeeRateEstimateParams::Reader {
 public:
   typedef GetFeeRateEstimateParams Reads;
 
@@ -7635,7 +7422,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetFeeRateEstimateParams::Builder {
+class UnstableChain::GetFeeRateEstimateParams::Builder {
 public:
   typedef GetFeeRateEstimateParams Builds;
 
@@ -7674,7 +7461,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetFeeRateEstimateParams::Pipeline {
+class UnstableChain::GetFeeRateEstimateParams::Pipeline {
 public:
   typedef GetFeeRateEstimateParams Pipelines;
 
@@ -7691,7 +7478,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetFeeRateEstimateResults::Reader {
+class UnstableChain::GetFeeRateEstimateResults::Reader {
 public:
   typedef GetFeeRateEstimateResults Reads;
 
@@ -7723,7 +7510,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetFeeRateEstimateResults::Builder {
+class UnstableChain::GetFeeRateEstimateResults::Builder {
 public:
   typedef GetFeeRateEstimateResults Builds;
 
@@ -7756,7 +7543,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetFeeRateEstimateResults::Pipeline {
+class UnstableChain::GetFeeRateEstimateResults::Pipeline {
 public:
   typedef GetFeeRateEstimateResults Pipelines;
 
@@ -7773,7 +7560,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::MaximumFeeEstimationTargetBlocksParams::Reader {
+class UnstableChain::MaximumFeeEstimationTargetBlocksParams::Reader {
 public:
   typedef MaximumFeeEstimationTargetBlocksParams Reads;
 
@@ -7805,7 +7592,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::MaximumFeeEstimationTargetBlocksParams::Builder {
+class UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder {
 public:
   typedef MaximumFeeEstimationTargetBlocksParams Builds;
 
@@ -7838,7 +7625,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::MaximumFeeEstimationTargetBlocksParams::Pipeline {
+class UnstableChain::MaximumFeeEstimationTargetBlocksParams::Pipeline {
 public:
   typedef MaximumFeeEstimationTargetBlocksParams Pipelines;
 
@@ -7855,7 +7642,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::MaximumFeeEstimationTargetBlocksResults::Reader {
+class UnstableChain::MaximumFeeEstimationTargetBlocksResults::Reader {
 public:
   typedef MaximumFeeEstimationTargetBlocksResults Reads;
 
@@ -7886,7 +7673,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::MaximumFeeEstimationTargetBlocksResults::Builder {
+class UnstableChain::MaximumFeeEstimationTargetBlocksResults::Builder {
 public:
   typedef MaximumFeeEstimationTargetBlocksResults Builds;
 
@@ -7915,7 +7702,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::MaximumFeeEstimationTargetBlocksResults::Pipeline {
+class UnstableChain::MaximumFeeEstimationTargetBlocksResults::Pipeline {
 public:
   typedef MaximumFeeEstimationTargetBlocksResults Pipelines;
 
@@ -7931,7 +7718,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::MempoolMinFeeParams::Reader {
+class UnstableChain::MempoolMinFeeParams::Reader {
 public:
   typedef MempoolMinFeeParams Reads;
 
@@ -7963,7 +7750,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::MempoolMinFeeParams::Builder {
+class UnstableChain::MempoolMinFeeParams::Builder {
 public:
   typedef MempoolMinFeeParams Builds;
 
@@ -7996,7 +7783,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::MempoolMinFeeParams::Pipeline {
+class UnstableChain::MempoolMinFeeParams::Pipeline {
 public:
   typedef MempoolMinFeeParams Pipelines;
 
@@ -8013,7 +7800,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::MempoolMinFeeResults::Reader {
+class UnstableChain::MempoolMinFeeResults::Reader {
 public:
   typedef MempoolMinFeeResults Reads;
 
@@ -8045,7 +7832,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::MempoolMinFeeResults::Builder {
+class UnstableChain::MempoolMinFeeResults::Builder {
 public:
   typedef MempoolMinFeeResults Builds;
 
@@ -8078,7 +7865,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::MempoolMinFeeResults::Pipeline {
+class UnstableChain::MempoolMinFeeResults::Pipeline {
 public:
   typedef MempoolMinFeeResults Pipelines;
 
@@ -8094,7 +7881,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RelayMinFeeParams::Reader {
+class UnstableChain::RelayMinFeeParams::Reader {
 public:
   typedef RelayMinFeeParams Reads;
 
@@ -8126,7 +7913,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RelayMinFeeParams::Builder {
+class UnstableChain::RelayMinFeeParams::Builder {
 public:
   typedef RelayMinFeeParams Builds;
 
@@ -8159,7 +7946,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RelayMinFeeParams::Pipeline {
+class UnstableChain::RelayMinFeeParams::Pipeline {
 public:
   typedef RelayMinFeeParams Pipelines;
 
@@ -8176,7 +7963,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RelayMinFeeResults::Reader {
+class UnstableChain::RelayMinFeeResults::Reader {
 public:
   typedef RelayMinFeeResults Reads;
 
@@ -8208,7 +7995,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RelayMinFeeResults::Builder {
+class UnstableChain::RelayMinFeeResults::Builder {
 public:
   typedef RelayMinFeeResults Builds;
 
@@ -8241,7 +8028,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RelayMinFeeResults::Pipeline {
+class UnstableChain::RelayMinFeeResults::Pipeline {
 public:
   typedef RelayMinFeeResults Pipelines;
 
@@ -8257,7 +8044,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RelayIncrementalFeeParams::Reader {
+class UnstableChain::RelayIncrementalFeeParams::Reader {
 public:
   typedef RelayIncrementalFeeParams Reads;
 
@@ -8289,7 +8076,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RelayIncrementalFeeParams::Builder {
+class UnstableChain::RelayIncrementalFeeParams::Builder {
 public:
   typedef RelayIncrementalFeeParams Builds;
 
@@ -8322,7 +8109,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RelayIncrementalFeeParams::Pipeline {
+class UnstableChain::RelayIncrementalFeeParams::Pipeline {
 public:
   typedef RelayIncrementalFeeParams Pipelines;
 
@@ -8339,7 +8126,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RelayIncrementalFeeResults::Reader {
+class UnstableChain::RelayIncrementalFeeResults::Reader {
 public:
   typedef RelayIncrementalFeeResults Reads;
 
@@ -8371,7 +8158,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RelayIncrementalFeeResults::Builder {
+class UnstableChain::RelayIncrementalFeeResults::Builder {
 public:
   typedef RelayIncrementalFeeResults Builds;
 
@@ -8404,7 +8191,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RelayIncrementalFeeResults::Pipeline {
+class UnstableChain::RelayIncrementalFeeResults::Pipeline {
 public:
   typedef RelayIncrementalFeeResults Pipelines;
 
@@ -8420,7 +8207,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RelayDustFeeParams::Reader {
+class UnstableChain::RelayDustFeeParams::Reader {
 public:
   typedef RelayDustFeeParams Reads;
 
@@ -8452,7 +8239,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RelayDustFeeParams::Builder {
+class UnstableChain::RelayDustFeeParams::Builder {
 public:
   typedef RelayDustFeeParams Builds;
 
@@ -8485,7 +8272,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RelayDustFeeParams::Pipeline {
+class UnstableChain::RelayDustFeeParams::Pipeline {
 public:
   typedef RelayDustFeeParams Pipelines;
 
@@ -8502,7 +8289,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RelayDustFeeResults::Reader {
+class UnstableChain::RelayDustFeeResults::Reader {
 public:
   typedef RelayDustFeeResults Reads;
 
@@ -8534,7 +8321,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RelayDustFeeResults::Builder {
+class UnstableChain::RelayDustFeeResults::Builder {
 public:
   typedef RelayDustFeeResults Builds;
 
@@ -8567,7 +8354,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RelayDustFeeResults::Pipeline {
+class UnstableChain::RelayDustFeeResults::Pipeline {
 public:
   typedef RelayDustFeeResults Pipelines;
 
@@ -8583,7 +8370,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HavePrunedParams::Reader {
+class UnstableChain::HavePrunedParams::Reader {
 public:
   typedef HavePrunedParams Reads;
 
@@ -8615,7 +8402,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HavePrunedParams::Builder {
+class UnstableChain::HavePrunedParams::Builder {
 public:
   typedef HavePrunedParams Builds;
 
@@ -8648,7 +8435,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HavePrunedParams::Pipeline {
+class UnstableChain::HavePrunedParams::Pipeline {
 public:
   typedef HavePrunedParams Pipelines;
 
@@ -8665,7 +8452,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HavePrunedResults::Reader {
+class UnstableChain::HavePrunedResults::Reader {
 public:
   typedef HavePrunedResults Reads;
 
@@ -8696,7 +8483,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HavePrunedResults::Builder {
+class UnstableChain::HavePrunedResults::Builder {
 public:
   typedef HavePrunedResults Builds;
 
@@ -8725,7 +8512,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HavePrunedResults::Pipeline {
+class UnstableChain::HavePrunedResults::Pipeline {
 public:
   typedef HavePrunedResults Pipelines;
 
@@ -8741,7 +8528,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetPruneHeightParams::Reader {
+class UnstableChain::GetPruneHeightParams::Reader {
 public:
   typedef GetPruneHeightParams Reads;
 
@@ -8773,7 +8560,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetPruneHeightParams::Builder {
+class UnstableChain::GetPruneHeightParams::Builder {
 public:
   typedef GetPruneHeightParams Builds;
 
@@ -8806,7 +8593,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetPruneHeightParams::Pipeline {
+class UnstableChain::GetPruneHeightParams::Pipeline {
 public:
   typedef GetPruneHeightParams Pipelines;
 
@@ -8823,7 +8610,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetPruneHeightResults::Reader {
+class UnstableChain::GetPruneHeightResults::Reader {
 public:
   typedef GetPruneHeightResults Reads;
 
@@ -8856,7 +8643,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetPruneHeightResults::Builder {
+class UnstableChain::GetPruneHeightResults::Builder {
 public:
   typedef GetPruneHeightResults Builds;
 
@@ -8888,7 +8675,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetPruneHeightResults::Pipeline {
+class UnstableChain::GetPruneHeightResults::Pipeline {
 public:
   typedef GetPruneHeightResults Pipelines;
 
@@ -8904,7 +8691,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsReadyToBroadcastParams::Reader {
+class UnstableChain::IsReadyToBroadcastParams::Reader {
 public:
   typedef IsReadyToBroadcastParams Reads;
 
@@ -8936,7 +8723,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsReadyToBroadcastParams::Builder {
+class UnstableChain::IsReadyToBroadcastParams::Builder {
 public:
   typedef IsReadyToBroadcastParams Builds;
 
@@ -8969,7 +8756,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsReadyToBroadcastParams::Pipeline {
+class UnstableChain::IsReadyToBroadcastParams::Pipeline {
 public:
   typedef IsReadyToBroadcastParams Pipelines;
 
@@ -8986,7 +8773,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsReadyToBroadcastResults::Reader {
+class UnstableChain::IsReadyToBroadcastResults::Reader {
 public:
   typedef IsReadyToBroadcastResults Reads;
 
@@ -9017,7 +8804,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsReadyToBroadcastResults::Builder {
+class UnstableChain::IsReadyToBroadcastResults::Builder {
 public:
   typedef IsReadyToBroadcastResults Builds;
 
@@ -9046,7 +8833,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsReadyToBroadcastResults::Pipeline {
+class UnstableChain::IsReadyToBroadcastResults::Pipeline {
 public:
   typedef IsReadyToBroadcastResults Pipelines;
 
@@ -9062,7 +8849,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsInitialBlockDownloadParams::Reader {
+class UnstableChain::IsInitialBlockDownloadParams::Reader {
 public:
   typedef IsInitialBlockDownloadParams Reads;
 
@@ -9094,7 +8881,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsInitialBlockDownloadParams::Builder {
+class UnstableChain::IsInitialBlockDownloadParams::Builder {
 public:
   typedef IsInitialBlockDownloadParams Builds;
 
@@ -9127,7 +8914,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsInitialBlockDownloadParams::Pipeline {
+class UnstableChain::IsInitialBlockDownloadParams::Pipeline {
 public:
   typedef IsInitialBlockDownloadParams Pipelines;
 
@@ -9144,7 +8931,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::IsInitialBlockDownloadResults::Reader {
+class UnstableChain::IsInitialBlockDownloadResults::Reader {
 public:
   typedef IsInitialBlockDownloadResults Reads;
 
@@ -9175,7 +8962,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::IsInitialBlockDownloadResults::Builder {
+class UnstableChain::IsInitialBlockDownloadResults::Builder {
 public:
   typedef IsInitialBlockDownloadResults Builds;
 
@@ -9204,7 +8991,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::IsInitialBlockDownloadResults::Pipeline {
+class UnstableChain::IsInitialBlockDownloadResults::Pipeline {
 public:
   typedef IsInitialBlockDownloadResults Pipelines;
 
@@ -9220,7 +9007,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::ShutdownRequestedParams::Reader {
+class UnstableChain::ShutdownRequestedParams::Reader {
 public:
   typedef ShutdownRequestedParams Reads;
 
@@ -9252,7 +9039,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::ShutdownRequestedParams::Builder {
+class UnstableChain::ShutdownRequestedParams::Builder {
 public:
   typedef ShutdownRequestedParams Builds;
 
@@ -9285,7 +9072,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::ShutdownRequestedParams::Pipeline {
+class UnstableChain::ShutdownRequestedParams::Pipeline {
 public:
   typedef ShutdownRequestedParams Pipelines;
 
@@ -9302,7 +9089,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::ShutdownRequestedResults::Reader {
+class UnstableChain::ShutdownRequestedResults::Reader {
 public:
   typedef ShutdownRequestedResults Reads;
 
@@ -9333,7 +9120,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::ShutdownRequestedResults::Builder {
+class UnstableChain::ShutdownRequestedResults::Builder {
 public:
   typedef ShutdownRequestedResults Builds;
 
@@ -9362,7 +9149,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::ShutdownRequestedResults::Pipeline {
+class UnstableChain::ShutdownRequestedResults::Pipeline {
 public:
   typedef ShutdownRequestedResults Pipelines;
 
@@ -9378,7 +9165,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::InitMessageParams::Reader {
+class UnstableChain::InitMessageParams::Reader {
 public:
   typedef InitMessageParams Reads;
 
@@ -9413,7 +9200,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::InitMessageParams::Builder {
+class UnstableChain::InitMessageParams::Builder {
 public:
   typedef InitMessageParams Builds;
 
@@ -9453,7 +9240,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::InitMessageParams::Pipeline {
+class UnstableChain::InitMessageParams::Pipeline {
 public:
   typedef InitMessageParams Pipelines;
 
@@ -9470,7 +9257,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::InitMessageResults::Reader {
+class UnstableChain::InitMessageResults::Reader {
 public:
   typedef InitMessageResults Reads;
 
@@ -9499,7 +9286,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::InitMessageResults::Builder {
+class UnstableChain::InitMessageResults::Builder {
 public:
   typedef InitMessageResults Builds;
 
@@ -9525,7 +9312,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::InitMessageResults::Pipeline {
+class UnstableChain::InitMessageResults::Pipeline {
 public:
   typedef InitMessageResults Pipelines;
 
@@ -9541,7 +9328,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::InitWarningParams::Reader {
+class UnstableChain::InitWarningParams::Reader {
 public:
   typedef InitWarningParams Reads;
 
@@ -9576,7 +9363,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::InitWarningParams::Builder {
+class UnstableChain::InitWarningParams::Builder {
 public:
   typedef InitWarningParams Builds;
 
@@ -9616,7 +9403,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::InitWarningParams::Pipeline {
+class UnstableChain::InitWarningParams::Pipeline {
 public:
   typedef InitWarningParams Pipelines;
 
@@ -9634,7 +9421,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::InitWarningResults::Reader {
+class UnstableChain::InitWarningResults::Reader {
 public:
   typedef InitWarningResults Reads;
 
@@ -9663,7 +9450,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::InitWarningResults::Builder {
+class UnstableChain::InitWarningResults::Builder {
 public:
   typedef InitWarningResults Builds;
 
@@ -9689,7 +9476,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::InitWarningResults::Pipeline {
+class UnstableChain::InitWarningResults::Pipeline {
 public:
   typedef InitWarningResults Pipelines;
 
@@ -9705,7 +9492,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::InitErrorParams::Reader {
+class UnstableChain::InitErrorParams::Reader {
 public:
   typedef InitErrorParams Reads;
 
@@ -9740,7 +9527,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::InitErrorParams::Builder {
+class UnstableChain::InitErrorParams::Builder {
 public:
   typedef InitErrorParams Builds;
 
@@ -9780,7 +9567,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::InitErrorParams::Pipeline {
+class UnstableChain::InitErrorParams::Pipeline {
 public:
   typedef InitErrorParams Pipelines;
 
@@ -9798,7 +9585,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::InitErrorResults::Reader {
+class UnstableChain::InitErrorResults::Reader {
 public:
   typedef InitErrorResults Reads;
 
@@ -9827,7 +9614,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::InitErrorResults::Builder {
+class UnstableChain::InitErrorResults::Builder {
 public:
   typedef InitErrorResults Builds;
 
@@ -9853,7 +9640,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::InitErrorResults::Pipeline {
+class UnstableChain::InitErrorResults::Pipeline {
 public:
   typedef InitErrorResults Pipelines;
 
@@ -9869,7 +9656,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::ShowProgressParams::Reader {
+class UnstableChain::ShowProgressParams::Reader {
 public:
   typedef ShowProgressParams Reads;
 
@@ -9908,7 +9695,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::ShowProgressParams::Builder {
+class UnstableChain::ShowProgressParams::Builder {
 public:
   typedef ShowProgressParams Builds;
 
@@ -9954,7 +9741,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::ShowProgressParams::Pipeline {
+class UnstableChain::ShowProgressParams::Pipeline {
 public:
   typedef ShowProgressParams Pipelines;
 
@@ -9971,7 +9758,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::ShowProgressResults::Reader {
+class UnstableChain::ShowProgressResults::Reader {
 public:
   typedef ShowProgressResults Reads;
 
@@ -10000,7 +9787,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::ShowProgressResults::Builder {
+class UnstableChain::ShowProgressResults::Builder {
 public:
   typedef ShowProgressResults Builds;
 
@@ -10026,7 +9813,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::ShowProgressResults::Pipeline {
+class UnstableChain::ShowProgressResults::Pipeline {
 public:
   typedef ShowProgressResults Pipelines;
 
@@ -10042,7 +9829,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HandleNotificationsParams::Reader {
+class UnstableChain::HandleNotificationsParams::Reader {
 public:
   typedef HandleNotificationsParams Reads;
 
@@ -10079,7 +9866,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HandleNotificationsParams::Builder {
+class UnstableChain::HandleNotificationsParams::Builder {
 public:
   typedef HandleNotificationsParams Builds;
 
@@ -10121,7 +9908,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HandleNotificationsParams::Pipeline {
+class UnstableChain::HandleNotificationsParams::Pipeline {
 public:
   typedef HandleNotificationsParams Pipelines;
 
@@ -10139,7 +9926,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HandleNotificationsResults::Reader {
+class UnstableChain::HandleNotificationsResults::Reader {
 public:
   typedef HandleNotificationsResults Reads;
 
@@ -10173,7 +9960,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HandleNotificationsResults::Builder {
+class UnstableChain::HandleNotificationsResults::Builder {
 public:
   typedef HandleNotificationsResults Builds;
 
@@ -10208,7 +9995,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HandleNotificationsResults::Pipeline {
+class UnstableChain::HandleNotificationsResults::Pipeline {
 public:
   typedef HandleNotificationsResults Pipelines;
 
@@ -10225,7 +10012,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::WaitForNotificationsIfTipChangedParams::Reader {
+class UnstableChain::WaitForNotificationsIfTipChangedParams::Reader {
 public:
   typedef WaitForNotificationsIfTipChangedParams Reads;
 
@@ -10260,7 +10047,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::WaitForNotificationsIfTipChangedParams::Builder {
+class UnstableChain::WaitForNotificationsIfTipChangedParams::Builder {
 public:
   typedef WaitForNotificationsIfTipChangedParams Builds;
 
@@ -10300,7 +10087,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::WaitForNotificationsIfTipChangedParams::Pipeline {
+class UnstableChain::WaitForNotificationsIfTipChangedParams::Pipeline {
 public:
   typedef WaitForNotificationsIfTipChangedParams Pipelines;
 
@@ -10317,7 +10104,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::WaitForNotificationsIfTipChangedResults::Reader {
+class UnstableChain::WaitForNotificationsIfTipChangedResults::Reader {
 public:
   typedef WaitForNotificationsIfTipChangedResults Reads;
 
@@ -10346,7 +10133,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::WaitForNotificationsIfTipChangedResults::Builder {
+class UnstableChain::WaitForNotificationsIfTipChangedResults::Builder {
 public:
   typedef WaitForNotificationsIfTipChangedResults Builds;
 
@@ -10372,7 +10159,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::WaitForNotificationsIfTipChangedResults::Pipeline {
+class UnstableChain::WaitForNotificationsIfTipChangedResults::Pipeline {
 public:
   typedef WaitForNotificationsIfTipChangedResults Pipelines;
 
@@ -10388,7 +10175,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::WaitForNotificationsParams::Reader {
+class UnstableChain::WaitForNotificationsParams::Reader {
 public:
   typedef WaitForNotificationsParams Reads;
 
@@ -10420,7 +10207,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::WaitForNotificationsParams::Builder {
+class UnstableChain::WaitForNotificationsParams::Builder {
 public:
   typedef WaitForNotificationsParams Builds;
 
@@ -10453,7 +10240,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::WaitForNotificationsParams::Pipeline {
+class UnstableChain::WaitForNotificationsParams::Pipeline {
 public:
   typedef WaitForNotificationsParams Pipelines;
 
@@ -10470,7 +10257,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::WaitForNotificationsResults::Reader {
+class UnstableChain::WaitForNotificationsResults::Reader {
 public:
   typedef WaitForNotificationsResults Reads;
 
@@ -10499,7 +10286,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::WaitForNotificationsResults::Builder {
+class UnstableChain::WaitForNotificationsResults::Builder {
 public:
   typedef WaitForNotificationsResults Builds;
 
@@ -10525,7 +10312,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::WaitForNotificationsResults::Pipeline {
+class UnstableChain::WaitForNotificationsResults::Pipeline {
 public:
   typedef WaitForNotificationsResults Pipelines;
 
@@ -10541,7 +10328,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HandleRpcParams::Reader {
+class UnstableChain::HandleRpcParams::Reader {
 public:
   typedef HandleRpcParams Reads;
 
@@ -10576,7 +10363,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HandleRpcParams::Builder {
+class UnstableChain::HandleRpcParams::Builder {
 public:
   typedef HandleRpcParams Builds;
 
@@ -10616,7 +10403,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HandleRpcParams::Pipeline {
+class UnstableChain::HandleRpcParams::Pipeline {
 public:
   typedef HandleRpcParams Pipelines;
 
@@ -10634,7 +10421,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HandleRpcResults::Reader {
+class UnstableChain::HandleRpcResults::Reader {
 public:
   typedef HandleRpcResults Reads;
 
@@ -10668,7 +10455,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HandleRpcResults::Builder {
+class UnstableChain::HandleRpcResults::Builder {
 public:
   typedef HandleRpcResults Builds;
 
@@ -10703,7 +10490,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HandleRpcResults::Pipeline {
+class UnstableChain::HandleRpcResults::Pipeline {
 public:
   typedef HandleRpcResults Pipelines;
 
@@ -10720,7 +10507,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RpcEnableDeprecatedParams::Reader {
+class UnstableChain::RpcEnableDeprecatedParams::Reader {
 public:
   typedef RpcEnableDeprecatedParams Reads;
 
@@ -10755,7 +10542,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RpcEnableDeprecatedParams::Builder {
+class UnstableChain::RpcEnableDeprecatedParams::Builder {
 public:
   typedef RpcEnableDeprecatedParams Builds;
 
@@ -10795,7 +10582,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RpcEnableDeprecatedParams::Pipeline {
+class UnstableChain::RpcEnableDeprecatedParams::Pipeline {
 public:
   typedef RpcEnableDeprecatedParams Pipelines;
 
@@ -10812,7 +10599,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RpcEnableDeprecatedResults::Reader {
+class UnstableChain::RpcEnableDeprecatedResults::Reader {
 public:
   typedef RpcEnableDeprecatedResults Reads;
 
@@ -10843,7 +10630,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RpcEnableDeprecatedResults::Builder {
+class UnstableChain::RpcEnableDeprecatedResults::Builder {
 public:
   typedef RpcEnableDeprecatedResults Builds;
 
@@ -10872,7 +10659,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RpcEnableDeprecatedResults::Pipeline {
+class UnstableChain::RpcEnableDeprecatedResults::Pipeline {
 public:
   typedef RpcEnableDeprecatedResults Pipelines;
 
@@ -10888,7 +10675,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetSettingParams::Reader {
+class UnstableChain::GetSettingParams::Reader {
 public:
   typedef GetSettingParams Reads;
 
@@ -10923,7 +10710,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetSettingParams::Builder {
+class UnstableChain::GetSettingParams::Builder {
 public:
   typedef GetSettingParams Builds;
 
@@ -10963,7 +10750,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetSettingParams::Pipeline {
+class UnstableChain::GetSettingParams::Pipeline {
 public:
   typedef GetSettingParams Pipelines;
 
@@ -10980,7 +10767,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetSettingResults::Reader {
+class UnstableChain::GetSettingResults::Reader {
 public:
   typedef GetSettingResults Reads;
 
@@ -11012,7 +10799,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetSettingResults::Builder {
+class UnstableChain::GetSettingResults::Builder {
 public:
   typedef GetSettingResults Builds;
 
@@ -11045,7 +10832,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetSettingResults::Pipeline {
+class UnstableChain::GetSettingResults::Pipeline {
 public:
   typedef GetSettingResults Pipelines;
 
@@ -11061,7 +10848,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetSettingsListParams::Reader {
+class UnstableChain::GetSettingsListParams::Reader {
 public:
   typedef GetSettingsListParams Reads;
 
@@ -11096,7 +10883,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetSettingsListParams::Builder {
+class UnstableChain::GetSettingsListParams::Builder {
 public:
   typedef GetSettingsListParams Builds;
 
@@ -11136,7 +10923,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetSettingsListParams::Pipeline {
+class UnstableChain::GetSettingsListParams::Pipeline {
 public:
   typedef GetSettingsListParams Pipelines;
 
@@ -11153,7 +10940,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetSettingsListResults::Reader {
+class UnstableChain::GetSettingsListResults::Reader {
 public:
   typedef GetSettingsListResults Reads;
 
@@ -11185,7 +10972,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetSettingsListResults::Builder {
+class UnstableChain::GetSettingsListResults::Builder {
 public:
   typedef GetSettingsListResults Builds;
 
@@ -11219,7 +11006,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetSettingsListResults::Pipeline {
+class UnstableChain::GetSettingsListResults::Pipeline {
 public:
   typedef GetSettingsListResults Pipelines;
 
@@ -11235,7 +11022,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetRwSettingParams::Reader {
+class UnstableChain::GetRwSettingParams::Reader {
 public:
   typedef GetRwSettingParams Reads;
 
@@ -11270,7 +11057,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetRwSettingParams::Builder {
+class UnstableChain::GetRwSettingParams::Builder {
 public:
   typedef GetRwSettingParams Builds;
 
@@ -11310,7 +11097,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetRwSettingParams::Pipeline {
+class UnstableChain::GetRwSettingParams::Pipeline {
 public:
   typedef GetRwSettingParams Pipelines;
 
@@ -11327,7 +11114,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::GetRwSettingResults::Reader {
+class UnstableChain::GetRwSettingResults::Reader {
 public:
   typedef GetRwSettingResults Reads;
 
@@ -11359,7 +11146,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::GetRwSettingResults::Builder {
+class UnstableChain::GetRwSettingResults::Builder {
 public:
   typedef GetRwSettingResults Builds;
 
@@ -11392,7 +11179,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::GetRwSettingResults::Pipeline {
+class UnstableChain::GetRwSettingResults::Pipeline {
 public:
   typedef GetRwSettingResults Pipelines;
 
@@ -11408,7 +11195,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::UpdateRwSettingParams::Reader {
+class UnstableChain::UpdateRwSettingParams::Reader {
 public:
   typedef UpdateRwSettingParams Reads;
 
@@ -11448,7 +11235,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::UpdateRwSettingParams::Builder {
+class UnstableChain::UpdateRwSettingParams::Builder {
 public:
   typedef UpdateRwSettingParams Builds;
 
@@ -11497,7 +11284,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::UpdateRwSettingParams::Pipeline {
+class UnstableChain::UpdateRwSettingParams::Pipeline {
 public:
   typedef UpdateRwSettingParams Pipelines;
 
@@ -11515,7 +11302,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::UpdateRwSettingResults::Reader {
+class UnstableChain::UpdateRwSettingResults::Reader {
 public:
   typedef UpdateRwSettingResults Reads;
 
@@ -11546,7 +11333,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::UpdateRwSettingResults::Builder {
+class UnstableChain::UpdateRwSettingResults::Builder {
 public:
   typedef UpdateRwSettingResults Builds;
 
@@ -11575,7 +11362,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::UpdateRwSettingResults::Pipeline {
+class UnstableChain::UpdateRwSettingResults::Pipeline {
 public:
   typedef UpdateRwSettingResults Pipelines;
 
@@ -11591,7 +11378,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::OverwriteRwSettingParams::Reader {
+class UnstableChain::OverwriteRwSettingParams::Reader {
 public:
   typedef OverwriteRwSettingParams Reads;
 
@@ -11631,7 +11418,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::OverwriteRwSettingParams::Builder {
+class UnstableChain::OverwriteRwSettingParams::Builder {
 public:
   typedef OverwriteRwSettingParams Builds;
 
@@ -11681,7 +11468,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::OverwriteRwSettingParams::Pipeline {
+class UnstableChain::OverwriteRwSettingParams::Pipeline {
 public:
   typedef OverwriteRwSettingParams Pipelines;
 
@@ -11698,7 +11485,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::OverwriteRwSettingResults::Reader {
+class UnstableChain::OverwriteRwSettingResults::Reader {
 public:
   typedef OverwriteRwSettingResults Reads;
 
@@ -11729,7 +11516,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::OverwriteRwSettingResults::Builder {
+class UnstableChain::OverwriteRwSettingResults::Builder {
 public:
   typedef OverwriteRwSettingResults Builds;
 
@@ -11758,7 +11545,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::OverwriteRwSettingResults::Pipeline {
+class UnstableChain::OverwriteRwSettingResults::Pipeline {
 public:
   typedef OverwriteRwSettingResults Pipelines;
 
@@ -11774,7 +11561,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::DeleteRwSettingsParams::Reader {
+class UnstableChain::DeleteRwSettingsParams::Reader {
 public:
   typedef DeleteRwSettingsParams Reads;
 
@@ -11811,7 +11598,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::DeleteRwSettingsParams::Builder {
+class UnstableChain::DeleteRwSettingsParams::Builder {
 public:
   typedef DeleteRwSettingsParams Builds;
 
@@ -11854,7 +11641,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::DeleteRwSettingsParams::Pipeline {
+class UnstableChain::DeleteRwSettingsParams::Pipeline {
 public:
   typedef DeleteRwSettingsParams Pipelines;
 
@@ -11871,7 +11658,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::DeleteRwSettingsResults::Reader {
+class UnstableChain::DeleteRwSettingsResults::Reader {
 public:
   typedef DeleteRwSettingsResults Reads;
 
@@ -11902,7 +11689,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::DeleteRwSettingsResults::Builder {
+class UnstableChain::DeleteRwSettingsResults::Builder {
 public:
   typedef DeleteRwSettingsResults Builds;
 
@@ -11931,7 +11718,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::DeleteRwSettingsResults::Pipeline {
+class UnstableChain::DeleteRwSettingsResults::Pipeline {
 public:
   typedef DeleteRwSettingsResults Pipelines;
 
@@ -11947,7 +11734,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RequestMempoolTransactionsParams::Reader {
+class UnstableChain::RequestMempoolTransactionsParams::Reader {
 public:
   typedef RequestMempoolTransactionsParams Reads;
 
@@ -11984,7 +11771,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RequestMempoolTransactionsParams::Builder {
+class UnstableChain::RequestMempoolTransactionsParams::Builder {
 public:
   typedef RequestMempoolTransactionsParams Builds;
 
@@ -12026,7 +11813,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RequestMempoolTransactionsParams::Pipeline {
+class UnstableChain::RequestMempoolTransactionsParams::Pipeline {
 public:
   typedef RequestMempoolTransactionsParams Pipelines;
 
@@ -12044,7 +11831,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::RequestMempoolTransactionsResults::Reader {
+class UnstableChain::RequestMempoolTransactionsResults::Reader {
 public:
   typedef RequestMempoolTransactionsResults Reads;
 
@@ -12073,7 +11860,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::RequestMempoolTransactionsResults::Builder {
+class UnstableChain::RequestMempoolTransactionsResults::Builder {
 public:
   typedef RequestMempoolTransactionsResults Builds;
 
@@ -12099,7 +11886,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::RequestMempoolTransactionsResults::Pipeline {
+class UnstableChain::RequestMempoolTransactionsResults::Pipeline {
 public:
   typedef RequestMempoolTransactionsResults Pipelines;
 
@@ -12115,7 +11902,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HasAssumedValidChainParams::Reader {
+class UnstableChain::HasAssumedValidChainParams::Reader {
 public:
   typedef HasAssumedValidChainParams Reads;
 
@@ -12147,7 +11934,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HasAssumedValidChainParams::Builder {
+class UnstableChain::HasAssumedValidChainParams::Builder {
 public:
   typedef HasAssumedValidChainParams Builds;
 
@@ -12180,7 +11967,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HasAssumedValidChainParams::Pipeline {
+class UnstableChain::HasAssumedValidChainParams::Pipeline {
 public:
   typedef HasAssumedValidChainParams Pipelines;
 
@@ -12197,7 +11984,7 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-class Chain::HasAssumedValidChainResults::Reader {
+class UnstableChain::HasAssumedValidChainResults::Reader {
 public:
   typedef HasAssumedValidChainResults Reads;
 
@@ -12228,7 +12015,7 @@ private:
   friend class ::capnp::Orphanage;
 };
 
-class Chain::HasAssumedValidChainResults::Builder {
+class UnstableChain::HasAssumedValidChainResults::Builder {
 public:
   typedef HasAssumedValidChainResults Builds;
 
@@ -12257,7 +12044,7 @@ private:
 };
 
 #if !CAPNP_LITE
-class Chain::HasAssumedValidChainResults::Pipeline {
+class UnstableChain::HasAssumedValidChainResults::Pipeline {
 public:
   typedef HasAssumedValidChainResults Pipelines;
 
@@ -13512,1350 +13299,6 @@ private:
 };
 #endif  // !CAPNP_LITE
 
-#if !CAPNP_LITE
-class ChainClient::Client
-    : public virtual ::capnp::Capability::Client {
-public:
-  typedef ChainClient Calls;
-  typedef ChainClient Reads;
-
-  Client(decltype(nullptr));
-  explicit Client(::kj::Own< ::capnp::ClientHook>&& hook);
-  template <typename _t, typename = ::kj::EnableIf< ::kj::canConvert<_t*, Server*>()>>
-  Client(::kj::Own<_t>&& server);
-  template <typename _t, typename = ::kj::EnableIf< ::kj::canConvert<_t*, Client*>()>>
-  Client(::kj::Promise<_t>&& promise);
-  Client(::kj::Exception&& exception);
-  Client(Client&) = default;
-  Client(Client&&) = default;
-  Client& operator=(Client& other);
-  Client& operator=(Client&& other);
-
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::DestroyParams,  ::ipc::capnp::messages::ChainClient::DestroyResults> destroyRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::RegisterRpcsParams,  ::ipc::capnp::messages::ChainClient::RegisterRpcsResults> registerRpcsRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::VerifyParams,  ::ipc::capnp::messages::ChainClient::VerifyResults> verifyRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::LoadParams,  ::ipc::capnp::messages::ChainClient::LoadResults> loadRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::StartParams,  ::ipc::capnp::messages::ChainClient::StartResults> startRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::StopParams,  ::ipc::capnp::messages::ChainClient::StopResults> stopRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::SetMockTimeParams,  ::ipc::capnp::messages::ChainClient::SetMockTimeResults> setMockTimeRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-  ::capnp::Request< ::ipc::capnp::messages::ChainClient::SchedulerMockForwardParams,  ::ipc::capnp::messages::ChainClient::SchedulerMockForwardResults> schedulerMockForwardRequest(
-      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
-
-protected:
-  Client() = default;
-};
-
-class ChainClient::Server
-    : public virtual ::capnp::Capability::Server {
-public:
-  typedef ChainClient Serves;
-
-  ::capnp::Capability::Server::DispatchCallResult dispatchCall(
-      uint64_t interfaceId, uint16_t methodId,
-      ::capnp::CallContext< ::capnp::AnyPointer, ::capnp::AnyPointer> context)
-      override;
-
-protected:
-  typedef  ::ipc::capnp::messages::ChainClient::DestroyParams DestroyParams;
-  typedef  ::ipc::capnp::messages::ChainClient::DestroyResults DestroyResults;
-  typedef ::capnp::CallContext<DestroyParams, DestroyResults> DestroyContext;
-  virtual ::kj::Promise<void> destroy(DestroyContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::RegisterRpcsParams RegisterRpcsParams;
-  typedef  ::ipc::capnp::messages::ChainClient::RegisterRpcsResults RegisterRpcsResults;
-  typedef ::capnp::CallContext<RegisterRpcsParams, RegisterRpcsResults> RegisterRpcsContext;
-  virtual ::kj::Promise<void> registerRpcs(RegisterRpcsContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::VerifyParams VerifyParams;
-  typedef  ::ipc::capnp::messages::ChainClient::VerifyResults VerifyResults;
-  typedef ::capnp::CallContext<VerifyParams, VerifyResults> VerifyContext;
-  virtual ::kj::Promise<void> verify(VerifyContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::LoadParams LoadParams;
-  typedef  ::ipc::capnp::messages::ChainClient::LoadResults LoadResults;
-  typedef ::capnp::CallContext<LoadParams, LoadResults> LoadContext;
-  virtual ::kj::Promise<void> load(LoadContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::StartParams StartParams;
-  typedef  ::ipc::capnp::messages::ChainClient::StartResults StartResults;
-  typedef ::capnp::CallContext<StartParams, StartResults> StartContext;
-  virtual ::kj::Promise<void> start(StartContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::StopParams StopParams;
-  typedef  ::ipc::capnp::messages::ChainClient::StopResults StopResults;
-  typedef ::capnp::CallContext<StopParams, StopResults> StopContext;
-  virtual ::kj::Promise<void> stop(StopContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::SetMockTimeParams SetMockTimeParams;
-  typedef  ::ipc::capnp::messages::ChainClient::SetMockTimeResults SetMockTimeResults;
-  typedef ::capnp::CallContext<SetMockTimeParams, SetMockTimeResults> SetMockTimeContext;
-  virtual ::kj::Promise<void> setMockTime(SetMockTimeContext context);
-  typedef  ::ipc::capnp::messages::ChainClient::SchedulerMockForwardParams SchedulerMockForwardParams;
-  typedef  ::ipc::capnp::messages::ChainClient::SchedulerMockForwardResults SchedulerMockForwardResults;
-  typedef ::capnp::CallContext<SchedulerMockForwardParams, SchedulerMockForwardResults> SchedulerMockForwardContext;
-  virtual ::kj::Promise<void> schedulerMockForward(SchedulerMockForwardContext context);
-
-  inline  ::ipc::capnp::messages::ChainClient::Client thisCap() {
-    return ::capnp::Capability::Server::thisCap()
-        .template castAs< ::ipc::capnp::messages::ChainClient>();
-  }
-
-  ::capnp::Capability::Server::DispatchCallResult dispatchCallInternal(
-      uint16_t methodId,
-      ::capnp::CallContext< ::capnp::AnyPointer, ::capnp::AnyPointer> context);
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::DestroyParams::Reader {
-public:
-  typedef DestroyParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::DestroyParams::Builder {
-public:
-  typedef DestroyParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::DestroyParams::Pipeline {
-public:
-  typedef DestroyParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::DestroyResults::Reader {
-public:
-  typedef DestroyResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::DestroyResults::Builder {
-public:
-  typedef DestroyResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::DestroyResults::Pipeline {
-public:
-  typedef DestroyResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::RegisterRpcsParams::Reader {
-public:
-  typedef RegisterRpcsParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::RegisterRpcsParams::Builder {
-public:
-  typedef RegisterRpcsParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::RegisterRpcsParams::Pipeline {
-public:
-  typedef RegisterRpcsParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::RegisterRpcsResults::Reader {
-public:
-  typedef RegisterRpcsResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::RegisterRpcsResults::Builder {
-public:
-  typedef RegisterRpcsResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::RegisterRpcsResults::Pipeline {
-public:
-  typedef RegisterRpcsResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::VerifyParams::Reader {
-public:
-  typedef VerifyParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::VerifyParams::Builder {
-public:
-  typedef VerifyParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::VerifyParams::Pipeline {
-public:
-  typedef VerifyParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::VerifyResults::Reader {
-public:
-  typedef VerifyResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::VerifyResults::Builder {
-public:
-  typedef VerifyResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult();
-  inline void setResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::VerifyResults::Pipeline {
-public:
-  typedef VerifyResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::LoadParams::Reader {
-public:
-  typedef LoadParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::LoadParams::Builder {
-public:
-  typedef LoadParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::LoadParams::Pipeline {
-public:
-  typedef LoadParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::LoadResults::Reader {
-public:
-  typedef LoadResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::LoadResults::Builder {
-public:
-  typedef LoadResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool getResult();
-  inline void setResult(bool value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::LoadResults::Pipeline {
-public:
-  typedef LoadResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::StartParams::Reader {
-public:
-  typedef StartParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::capnp::Void getScheduler() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::StartParams::Builder {
-public:
-  typedef StartParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::capnp::Void getScheduler();
-  inline void setScheduler( ::capnp::Void value = ::capnp::VOID);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::StartParams::Pipeline {
-public:
-  typedef StartParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::StartResults::Reader {
-public:
-  typedef StartResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::StartResults::Builder {
-public:
-  typedef StartResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::StartResults::Pipeline {
-public:
-  typedef StartResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::StopParams::Reader {
-public:
-  typedef StopParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::StopParams::Builder {
-public:
-  typedef StopParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::StopParams::Pipeline {
-public:
-  typedef StopParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::StopResults::Reader {
-public:
-  typedef StopResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::StopResults::Builder {
-public:
-  typedef StopResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::StopResults::Pipeline {
-public:
-  typedef StopResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::SetMockTimeParams::Reader {
-public:
-  typedef SetMockTimeParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::int64_t getTime() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::SetMockTimeParams::Builder {
-public:
-  typedef SetMockTimeParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::int64_t getTime();
-  inline void setTime( ::int64_t value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::SetMockTimeParams::Pipeline {
-public:
-  typedef SetMockTimeParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::SetMockTimeResults::Reader {
-public:
-  typedef SetMockTimeResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::SetMockTimeResults::Builder {
-public:
-  typedef SetMockTimeResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::SetMockTimeResults::Pipeline {
-public:
-  typedef SetMockTimeResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::SchedulerMockForwardParams::Reader {
-public:
-  typedef SchedulerMockForwardParams Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext() const;
-  inline  ::mp::Context::Reader getContext() const;
-
-  inline  ::int64_t getDeltaSeconds() const;
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::SchedulerMockForwardParams::Builder {
-public:
-  typedef SchedulerMockForwardParams Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-  inline bool hasContext();
-  inline  ::mp::Context::Builder getContext();
-  inline void setContext( ::mp::Context::Reader value);
-  inline  ::mp::Context::Builder initContext();
-  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
-  inline ::capnp::Orphan< ::mp::Context> disownContext();
-
-  inline  ::int64_t getDeltaSeconds();
-  inline void setDeltaSeconds( ::int64_t value);
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::SchedulerMockForwardParams::Pipeline {
-public:
-  typedef SchedulerMockForwardParams Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-  inline  ::mp::Context::Pipeline getContext();
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
-class ChainClient::SchedulerMockForwardResults::Reader {
-public:
-  typedef SchedulerMockForwardResults Reads;
-
-  Reader() = default;
-  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
-
-  inline ::capnp::MessageSize totalSize() const {
-    return _reader.totalSize().asPublic();
-  }
-
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const {
-    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
-  }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructReader _reader;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::List;
-  friend class ::capnp::MessageBuilder;
-  friend class ::capnp::Orphanage;
-};
-
-class ChainClient::SchedulerMockForwardResults::Builder {
-public:
-  typedef SchedulerMockForwardResults Builds;
-
-  Builder() = delete;  // Deleted to discourage incorrect usage.
-                       // You can explicitly initialize to nullptr instead.
-  inline Builder(decltype(nullptr)) {}
-  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
-  inline operator Reader() const { return Reader(_builder.asReader()); }
-  inline Reader asReader() const { return *this; }
-
-  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
-#if !CAPNP_LITE
-  inline ::kj::StringTree toString() const { return asReader().toString(); }
-#endif  // !CAPNP_LITE
-
-private:
-  ::capnp::_::StructBuilder _builder;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-  friend class ::capnp::Orphanage;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::_::PointerHelpers;
-};
-
-#if !CAPNP_LITE
-class ChainClient::SchedulerMockForwardResults::Pipeline {
-public:
-  typedef SchedulerMockForwardResults Pipelines;
-
-  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
-  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
-      : _typeless(kj::mv(typeless)) {}
-
-private:
-  ::capnp::AnyPointer::Pipeline _typeless;
-  friend class ::capnp::PipelineHook;
-  template <typename, ::capnp::Kind>
-  friend struct ::capnp::ToDynamic_;
-};
-#endif  // !CAPNP_LITE
-
 class RPCCommand::Reader {
 public:
   typedef RPCCommand Reads;
@@ -15864,7 +14307,7 @@ public:
 
   inline  ::int32_t getFileNumber() const;
 
-  inline  ::uint32_t getDataPos() const;
+  inline  ::uint64_t getDataPos() const;
 
   inline bool hasData() const;
   inline  ::capnp::Data::Reader getData() const;
@@ -15922,8 +14365,8 @@ public:
   inline  ::int32_t getFileNumber();
   inline void setFileNumber( ::int32_t value);
 
-  inline  ::uint32_t getDataPos();
-  inline void setDataPos( ::uint32_t value);
+  inline  ::uint64_t getDataPos();
+  inline void setDataPos( ::uint64_t value);
 
   inline bool hasData();
   inline  ::capnp::Data::Builder getData();
@@ -16675,548 +15118,6 @@ inline void Chain::DestroyParams::Builder::adoptContext(
 inline ::capnp::Orphan< ::mp::Context> Chain::DestroyParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool Chain::GetHeightParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::GetHeightParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader Chain::GetHeightParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder Chain::GetHeightParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetHeightParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void Chain::GetHeightParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder Chain::GetHeightParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::GetHeightParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> Chain::GetHeightParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::int32_t Chain::GetHeightResults::Reader::getResult() const {
-  return _reader.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::int32_t Chain::GetHeightResults::Builder::getResult() {
-  return _builder.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::GetHeightResults::Builder::setResult( ::int32_t value) {
-  _builder.setDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::GetHeightResults::Reader::getHasResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
-}
-
-inline bool Chain::GetHeightResults::Builder::getHasResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
-}
-inline void Chain::GetHeightResults::Builder::setHasResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::GetBlockHashParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::GetBlockHashParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader Chain::GetBlockHashParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder Chain::GetBlockHashParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetBlockHashParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void Chain::GetBlockHashParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder Chain::GetBlockHashParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::GetBlockHashParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> Chain::GetBlockHashParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::int32_t Chain::GetBlockHashParams::Reader::getHeight() const {
-  return _reader.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::int32_t Chain::GetBlockHashParams::Builder::getHeight() {
-  return _builder.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::GetBlockHashParams::Builder::setHeight( ::int32_t value) {
-  _builder.setDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::GetBlockHashResults::Reader::hasResult() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::GetBlockHashResults::Builder::hasResult() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::capnp::Data::Reader Chain::GetBlockHashResults::Reader::getResult() const {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::capnp::Data::Builder Chain::GetBlockHashResults::Builder::getResult() {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::GetBlockHashResults::Builder::setResult( ::capnp::Data::Reader value) {
-  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::capnp::Data::Builder Chain::GetBlockHashResults::Builder::initResult(unsigned int size) {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), size);
-}
-inline void Chain::GetBlockHashResults::Builder::adoptResult(
-    ::capnp::Orphan< ::capnp::Data>&& value) {
-  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::capnp::Data> Chain::GetBlockHashResults::Builder::disownResult() {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool Chain::HaveBlockOnDiskParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::HaveBlockOnDiskParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader Chain::HaveBlockOnDiskParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder Chain::HaveBlockOnDiskParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HaveBlockOnDiskParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void Chain::HaveBlockOnDiskParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder Chain::HaveBlockOnDiskParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::HaveBlockOnDiskParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> Chain::HaveBlockOnDiskParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::int32_t Chain::HaveBlockOnDiskParams::Reader::getHeight() const {
-  return _reader.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::int32_t Chain::HaveBlockOnDiskParams::Builder::getHeight() {
-  return _builder.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::HaveBlockOnDiskParams::Builder::setHeight( ::int32_t value) {
-  _builder.setDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::HaveBlockOnDiskResults::Reader::getResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline bool Chain::HaveBlockOnDiskResults::Builder::getResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::HaveBlockOnDiskResults::Builder::setResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::FindLocatorForkParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::FindLocatorForkParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader Chain::FindLocatorForkParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder Chain::FindLocatorForkParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::FindLocatorForkParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void Chain::FindLocatorForkParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder Chain::FindLocatorForkParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::FindLocatorForkParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> Chain::FindLocatorForkParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool Chain::FindLocatorForkParams::Reader::hasLocator() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::FindLocatorForkParams::Builder::hasLocator() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
-}
-inline  ::capnp::Data::Reader Chain::FindLocatorForkParams::Reader::getLocator() const {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-inline  ::capnp::Data::Builder Chain::FindLocatorForkParams::Builder::getLocator() {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-inline void Chain::FindLocatorForkParams::Builder::setLocator( ::capnp::Data::Reader value) {
-  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), value);
-}
-inline  ::capnp::Data::Builder Chain::FindLocatorForkParams::Builder::initLocator(unsigned int size) {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), size);
-}
-inline void Chain::FindLocatorForkParams::Builder::adoptLocator(
-    ::capnp::Orphan< ::capnp::Data>&& value) {
-  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::capnp::Data> Chain::FindLocatorForkParams::Builder::disownLocator() {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-
-inline  ::int32_t Chain::FindLocatorForkResults::Reader::getResult() const {
-  return _reader.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::int32_t Chain::FindLocatorForkResults::Builder::getResult() {
-  return _builder.getDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::FindLocatorForkResults::Builder::setResult( ::int32_t value) {
-  _builder.setDataField< ::int32_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::FindLocatorForkResults::Reader::getHasResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
-}
-
-inline bool Chain::FindLocatorForkResults::Builder::getHasResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
-}
-inline void Chain::FindLocatorForkResults::Builder::setHasResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::HasBlockFilterIndexParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::HasBlockFilterIndexParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader Chain::HasBlockFilterIndexParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder Chain::HasBlockFilterIndexParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HasBlockFilterIndexParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void Chain::HasBlockFilterIndexParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder Chain::HasBlockFilterIndexParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::HasBlockFilterIndexParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> Chain::HasBlockFilterIndexParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::uint8_t Chain::HasBlockFilterIndexParams::Reader::getFilterType() const {
-  return _reader.getDataField< ::uint8_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::uint8_t Chain::HasBlockFilterIndexParams::Builder::getFilterType() {
-  return _builder.getDataField< ::uint8_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::HasBlockFilterIndexParams::Builder::setFilterType( ::uint8_t value) {
-  _builder.setDataField< ::uint8_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::HasBlockFilterIndexResults::Reader::getResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline bool Chain::HasBlockFilterIndexResults::Builder::getResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::HasBlockFilterIndexResults::Builder::setResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::BlockFilterMatchesAnyParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::BlockFilterMatchesAnyParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader Chain::BlockFilterMatchesAnyParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder Chain::BlockFilterMatchesAnyParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::BlockFilterMatchesAnyParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void Chain::BlockFilterMatchesAnyParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder Chain::BlockFilterMatchesAnyParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> Chain::BlockFilterMatchesAnyParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::uint8_t Chain::BlockFilterMatchesAnyParams::Reader::getFilterType() const {
-  return _reader.getDataField< ::uint8_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::uint8_t Chain::BlockFilterMatchesAnyParams::Builder::getFilterType() {
-  return _builder.getDataField< ::uint8_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::setFilterType( ::uint8_t value) {
-  _builder.setDataField< ::uint8_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::BlockFilterMatchesAnyParams::Reader::hasBlockHash() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::BlockFilterMatchesAnyParams::Builder::hasBlockHash() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
-}
-inline  ::capnp::Data::Reader Chain::BlockFilterMatchesAnyParams::Reader::getBlockHash() const {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-inline  ::capnp::Data::Builder Chain::BlockFilterMatchesAnyParams::Builder::getBlockHash() {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::setBlockHash( ::capnp::Data::Reader value) {
-  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), value);
-}
-inline  ::capnp::Data::Builder Chain::BlockFilterMatchesAnyParams::Builder::initBlockHash(unsigned int size) {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), size);
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::adoptBlockHash(
-    ::capnp::Orphan< ::capnp::Data>&& value) {
-  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::capnp::Data> Chain::BlockFilterMatchesAnyParams::Builder::disownBlockHash() {
-  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-
-inline bool Chain::BlockFilterMatchesAnyParams::Reader::hasFilterSet() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::BlockFilterMatchesAnyParams::Builder::hasFilterSet() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
-}
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader Chain::BlockFilterMatchesAnyParams::Reader::getFilterSet() const {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_reader.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS));
-}
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder Chain::BlockFilterMatchesAnyParams::Builder::getFilterSet() {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS));
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::setFilterSet( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS), value);
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::setFilterSet(::kj::ArrayPtr<const  ::capnp::Data::Reader> value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS), value);
-}
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder Chain::BlockFilterMatchesAnyParams::Builder::initFilterSet(unsigned int size) {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::init(_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS), size);
-}
-inline void Chain::BlockFilterMatchesAnyParams::Builder::adoptFilterSet(
-    ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>&& value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::adopt(_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> Chain::BlockFilterMatchesAnyParams::Builder::disownFilterSet() {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::disown(_builder.getPointerField(
-      ::capnp::bounded<2>() * ::capnp::POINTERS));
-}
-
-inline bool Chain::BlockFilterMatchesAnyResults::Reader::getResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline bool Chain::BlockFilterMatchesAnyResults::Builder::getResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void Chain::BlockFilterMatchesAnyResults::Builder::setResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool Chain::BlockFilterMatchesAnyResults::Reader::getHasResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<1>() * ::capnp::ELEMENTS);
-}
-
-inline bool Chain::BlockFilterMatchesAnyResults::Builder::getHasResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<1>() * ::capnp::ELEMENTS);
-}
-inline void Chain::BlockFilterMatchesAnyResults::Builder::setHasResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<1>() * ::capnp::ELEMENTS, value);
 }
 
 inline bool Chain::FindBlockParams::Reader::hasContext() const {
@@ -18276,3638 +16177,4238 @@ inline void Chain::FindCommonAncestorResults::Builder::setResult(bool value) {
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::FindCoinsParams::Reader::hasContext() const {
+#if !CAPNP_LITE
+inline UnstableChain::Client::Client(decltype(nullptr))
+    : ::capnp::Capability::Client(nullptr) {}
+inline UnstableChain::Client::Client(
+    ::kj::Own< ::capnp::ClientHook>&& hook)
+    : ::capnp::Capability::Client(::kj::mv(hook)) {}
+template <typename _t, typename>
+inline UnstableChain::Client::Client(::kj::Own<_t>&& server)
+    : ::capnp::Capability::Client(::kj::mv(server)) {}
+template <typename _t, typename>
+inline UnstableChain::Client::Client(::kj::Promise<_t>&& promise)
+    : ::capnp::Capability::Client(::kj::mv(promise)) {}
+inline UnstableChain::Client::Client(::kj::Exception&& exception)
+    : ::capnp::Capability::Client(::kj::mv(exception)) {}
+inline  ::ipc::capnp::messages::UnstableChain::Client& UnstableChain::Client::operator=(Client& other) {
+  ::capnp::Capability::Client::operator=(other);
+  return *this;
+}
+inline  ::ipc::capnp::messages::UnstableChain::Client& UnstableChain::Client::operator=(Client&& other) {
+  ::capnp::Capability::Client::operator=(kj::mv(other));
+  return *this;
+}
+
+#endif  // !CAPNP_LITE
+inline bool UnstableChain::GetHeightParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::FindCoinsParams::Builder::hasContext() {
+inline bool UnstableChain::GetHeightParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::FindCoinsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetHeightParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::FindCoinsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetHeightParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::FindCoinsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetHeightParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::FindCoinsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetHeightParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::FindCoinsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetHeightParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::FindCoinsParams::Builder::adoptContext(
+inline void UnstableChain::GetHeightParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::FindCoinsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetHeightParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::FindCoinsParams::Reader::hasCoins() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
-}
-inline bool Chain::FindCoinsParams::Builder::hasCoins() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
-}
-inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader Chain::FindCoinsParams::Reader::getCoins() const {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_reader.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder Chain::FindCoinsParams::Builder::getCoins() {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
-}
-inline void Chain::FindCoinsParams::Builder::setCoins( ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::set(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), value);
-}
-inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder Chain::FindCoinsParams::Builder::initCoins(unsigned int size) {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::init(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), size);
-}
-inline void Chain::FindCoinsParams::Builder::adoptCoins(
-    ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>&& value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::adopt(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>> Chain::FindCoinsParams::Builder::disownCoins() {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::disown(_builder.getPointerField(
-      ::capnp::bounded<1>() * ::capnp::POINTERS));
+inline  ::int32_t UnstableChain::GetHeightResults::Reader::getResult() const {
+  return _reader.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::FindCoinsResults::Reader::hasCoins() const {
+inline  ::int32_t UnstableChain::GetHeightResults::Builder::getResult() {
+  return _builder.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::GetHeightResults::Builder::setResult( ::int32_t value) {
+  _builder.setDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::GetHeightResults::Reader::getHasResult() const {
+  return _reader.getDataField<bool>(
+      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
+}
+
+inline bool UnstableChain::GetHeightResults::Builder::getHasResult() {
+  return _builder.getDataField<bool>(
+      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::GetHeightResults::Builder::setHasResult(bool value) {
+  _builder.setDataField<bool>(
+      ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::GetBlockHashParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::FindCoinsResults::Builder::hasCoins() {
+inline bool UnstableChain::GetBlockHashParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader Chain::FindCoinsResults::Reader::getCoins() const {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_reader.getPointerField(
+inline  ::mp::Context::Reader UnstableChain::GetBlockHashParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder Chain::FindCoinsResults::Builder::getCoins() {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_builder.getPointerField(
+inline  ::mp::Context::Builder UnstableChain::GetBlockHashParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::FindCoinsResults::Builder::setCoins( ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::set(_builder.getPointerField(
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline UnstableChain::GetBlockHashParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void UnstableChain::GetBlockHashParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder Chain::FindCoinsResults::Builder::initCoins(unsigned int size) {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::init(_builder.getPointerField(
+inline  ::mp::Context::Builder UnstableChain::GetBlockHashParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::GetBlockHashParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetBlockHashParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline  ::int32_t UnstableChain::GetBlockHashParams::Reader::getHeight() const {
+  return _reader.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline  ::int32_t UnstableChain::GetBlockHashParams::Builder::getHeight() {
+  return _builder.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::GetBlockHashParams::Builder::setHeight( ::int32_t value) {
+  _builder.setDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::GetBlockHashResults::Reader::hasResult() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::GetBlockHashResults::Builder::hasResult() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::Data::Reader UnstableChain::GetBlockHashResults::Reader::getResult() const {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::capnp::Data::Builder UnstableChain::GetBlockHashResults::Builder::getResult() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::GetBlockHashResults::Builder::setResult( ::capnp::Data::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::Data::Builder UnstableChain::GetBlockHashResults::Builder::initResult(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::FindCoinsResults::Builder::adoptCoins(
-    ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>&& value) {
-  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::adopt(_builder.getPointerField(
+inline void UnstableChain::GetBlockHashResults::Builder::adoptResult(
+    ::capnp::Orphan< ::capnp::Data>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>> Chain::FindCoinsResults::Builder::disownCoins() {
-  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::disown(_builder.getPointerField(
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::GetBlockHashResults::Builder::disownResult() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GuessVerificationProgressParams::Reader::hasContext() const {
+inline bool UnstableChain::HaveBlockOnDiskParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GuessVerificationProgressParams::Builder::hasContext() {
+inline bool UnstableChain::HaveBlockOnDiskParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GuessVerificationProgressParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HaveBlockOnDiskParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GuessVerificationProgressParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HaveBlockOnDiskParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GuessVerificationProgressParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HaveBlockOnDiskParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GuessVerificationProgressParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HaveBlockOnDiskParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GuessVerificationProgressParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HaveBlockOnDiskParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GuessVerificationProgressParams::Builder::adoptContext(
+inline void UnstableChain::HaveBlockOnDiskParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GuessVerificationProgressParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HaveBlockOnDiskParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GuessVerificationProgressParams::Reader::hasBlockHash() const {
+inline  ::int32_t UnstableChain::HaveBlockOnDiskParams::Reader::getHeight() const {
+  return _reader.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline  ::int32_t UnstableChain::HaveBlockOnDiskParams::Builder::getHeight() {
+  return _builder.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::HaveBlockOnDiskParams::Builder::setHeight( ::int32_t value) {
+  _builder.setDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::HaveBlockOnDiskResults::Reader::getResult() const {
+  return _reader.getDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline bool UnstableChain::HaveBlockOnDiskResults::Builder::getResult() {
+  return _builder.getDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::HaveBlockOnDiskResults::Builder::setResult(bool value) {
+  _builder.setDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::FindLocatorForkParams::Reader::hasContext() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::FindLocatorForkParams::Builder::hasContext() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::mp::Context::Reader UnstableChain::FindLocatorForkParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::mp::Context::Builder UnstableChain::FindLocatorForkParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline UnstableChain::FindLocatorForkParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void UnstableChain::FindLocatorForkParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::mp::Context::Builder UnstableChain::FindLocatorForkParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::FindLocatorForkParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::FindLocatorForkParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::FindLocatorForkParams::Reader::hasLocator() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GuessVerificationProgressParams::Builder::hasBlockHash() {
+inline bool UnstableChain::FindLocatorForkParams::Builder::hasLocator() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::GuessVerificationProgressParams::Reader::getBlockHash() const {
+inline  ::capnp::Data::Reader UnstableChain::FindLocatorForkParams::Reader::getLocator() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::GuessVerificationProgressParams::Builder::getBlockHash() {
+inline  ::capnp::Data::Builder UnstableChain::FindLocatorForkParams::Builder::getLocator() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::GuessVerificationProgressParams::Builder::setBlockHash( ::capnp::Data::Reader value) {
+inline void UnstableChain::FindLocatorForkParams::Builder::setLocator( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::GuessVerificationProgressParams::Builder::initBlockHash(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::FindLocatorForkParams::Builder::initLocator(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GuessVerificationProgressParams::Builder::adoptBlockHash(
+inline void UnstableChain::FindLocatorForkParams::Builder::adoptLocator(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::GuessVerificationProgressParams::Builder::disownBlockHash() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::FindLocatorForkParams::Builder::disownLocator() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline double Chain::GuessVerificationProgressResults::Reader::getResult() const {
+inline  ::int32_t UnstableChain::FindLocatorForkResults::Reader::getResult() const {
+  return _reader.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline  ::int32_t UnstableChain::FindLocatorForkResults::Builder::getResult() {
+  return _builder.getDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::FindLocatorForkResults::Builder::setResult( ::int32_t value) {
+  _builder.setDataField< ::int32_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::FindLocatorForkResults::Reader::getHasResult() const {
+  return _reader.getDataField<bool>(
+      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
+}
+
+inline bool UnstableChain::FindLocatorForkResults::Builder::getHasResult() {
+  return _builder.getDataField<bool>(
+      ::capnp::bounded<32>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::FindLocatorForkResults::Builder::setHasResult(bool value) {
+  _builder.setDataField<bool>(
+      ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::HasBlockFilterIndexParams::Reader::hasContext() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::HasBlockFilterIndexParams::Builder::hasContext() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::mp::Context::Reader UnstableChain::HasBlockFilterIndexParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::mp::Context::Builder UnstableChain::HasBlockFilterIndexParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline UnstableChain::HasBlockFilterIndexParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void UnstableChain::HasBlockFilterIndexParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::mp::Context::Builder UnstableChain::HasBlockFilterIndexParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::HasBlockFilterIndexParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HasBlockFilterIndexParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline  ::uint8_t UnstableChain::HasBlockFilterIndexParams::Reader::getFilterType() const {
+  return _reader.getDataField< ::uint8_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline  ::uint8_t UnstableChain::HasBlockFilterIndexParams::Builder::getFilterType() {
+  return _builder.getDataField< ::uint8_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::HasBlockFilterIndexParams::Builder::setFilterType( ::uint8_t value) {
+  _builder.setDataField< ::uint8_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::HasBlockFilterIndexResults::Reader::getResult() const {
+  return _reader.getDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline bool UnstableChain::HasBlockFilterIndexResults::Builder::getResult() {
+  return _builder.getDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::HasBlockFilterIndexResults::Builder::setResult(bool value) {
+  _builder.setDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyParams::Reader::hasContext() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::BlockFilterMatchesAnyParams::Builder::hasContext() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::mp::Context::Reader UnstableChain::BlockFilterMatchesAnyParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::mp::Context::Builder UnstableChain::BlockFilterMatchesAnyParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline UnstableChain::BlockFilterMatchesAnyParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::mp::Context::Builder UnstableChain::BlockFilterMatchesAnyParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::BlockFilterMatchesAnyParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline  ::uint8_t UnstableChain::BlockFilterMatchesAnyParams::Reader::getFilterType() const {
+  return _reader.getDataField< ::uint8_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline  ::uint8_t UnstableChain::BlockFilterMatchesAnyParams::Builder::getFilterType() {
+  return _builder.getDataField< ::uint8_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::setFilterType( ::uint8_t value) {
+  _builder.setDataField< ::uint8_t>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyParams::Reader::hasBlockHash() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::BlockFilterMatchesAnyParams::Builder::hasBlockHash() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::Data::Reader UnstableChain::BlockFilterMatchesAnyParams::Reader::getBlockHash() const {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+inline  ::capnp::Data::Builder UnstableChain::BlockFilterMatchesAnyParams::Builder::getBlockHash() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::setBlockHash( ::capnp::Data::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::Data::Builder UnstableChain::BlockFilterMatchesAnyParams::Builder::initBlockHash(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), size);
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::adoptBlockHash(
+    ::capnp::Orphan< ::capnp::Data>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::BlockFilterMatchesAnyParams::Builder::disownBlockHash() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyParams::Reader::hasFilterSet() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::BlockFilterMatchesAnyParams::Builder::hasFilterSet() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader UnstableChain::BlockFilterMatchesAnyParams::Reader::getFilterSet() const {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_reader.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS));
+}
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder UnstableChain::BlockFilterMatchesAnyParams::Builder::getFilterSet() {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::setFilterSet( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), value);
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::setFilterSet(::kj::ArrayPtr<const  ::capnp::Data::Reader> value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder UnstableChain::BlockFilterMatchesAnyParams::Builder::initFilterSet(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::init(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), size);
+}
+inline void UnstableChain::BlockFilterMatchesAnyParams::Builder::adoptFilterSet(
+    ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::adopt(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> UnstableChain::BlockFilterMatchesAnyParams::Builder::disownFilterSet() {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::disown(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyResults::Reader::getResult() const {
+  return _reader.getDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyResults::Builder::getResult() {
+  return _builder.getDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::BlockFilterMatchesAnyResults::Builder::setResult(bool value) {
+  _builder.setDataField<bool>(
+      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyResults::Reader::getHasResult() const {
+  return _reader.getDataField<bool>(
+      ::capnp::bounded<1>() * ::capnp::ELEMENTS);
+}
+
+inline bool UnstableChain::BlockFilterMatchesAnyResults::Builder::getHasResult() {
+  return _builder.getDataField<bool>(
+      ::capnp::bounded<1>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::BlockFilterMatchesAnyResults::Builder::setHasResult(bool value) {
+  _builder.setDataField<bool>(
+      ::capnp::bounded<1>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::FindCoinsParams::Reader::hasContext() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::FindCoinsParams::Builder::hasContext() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::mp::Context::Reader UnstableChain::FindCoinsParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::mp::Context::Builder UnstableChain::FindCoinsParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline UnstableChain::FindCoinsParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void UnstableChain::FindCoinsParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::mp::Context::Builder UnstableChain::FindCoinsParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::FindCoinsParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::FindCoinsParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::FindCoinsParams::Reader::hasCoins() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::FindCoinsParams::Builder::hasCoins() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader UnstableChain::FindCoinsParams::Reader::getCoins() const {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_reader.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder UnstableChain::FindCoinsParams::Builder::getCoins() {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::FindCoinsParams::Builder::setCoins( ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::set(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder UnstableChain::FindCoinsParams::Builder::initCoins(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::init(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), size);
+}
+inline void UnstableChain::FindCoinsParams::Builder::adoptCoins(
+    ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::adopt(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>> UnstableChain::FindCoinsParams::Builder::disownCoins() {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::disown(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::FindCoinsResults::Reader::hasCoins() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::FindCoinsResults::Builder::hasCoins() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader UnstableChain::FindCoinsResults::Reader::getCoins() const {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder UnstableChain::FindCoinsResults::Builder::getCoins() {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::FindCoinsResults::Builder::setCoins( ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder UnstableChain::FindCoinsResults::Builder::initCoins(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), size);
+}
+inline void UnstableChain::FindCoinsResults::Builder::adoptCoins(
+    ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>> UnstableChain::FindCoinsResults::Builder::disownCoins() {
+  return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::Pair< ::capnp::Data,  ::capnp::Data>,  ::capnp::Kind::STRUCT>>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::GuessVerificationProgressParams::Reader::hasContext() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::GuessVerificationProgressParams::Builder::hasContext() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::mp::Context::Reader UnstableChain::GuessVerificationProgressParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::mp::Context::Builder UnstableChain::GuessVerificationProgressParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline UnstableChain::GuessVerificationProgressParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void UnstableChain::GuessVerificationProgressParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::mp::Context::Builder UnstableChain::GuessVerificationProgressParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::GuessVerificationProgressParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GuessVerificationProgressParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline bool UnstableChain::GuessVerificationProgressParams::Reader::hasBlockHash() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::GuessVerificationProgressParams::Builder::hasBlockHash() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::Data::Reader UnstableChain::GuessVerificationProgressParams::Reader::getBlockHash() const {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+inline  ::capnp::Data::Builder UnstableChain::GuessVerificationProgressParams::Builder::getBlockHash() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::GuessVerificationProgressParams::Builder::setBlockHash( ::capnp::Data::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::Data::Builder UnstableChain::GuessVerificationProgressParams::Builder::initBlockHash(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), size);
+}
+inline void UnstableChain::GuessVerificationProgressParams::Builder::adoptBlockHash(
+    ::capnp::Orphan< ::capnp::Data>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::GuessVerificationProgressParams::Builder::disownBlockHash() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
+      ::capnp::bounded<1>() * ::capnp::POINTERS));
+}
+
+inline double UnstableChain::GuessVerificationProgressResults::Reader::getResult() const {
   return _reader.getDataField<double>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline double Chain::GuessVerificationProgressResults::Builder::getResult() {
+inline double UnstableChain::GuessVerificationProgressResults::Builder::getResult() {
   return _builder.getDataField<double>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GuessVerificationProgressResults::Builder::setResult(double value) {
+inline void UnstableChain::GuessVerificationProgressResults::Builder::setResult(double value) {
   _builder.setDataField<double>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::HasBlocksParams::Reader::hasContext() const {
+inline bool UnstableChain::HasBlocksParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HasBlocksParams::Builder::hasContext() {
+inline bool UnstableChain::HasBlocksParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::HasBlocksParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HasBlocksParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::HasBlocksParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HasBlocksParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HasBlocksParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HasBlocksParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HasBlocksParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HasBlocksParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::HasBlocksParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HasBlocksParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::HasBlocksParams::Builder::adoptContext(
+inline void UnstableChain::HasBlocksParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::HasBlocksParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HasBlocksParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HasBlocksParams::Reader::hasBlockHash() const {
+inline bool UnstableChain::HasBlocksParams::Reader::hasBlockHash() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HasBlocksParams::Builder::hasBlockHash() {
+inline bool UnstableChain::HasBlocksParams::Builder::hasBlockHash() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::HasBlocksParams::Reader::getBlockHash() const {
+inline  ::capnp::Data::Reader UnstableChain::HasBlocksParams::Reader::getBlockHash() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::HasBlocksParams::Builder::getBlockHash() {
+inline  ::capnp::Data::Builder UnstableChain::HasBlocksParams::Builder::getBlockHash() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::HasBlocksParams::Builder::setBlockHash( ::capnp::Data::Reader value) {
+inline void UnstableChain::HasBlocksParams::Builder::setBlockHash( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::HasBlocksParams::Builder::initBlockHash(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::HasBlocksParams::Builder::initBlockHash(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::HasBlocksParams::Builder::adoptBlockHash(
+inline void UnstableChain::HasBlocksParams::Builder::adoptBlockHash(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::HasBlocksParams::Builder::disownBlockHash() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::HasBlocksParams::Builder::disownBlockHash() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::HasBlocksParams::Reader::getMinHeight() const {
+inline  ::int32_t UnstableChain::HasBlocksParams::Reader::getMinHeight() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::HasBlocksParams::Builder::getMinHeight() {
+inline  ::int32_t UnstableChain::HasBlocksParams::Builder::getMinHeight() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HasBlocksParams::Builder::setMinHeight( ::int32_t value) {
+inline void UnstableChain::HasBlocksParams::Builder::setMinHeight( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline  ::int32_t Chain::HasBlocksParams::Reader::getMaxHeight() const {
+inline  ::int32_t UnstableChain::HasBlocksParams::Reader::getMaxHeight() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::HasBlocksParams::Builder::getMaxHeight() {
+inline  ::int32_t UnstableChain::HasBlocksParams::Builder::getMaxHeight() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HasBlocksParams::Builder::setMaxHeight( ::int32_t value) {
+inline void UnstableChain::HasBlocksParams::Builder::setMaxHeight( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::HasBlocksParams::Reader::getHasMaxHeight() const {
+inline bool UnstableChain::HasBlocksParams::Reader::getHasMaxHeight() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<64>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::HasBlocksParams::Builder::getHasMaxHeight() {
+inline bool UnstableChain::HasBlocksParams::Builder::getHasMaxHeight() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<64>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HasBlocksParams::Builder::setHasMaxHeight(bool value) {
+inline void UnstableChain::HasBlocksParams::Builder::setHasMaxHeight(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<64>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::HasBlocksResults::Reader::getResult() const {
+inline bool UnstableChain::HasBlocksResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::HasBlocksResults::Builder::getResult() {
+inline bool UnstableChain::HasBlocksResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HasBlocksResults::Builder::setResult(bool value) {
+inline void UnstableChain::HasBlocksResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::IsRBFOptInParams::Reader::hasContext() const {
+inline bool UnstableChain::IsRBFOptInParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::IsRBFOptInParams::Builder::hasContext() {
+inline bool UnstableChain::IsRBFOptInParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::IsRBFOptInParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::IsRBFOptInParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::IsRBFOptInParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::IsRBFOptInParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::IsRBFOptInParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::IsRBFOptInParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::IsRBFOptInParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::IsRBFOptInParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::IsRBFOptInParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::IsRBFOptInParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::IsRBFOptInParams::Builder::adoptContext(
+inline void UnstableChain::IsRBFOptInParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::IsRBFOptInParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::IsRBFOptInParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::IsRBFOptInParams::Reader::hasTx() const {
+inline bool UnstableChain::IsRBFOptInParams::Reader::hasTx() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::IsRBFOptInParams::Builder::hasTx() {
+inline bool UnstableChain::IsRBFOptInParams::Builder::hasTx() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::IsRBFOptInParams::Reader::getTx() const {
+inline  ::capnp::Data::Reader UnstableChain::IsRBFOptInParams::Reader::getTx() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::IsRBFOptInParams::Builder::getTx() {
+inline  ::capnp::Data::Builder UnstableChain::IsRBFOptInParams::Builder::getTx() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::IsRBFOptInParams::Builder::setTx( ::capnp::Data::Reader value) {
+inline void UnstableChain::IsRBFOptInParams::Builder::setTx( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::IsRBFOptInParams::Builder::initTx(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::IsRBFOptInParams::Builder::initTx(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::IsRBFOptInParams::Builder::adoptTx(
+inline void UnstableChain::IsRBFOptInParams::Builder::adoptTx(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::IsRBFOptInParams::Builder::disownTx() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::IsRBFOptInParams::Builder::disownTx() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::IsRBFOptInResults::Reader::getResult() const {
+inline  ::int32_t UnstableChain::IsRBFOptInResults::Reader::getResult() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::IsRBFOptInResults::Builder::getResult() {
+inline  ::int32_t UnstableChain::IsRBFOptInResults::Builder::getResult() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::IsRBFOptInResults::Builder::setResult( ::int32_t value) {
+inline void UnstableChain::IsRBFOptInResults::Builder::setResult( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::IsInMempoolParams::Reader::hasContext() const {
+inline bool UnstableChain::IsInMempoolParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::IsInMempoolParams::Builder::hasContext() {
+inline bool UnstableChain::IsInMempoolParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::IsInMempoolParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::IsInMempoolParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::IsInMempoolParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::IsInMempoolParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::IsInMempoolParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::IsInMempoolParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::IsInMempoolParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::IsInMempoolParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::IsInMempoolParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::IsInMempoolParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::IsInMempoolParams::Builder::adoptContext(
+inline void UnstableChain::IsInMempoolParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::IsInMempoolParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::IsInMempoolParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::IsInMempoolParams::Reader::hasTxid() const {
+inline bool UnstableChain::IsInMempoolParams::Reader::hasTxid() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::IsInMempoolParams::Builder::hasTxid() {
+inline bool UnstableChain::IsInMempoolParams::Builder::hasTxid() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::IsInMempoolParams::Reader::getTxid() const {
+inline  ::capnp::Data::Reader UnstableChain::IsInMempoolParams::Reader::getTxid() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::IsInMempoolParams::Builder::getTxid() {
+inline  ::capnp::Data::Builder UnstableChain::IsInMempoolParams::Builder::getTxid() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::IsInMempoolParams::Builder::setTxid( ::capnp::Data::Reader value) {
+inline void UnstableChain::IsInMempoolParams::Builder::setTxid( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::IsInMempoolParams::Builder::initTxid(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::IsInMempoolParams::Builder::initTxid(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::IsInMempoolParams::Builder::adoptTxid(
+inline void UnstableChain::IsInMempoolParams::Builder::adoptTxid(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::IsInMempoolParams::Builder::disownTxid() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::IsInMempoolParams::Builder::disownTxid() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::IsInMempoolResults::Reader::getResult() const {
+inline bool UnstableChain::IsInMempoolResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::IsInMempoolResults::Builder::getResult() {
+inline bool UnstableChain::IsInMempoolResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::IsInMempoolResults::Builder::setResult(bool value) {
+inline void UnstableChain::IsInMempoolResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::HasDescendantsInMempoolParams::Reader::hasContext() const {
+inline bool UnstableChain::HasDescendantsInMempoolParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HasDescendantsInMempoolParams::Builder::hasContext() {
+inline bool UnstableChain::HasDescendantsInMempoolParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::HasDescendantsInMempoolParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HasDescendantsInMempoolParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::HasDescendantsInMempoolParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HasDescendantsInMempoolParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HasDescendantsInMempoolParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HasDescendantsInMempoolParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HasDescendantsInMempoolParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HasDescendantsInMempoolParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::HasDescendantsInMempoolParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HasDescendantsInMempoolParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::HasDescendantsInMempoolParams::Builder::adoptContext(
+inline void UnstableChain::HasDescendantsInMempoolParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::HasDescendantsInMempoolParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HasDescendantsInMempoolParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HasDescendantsInMempoolParams::Reader::hasTxid() const {
+inline bool UnstableChain::HasDescendantsInMempoolParams::Reader::hasTxid() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HasDescendantsInMempoolParams::Builder::hasTxid() {
+inline bool UnstableChain::HasDescendantsInMempoolParams::Builder::hasTxid() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::HasDescendantsInMempoolParams::Reader::getTxid() const {
+inline  ::capnp::Data::Reader UnstableChain::HasDescendantsInMempoolParams::Reader::getTxid() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::HasDescendantsInMempoolParams::Builder::getTxid() {
+inline  ::capnp::Data::Builder UnstableChain::HasDescendantsInMempoolParams::Builder::getTxid() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::HasDescendantsInMempoolParams::Builder::setTxid( ::capnp::Data::Reader value) {
+inline void UnstableChain::HasDescendantsInMempoolParams::Builder::setTxid( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::HasDescendantsInMempoolParams::Builder::initTxid(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::HasDescendantsInMempoolParams::Builder::initTxid(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::HasDescendantsInMempoolParams::Builder::adoptTxid(
+inline void UnstableChain::HasDescendantsInMempoolParams::Builder::adoptTxid(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::HasDescendantsInMempoolParams::Builder::disownTxid() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::HasDescendantsInMempoolParams::Builder::disownTxid() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HasDescendantsInMempoolResults::Reader::getResult() const {
+inline bool UnstableChain::HasDescendantsInMempoolResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::HasDescendantsInMempoolResults::Builder::getResult() {
+inline bool UnstableChain::HasDescendantsInMempoolResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HasDescendantsInMempoolResults::Builder::setResult(bool value) {
+inline void UnstableChain::HasDescendantsInMempoolResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::BroadcastTransactionParams::Reader::hasContext() const {
+inline bool UnstableChain::BroadcastTransactionParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::BroadcastTransactionParams::Builder::hasContext() {
+inline bool UnstableChain::BroadcastTransactionParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::BroadcastTransactionParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::BroadcastTransactionParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::BroadcastTransactionParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::BroadcastTransactionParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::BroadcastTransactionParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::BroadcastTransactionParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::BroadcastTransactionParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::BroadcastTransactionParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::BroadcastTransactionParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::BroadcastTransactionParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::BroadcastTransactionParams::Builder::adoptContext(
+inline void UnstableChain::BroadcastTransactionParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::BroadcastTransactionParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::BroadcastTransactionParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::BroadcastTransactionParams::Reader::hasTx() const {
+inline bool UnstableChain::BroadcastTransactionParams::Reader::hasTx() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::BroadcastTransactionParams::Builder::hasTx() {
+inline bool UnstableChain::BroadcastTransactionParams::Builder::hasTx() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::BroadcastTransactionParams::Reader::getTx() const {
+inline  ::capnp::Data::Reader UnstableChain::BroadcastTransactionParams::Reader::getTx() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::BroadcastTransactionParams::Builder::getTx() {
+inline  ::capnp::Data::Builder UnstableChain::BroadcastTransactionParams::Builder::getTx() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::BroadcastTransactionParams::Builder::setTx( ::capnp::Data::Reader value) {
+inline void UnstableChain::BroadcastTransactionParams::Builder::setTx( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::BroadcastTransactionParams::Builder::initTx(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::BroadcastTransactionParams::Builder::initTx(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::BroadcastTransactionParams::Builder::adoptTx(
+inline void UnstableChain::BroadcastTransactionParams::Builder::adoptTx(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::BroadcastTransactionParams::Builder::disownTx() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::BroadcastTransactionParams::Builder::disownTx() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline  ::int64_t Chain::BroadcastTransactionParams::Reader::getMaxTxFee() const {
+inline  ::int64_t UnstableChain::BroadcastTransactionParams::Reader::getMaxTxFee() const {
   return _reader.getDataField< ::int64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int64_t Chain::BroadcastTransactionParams::Builder::getMaxTxFee() {
+inline  ::int64_t UnstableChain::BroadcastTransactionParams::Builder::getMaxTxFee() {
   return _builder.getDataField< ::int64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::BroadcastTransactionParams::Builder::setMaxTxFee( ::int64_t value) {
+inline void UnstableChain::BroadcastTransactionParams::Builder::setMaxTxFee( ::int64_t value) {
   _builder.setDataField< ::int64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline  ::int32_t Chain::BroadcastTransactionParams::Reader::getBroadcastMethod() const {
-  return _reader.getDataField< ::int32_t>(
-      ::capnp::bounded<2>() * ::capnp::ELEMENTS);
+inline bool UnstableChain::BroadcastTransactionParams::Reader::hasMaxTxFeeRate() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
+}
+inline bool UnstableChain::BroadcastTransactionParams::Builder::hasMaxTxFeeRate() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
+}
+inline  ::capnp::Data::Reader UnstableChain::BroadcastTransactionParams::Reader::getMaxTxFeeRate() const {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS));
+}
+inline  ::capnp::Data::Builder UnstableChain::BroadcastTransactionParams::Builder::getMaxTxFeeRate() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS));
+}
+inline void UnstableChain::BroadcastTransactionParams::Builder::setMaxTxFeeRate( ::capnp::Data::Reader value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), value);
+}
+inline  ::capnp::Data::Builder UnstableChain::BroadcastTransactionParams::Builder::initMaxTxFeeRate(unsigned int size) {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), size);
+}
+inline void UnstableChain::BroadcastTransactionParams::Builder::adoptMaxTxFeeRate(
+    ::capnp::Orphan< ::capnp::Data>&& value) {
+  ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::BroadcastTransactionParams::Builder::disownMaxTxFeeRate() {
+  return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
+      ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::BroadcastTransactionParams::Builder::getBroadcastMethod() {
-  return _builder.getDataField< ::int32_t>(
-      ::capnp::bounded<2>() * ::capnp::ELEMENTS);
-}
-inline void Chain::BroadcastTransactionParams::Builder::setBroadcastMethod( ::int32_t value) {
-  _builder.setDataField< ::int32_t>(
-      ::capnp::bounded<2>() * ::capnp::ELEMENTS, value);
+inline  ::uint8_t UnstableChain::BroadcastTransactionParams::Reader::getBroadcastMethod() const {
+  return _reader.getDataField< ::uint8_t>(
+      ::capnp::bounded<8>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::BroadcastTransactionResults::Reader::hasError() const {
+inline  ::uint8_t UnstableChain::BroadcastTransactionParams::Builder::getBroadcastMethod() {
+  return _builder.getDataField< ::uint8_t>(
+      ::capnp::bounded<8>() * ::capnp::ELEMENTS);
+}
+inline void UnstableChain::BroadcastTransactionParams::Builder::setBroadcastMethod( ::uint8_t value) {
+  _builder.setDataField< ::uint8_t>(
+      ::capnp::bounded<8>() * ::capnp::ELEMENTS, value);
+}
+
+inline bool UnstableChain::BroadcastTransactionResults::Reader::hasError() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::BroadcastTransactionResults::Builder::hasError() {
+inline bool UnstableChain::BroadcastTransactionResults::Builder::hasError() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::BroadcastTransactionResults::Reader::getError() const {
+inline  ::capnp::Text::Reader UnstableChain::BroadcastTransactionResults::Reader::getError() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::BroadcastTransactionResults::Builder::getError() {
+inline  ::capnp::Text::Builder UnstableChain::BroadcastTransactionResults::Builder::getError() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::BroadcastTransactionResults::Builder::setError( ::capnp::Text::Reader value) {
+inline void UnstableChain::BroadcastTransactionResults::Builder::setError( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::BroadcastTransactionResults::Builder::initError(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::BroadcastTransactionResults::Builder::initError(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::BroadcastTransactionResults::Builder::adoptError(
+inline void UnstableChain::BroadcastTransactionResults::Builder::adoptError(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::BroadcastTransactionResults::Builder::disownError() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::BroadcastTransactionResults::Builder::disownError() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::BroadcastTransactionResults::Reader::getResult() const {
+inline bool UnstableChain::BroadcastTransactionResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::BroadcastTransactionResults::Builder::getResult() {
+inline bool UnstableChain::BroadcastTransactionResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::BroadcastTransactionResults::Builder::setResult(bool value) {
+inline void UnstableChain::BroadcastTransactionResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetTransactionAncestryParams::Reader::hasContext() const {
+inline bool UnstableChain::GetTransactionAncestryParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetTransactionAncestryParams::Builder::hasContext() {
+inline bool UnstableChain::GetTransactionAncestryParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetTransactionAncestryParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetTransactionAncestryParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetTransactionAncestryParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetTransactionAncestryParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetTransactionAncestryParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetTransactionAncestryParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetTransactionAncestryParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetTransactionAncestryParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetTransactionAncestryParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetTransactionAncestryParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetTransactionAncestryParams::Builder::adoptContext(
+inline void UnstableChain::GetTransactionAncestryParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetTransactionAncestryParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetTransactionAncestryParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetTransactionAncestryParams::Reader::hasTxid() const {
+inline bool UnstableChain::GetTransactionAncestryParams::Reader::hasTxid() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetTransactionAncestryParams::Builder::hasTxid() {
+inline bool UnstableChain::GetTransactionAncestryParams::Builder::hasTxid() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::GetTransactionAncestryParams::Reader::getTxid() const {
+inline  ::capnp::Data::Reader UnstableChain::GetTransactionAncestryParams::Reader::getTxid() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::GetTransactionAncestryParams::Builder::getTxid() {
+inline  ::capnp::Data::Builder UnstableChain::GetTransactionAncestryParams::Builder::getTxid() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::GetTransactionAncestryParams::Builder::setTxid( ::capnp::Data::Reader value) {
+inline void UnstableChain::GetTransactionAncestryParams::Builder::setTxid( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::GetTransactionAncestryParams::Builder::initTxid(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::GetTransactionAncestryParams::Builder::initTxid(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetTransactionAncestryParams::Builder::adoptTxid(
+inline void UnstableChain::GetTransactionAncestryParams::Builder::adoptTxid(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::GetTransactionAncestryParams::Builder::disownTxid() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::GetTransactionAncestryParams::Builder::disownTxid() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline  ::uint64_t Chain::GetTransactionAncestryResults::Reader::getAncestors() const {
+inline  ::uint64_t UnstableChain::GetTransactionAncestryResults::Reader::getAncestors() const {
   return _reader.getDataField< ::uint64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint64_t Chain::GetTransactionAncestryResults::Builder::getAncestors() {
+inline  ::uint64_t UnstableChain::GetTransactionAncestryResults::Builder::getAncestors() {
   return _builder.getDataField< ::uint64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetTransactionAncestryResults::Builder::setAncestors( ::uint64_t value) {
+inline void UnstableChain::GetTransactionAncestryResults::Builder::setAncestors( ::uint64_t value) {
   _builder.setDataField< ::uint64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline  ::uint64_t Chain::GetTransactionAncestryResults::Reader::getDescendants() const {
+inline  ::uint64_t UnstableChain::GetTransactionAncestryResults::Reader::getClusterCount() const {
   return _reader.getDataField< ::uint64_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint64_t Chain::GetTransactionAncestryResults::Builder::getDescendants() {
+inline  ::uint64_t UnstableChain::GetTransactionAncestryResults::Builder::getClusterCount() {
   return _builder.getDataField< ::uint64_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetTransactionAncestryResults::Builder::setDescendants( ::uint64_t value) {
+inline void UnstableChain::GetTransactionAncestryResults::Builder::setClusterCount( ::uint64_t value) {
   _builder.setDataField< ::uint64_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS, value);
 }
 
-inline  ::uint64_t Chain::GetTransactionAncestryResults::Reader::getAncestorsize() const {
+inline  ::uint64_t UnstableChain::GetTransactionAncestryResults::Reader::getAncestorsize() const {
   return _reader.getDataField< ::uint64_t>(
       ::capnp::bounded<2>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint64_t Chain::GetTransactionAncestryResults::Builder::getAncestorsize() {
+inline  ::uint64_t UnstableChain::GetTransactionAncestryResults::Builder::getAncestorsize() {
   return _builder.getDataField< ::uint64_t>(
       ::capnp::bounded<2>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetTransactionAncestryResults::Builder::setAncestorsize( ::uint64_t value) {
+inline void UnstableChain::GetTransactionAncestryResults::Builder::setAncestorsize( ::uint64_t value) {
   _builder.setDataField< ::uint64_t>(
       ::capnp::bounded<2>() * ::capnp::ELEMENTS, value);
 }
 
-inline  ::int64_t Chain::GetTransactionAncestryResults::Reader::getAncestorfees() const {
+inline  ::int64_t UnstableChain::GetTransactionAncestryResults::Reader::getAncestorfees() const {
   return _reader.getDataField< ::int64_t>(
       ::capnp::bounded<3>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int64_t Chain::GetTransactionAncestryResults::Builder::getAncestorfees() {
+inline  ::int64_t UnstableChain::GetTransactionAncestryResults::Builder::getAncestorfees() {
   return _builder.getDataField< ::int64_t>(
       ::capnp::bounded<3>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetTransactionAncestryResults::Builder::setAncestorfees( ::int64_t value) {
+inline void UnstableChain::GetTransactionAncestryResults::Builder::setAncestorfees( ::int64_t value) {
   _builder.setDataField< ::int64_t>(
       ::capnp::bounded<3>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::CalculateIndividualBumpFeesParams::Reader::hasContext() const {
+inline bool UnstableChain::CalculateIndividualBumpFeesParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateIndividualBumpFeesParams::Builder::hasContext() {
+inline bool UnstableChain::CalculateIndividualBumpFeesParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::CalculateIndividualBumpFeesParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::CalculateIndividualBumpFeesParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::CalculateIndividualBumpFeesParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::CalculateIndividualBumpFeesParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::CalculateIndividualBumpFeesParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::CalculateIndividualBumpFeesParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::CalculateIndividualBumpFeesParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::CalculateIndividualBumpFeesParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::adoptContext(
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::CalculateIndividualBumpFeesParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::CalculateIndividualBumpFeesParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CalculateIndividualBumpFeesParams::Reader::hasOutpoints() const {
+inline bool UnstableChain::CalculateIndividualBumpFeesParams::Reader::hasOutpoints() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateIndividualBumpFeesParams::Builder::hasOutpoints() {
+inline bool UnstableChain::CalculateIndividualBumpFeesParams::Builder::hasOutpoints() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader Chain::CalculateIndividualBumpFeesParams::Reader::getOutpoints() const {
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader UnstableChain::CalculateIndividualBumpFeesParams::Reader::getOutpoints() const {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder Chain::CalculateIndividualBumpFeesParams::Builder::getOutpoints() {
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder UnstableChain::CalculateIndividualBumpFeesParams::Builder::getOutpoints() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::setOutpoints( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value) {
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::setOutpoints( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::setOutpoints(::kj::ArrayPtr<const  ::capnp::Data::Reader> value) {
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::setOutpoints(::kj::ArrayPtr<const  ::capnp::Data::Reader> value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder Chain::CalculateIndividualBumpFeesParams::Builder::initOutpoints(unsigned int size) {
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder UnstableChain::CalculateIndividualBumpFeesParams::Builder::initOutpoints(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::adoptOutpoints(
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::adoptOutpoints(
     ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> Chain::CalculateIndividualBumpFeesParams::Builder::disownOutpoints() {
+inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> UnstableChain::CalculateIndividualBumpFeesParams::Builder::disownOutpoints() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CalculateIndividualBumpFeesParams::Reader::hasTargetFeerate() const {
+inline bool UnstableChain::CalculateIndividualBumpFeesParams::Reader::hasTargetFeerate() const {
   return !_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateIndividualBumpFeesParams::Builder::hasTargetFeerate() {
+inline bool UnstableChain::CalculateIndividualBumpFeesParams::Builder::hasTargetFeerate() {
   return !_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::CalculateIndividualBumpFeesParams::Reader::getTargetFeerate() const {
+inline  ::capnp::Data::Reader UnstableChain::CalculateIndividualBumpFeesParams::Reader::getTargetFeerate() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::CalculateIndividualBumpFeesParams::Builder::getTargetFeerate() {
+inline  ::capnp::Data::Builder UnstableChain::CalculateIndividualBumpFeesParams::Builder::getTargetFeerate() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::setTargetFeerate( ::capnp::Data::Reader value) {
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::setTargetFeerate( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::CalculateIndividualBumpFeesParams::Builder::initTargetFeerate(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::CalculateIndividualBumpFeesParams::Builder::initTargetFeerate(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), size);
 }
-inline void Chain::CalculateIndividualBumpFeesParams::Builder::adoptTargetFeerate(
+inline void UnstableChain::CalculateIndividualBumpFeesParams::Builder::adoptTargetFeerate(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::CalculateIndividualBumpFeesParams::Builder::disownTargetFeerate() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::CalculateIndividualBumpFeesParams::Builder::disownTargetFeerate() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CalculateIndividualBumpFeesResults::Reader::hasResult() const {
+inline bool UnstableChain::CalculateIndividualBumpFeesResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateIndividualBumpFeesResults::Builder::hasResult() {
+inline bool UnstableChain::CalculateIndividualBumpFeesResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader Chain::CalculateIndividualBumpFeesResults::Reader::getResult() const {
+inline  ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader UnstableChain::CalculateIndividualBumpFeesResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder Chain::CalculateIndividualBumpFeesResults::Builder::getResult() {
+inline  ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder UnstableChain::CalculateIndividualBumpFeesResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateIndividualBumpFeesResults::Builder::setResult( ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader value) {
+inline void UnstableChain::CalculateIndividualBumpFeesResults::Builder::setResult( ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder Chain::CalculateIndividualBumpFeesResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>::Builder UnstableChain::CalculateIndividualBumpFeesResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::CalculateIndividualBumpFeesResults::Builder::adoptResult(
+inline void UnstableChain::CalculateIndividualBumpFeesResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>> Chain::CalculateIndividualBumpFeesResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>> UnstableChain::CalculateIndividualBumpFeesResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::ipc::capnp::messages::PairInt64< ::capnp::Data>,  ::capnp::Kind::STRUCT>>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CalculateCombinedBumpFeeParams::Reader::hasContext() const {
+inline bool UnstableChain::CalculateCombinedBumpFeeParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateCombinedBumpFeeParams::Builder::hasContext() {
+inline bool UnstableChain::CalculateCombinedBumpFeeParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::CalculateCombinedBumpFeeParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::CalculateCombinedBumpFeeParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::CalculateCombinedBumpFeeParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::CalculateCombinedBumpFeeParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::CalculateCombinedBumpFeeParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::CalculateCombinedBumpFeeParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::CalculateCombinedBumpFeeParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::CalculateCombinedBumpFeeParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::adoptContext(
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::CalculateCombinedBumpFeeParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::CalculateCombinedBumpFeeParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CalculateCombinedBumpFeeParams::Reader::hasOutpoints() const {
+inline bool UnstableChain::CalculateCombinedBumpFeeParams::Reader::hasOutpoints() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateCombinedBumpFeeParams::Builder::hasOutpoints() {
+inline bool UnstableChain::CalculateCombinedBumpFeeParams::Builder::hasOutpoints() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader Chain::CalculateCombinedBumpFeeParams::Reader::getOutpoints() const {
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader UnstableChain::CalculateCombinedBumpFeeParams::Reader::getOutpoints() const {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder Chain::CalculateCombinedBumpFeeParams::Builder::getOutpoints() {
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder UnstableChain::CalculateCombinedBumpFeeParams::Builder::getOutpoints() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::setOutpoints( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value) {
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::setOutpoints( ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::setOutpoints(::kj::ArrayPtr<const  ::capnp::Data::Reader> value) {
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::setOutpoints(::kj::ArrayPtr<const  ::capnp::Data::Reader> value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder Chain::CalculateCombinedBumpFeeParams::Builder::initOutpoints(unsigned int size) {
+inline  ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>::Builder UnstableChain::CalculateCombinedBumpFeeParams::Builder::initOutpoints(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::adoptOutpoints(
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::adoptOutpoints(
     ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> Chain::CalculateCombinedBumpFeeParams::Builder::disownOutpoints() {
+inline ::capnp::Orphan< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>> UnstableChain::CalculateCombinedBumpFeeParams::Builder::disownOutpoints() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Data,  ::capnp::Kind::BLOB>>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CalculateCombinedBumpFeeParams::Reader::hasTargetFeerate() const {
+inline bool UnstableChain::CalculateCombinedBumpFeeParams::Reader::hasTargetFeerate() const {
   return !_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CalculateCombinedBumpFeeParams::Builder::hasTargetFeerate() {
+inline bool UnstableChain::CalculateCombinedBumpFeeParams::Builder::hasTargetFeerate() {
   return !_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::CalculateCombinedBumpFeeParams::Reader::getTargetFeerate() const {
+inline  ::capnp::Data::Reader UnstableChain::CalculateCombinedBumpFeeParams::Reader::getTargetFeerate() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::CalculateCombinedBumpFeeParams::Builder::getTargetFeerate() {
+inline  ::capnp::Data::Builder UnstableChain::CalculateCombinedBumpFeeParams::Builder::getTargetFeerate() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::setTargetFeerate( ::capnp::Data::Reader value) {
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::setTargetFeerate( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::CalculateCombinedBumpFeeParams::Builder::initTargetFeerate(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::CalculateCombinedBumpFeeParams::Builder::initTargetFeerate(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), size);
 }
-inline void Chain::CalculateCombinedBumpFeeParams::Builder::adoptTargetFeerate(
+inline void UnstableChain::CalculateCombinedBumpFeeParams::Builder::adoptTargetFeerate(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::CalculateCombinedBumpFeeParams::Builder::disownTargetFeerate() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::CalculateCombinedBumpFeeParams::Builder::disownTargetFeerate() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
 
-inline  ::int64_t Chain::CalculateCombinedBumpFeeResults::Reader::getResult() const {
+inline  ::int64_t UnstableChain::CalculateCombinedBumpFeeResults::Reader::getResult() const {
   return _reader.getDataField< ::int64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int64_t Chain::CalculateCombinedBumpFeeResults::Builder::getResult() {
+inline  ::int64_t UnstableChain::CalculateCombinedBumpFeeResults::Builder::getResult() {
   return _builder.getDataField< ::int64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::CalculateCombinedBumpFeeResults::Builder::setResult( ::int64_t value) {
+inline void UnstableChain::CalculateCombinedBumpFeeResults::Builder::setResult( ::int64_t value) {
   _builder.setDataField< ::int64_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::CalculateCombinedBumpFeeResults::Reader::getHasResult() const {
+inline bool UnstableChain::CalculateCombinedBumpFeeResults::Reader::getHasResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<64>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::CalculateCombinedBumpFeeResults::Builder::getHasResult() {
+inline bool UnstableChain::CalculateCombinedBumpFeeResults::Builder::getHasResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<64>() * ::capnp::ELEMENTS);
 }
-inline void Chain::CalculateCombinedBumpFeeResults::Builder::setHasResult(bool value) {
+inline void UnstableChain::CalculateCombinedBumpFeeResults::Builder::setHasResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<64>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetPackageLimitsParams::Reader::hasContext() const {
+inline bool UnstableChain::GetPackageLimitsParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetPackageLimitsParams::Builder::hasContext() {
+inline bool UnstableChain::GetPackageLimitsParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetPackageLimitsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetPackageLimitsParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetPackageLimitsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetPackageLimitsParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetPackageLimitsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetPackageLimitsParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetPackageLimitsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetPackageLimitsParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetPackageLimitsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetPackageLimitsParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetPackageLimitsParams::Builder::adoptContext(
+inline void UnstableChain::GetPackageLimitsParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetPackageLimitsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetPackageLimitsParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline  ::uint32_t Chain::GetPackageLimitsResults::Reader::getAncestors() const {
+inline  ::uint32_t UnstableChain::GetPackageLimitsResults::Reader::getAncestors() const {
   return _reader.getDataField< ::uint32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint32_t Chain::GetPackageLimitsResults::Builder::getAncestors() {
+inline  ::uint32_t UnstableChain::GetPackageLimitsResults::Builder::getAncestors() {
   return _builder.getDataField< ::uint32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetPackageLimitsResults::Builder::setAncestors( ::uint32_t value) {
+inline void UnstableChain::GetPackageLimitsResults::Builder::setAncestors( ::uint32_t value) {
   _builder.setDataField< ::uint32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline  ::uint32_t Chain::GetPackageLimitsResults::Reader::getDescendants() const {
+inline  ::uint32_t UnstableChain::GetPackageLimitsResults::Reader::getDescendants() const {
   return _reader.getDataField< ::uint32_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint32_t Chain::GetPackageLimitsResults::Builder::getDescendants() {
+inline  ::uint32_t UnstableChain::GetPackageLimitsResults::Builder::getDescendants() {
   return _builder.getDataField< ::uint32_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetPackageLimitsResults::Builder::setDescendants( ::uint32_t value) {
+inline void UnstableChain::GetPackageLimitsResults::Builder::setDescendants( ::uint32_t value) {
   _builder.setDataField< ::uint32_t>(
       ::capnp::bounded<1>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::CheckChainLimitsParams::Reader::hasContext() const {
+inline bool UnstableChain::CheckChainLimitsParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CheckChainLimitsParams::Builder::hasContext() {
+inline bool UnstableChain::CheckChainLimitsParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::CheckChainLimitsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::CheckChainLimitsParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::CheckChainLimitsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::CheckChainLimitsParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::CheckChainLimitsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::CheckChainLimitsParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::CheckChainLimitsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::CheckChainLimitsParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::CheckChainLimitsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::CheckChainLimitsParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::CheckChainLimitsParams::Builder::adoptContext(
+inline void UnstableChain::CheckChainLimitsParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::CheckChainLimitsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::CheckChainLimitsParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CheckChainLimitsParams::Reader::hasTx() const {
+inline bool UnstableChain::CheckChainLimitsParams::Reader::hasTx() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CheckChainLimitsParams::Builder::hasTx() {
+inline bool UnstableChain::CheckChainLimitsParams::Builder::hasTx() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::CheckChainLimitsParams::Reader::getTx() const {
+inline  ::capnp::Data::Reader UnstableChain::CheckChainLimitsParams::Reader::getTx() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::CheckChainLimitsParams::Builder::getTx() {
+inline  ::capnp::Data::Builder UnstableChain::CheckChainLimitsParams::Builder::getTx() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::CheckChainLimitsParams::Builder::setTx( ::capnp::Data::Reader value) {
+inline void UnstableChain::CheckChainLimitsParams::Builder::setTx( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::CheckChainLimitsParams::Builder::initTx(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::CheckChainLimitsParams::Builder::initTx(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::CheckChainLimitsParams::Builder::adoptTx(
+inline void UnstableChain::CheckChainLimitsParams::Builder::adoptTx(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::CheckChainLimitsParams::Builder::disownTx() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::CheckChainLimitsParams::Builder::disownTx() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::CheckChainLimitsResults::Reader::hasResult() const {
+inline bool UnstableChain::CheckChainLimitsResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::CheckChainLimitsResults::Builder::hasResult() {
+inline bool UnstableChain::CheckChainLimitsResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Reader Chain::CheckChainLimitsResults::Reader::getResult() const {
+inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Reader UnstableChain::CheckChainLimitsResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Builder Chain::CheckChainLimitsResults::Builder::getResult() {
+inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Builder UnstableChain::CheckChainLimitsResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Pipeline Chain::CheckChainLimitsResults::Pipeline::getResult() {
+inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Pipeline UnstableChain::CheckChainLimitsResults::Pipeline::getResult() {
   return  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::CheckChainLimitsResults::Builder::setResult( ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Reader value) {
+inline void UnstableChain::CheckChainLimitsResults::Builder::setResult( ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Reader value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Builder Chain::CheckChainLimitsResults::Builder::initResult() {
+inline  ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>::Builder UnstableChain::CheckChainLimitsResults::Builder::initResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::CheckChainLimitsResults::Builder::adoptResult(
+inline void UnstableChain::CheckChainLimitsResults::Builder::adoptResult(
     ::capnp::Orphan< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>> Chain::CheckChainLimitsResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>> UnstableChain::CheckChainLimitsResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ResultVoid< ::capnp::AnyPointer>>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetFeeRateEstimateParams::Reader::hasContext() const {
+inline bool UnstableChain::GetFeeRateEstimateParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetFeeRateEstimateParams::Builder::hasContext() {
+inline bool UnstableChain::GetFeeRateEstimateParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetFeeRateEstimateParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetFeeRateEstimateParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetFeeRateEstimateParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetFeeRateEstimateParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetFeeRateEstimateParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetFeeRateEstimateParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetFeeRateEstimateParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetFeeRateEstimateParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetFeeRateEstimateParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetFeeRateEstimateParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetFeeRateEstimateParams::Builder::adoptContext(
+inline void UnstableChain::GetFeeRateEstimateParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetFeeRateEstimateParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetFeeRateEstimateParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::GetFeeRateEstimateParams::Reader::getNumBlocks() const {
+inline  ::int32_t UnstableChain::GetFeeRateEstimateParams::Reader::getNumBlocks() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::GetFeeRateEstimateParams::Builder::getNumBlocks() {
+inline  ::int32_t UnstableChain::GetFeeRateEstimateParams::Builder::getNumBlocks() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetFeeRateEstimateParams::Builder::setNumBlocks( ::int32_t value) {
+inline void UnstableChain::GetFeeRateEstimateParams::Builder::setNumBlocks( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetFeeRateEstimateParams::Reader::getConservative() const {
+inline bool UnstableChain::GetFeeRateEstimateParams::Reader::getConservative() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::GetFeeRateEstimateParams::Builder::getConservative() {
+inline bool UnstableChain::GetFeeRateEstimateParams::Builder::getConservative() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetFeeRateEstimateParams::Builder::setConservative(bool value) {
+inline void UnstableChain::GetFeeRateEstimateParams::Builder::setConservative(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetFeeRateEstimateResults::Reader::hasResult() const {
+inline bool UnstableChain::GetFeeRateEstimateResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetFeeRateEstimateResults::Builder::hasResult() {
+inline bool UnstableChain::GetFeeRateEstimateResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Reader Chain::GetFeeRateEstimateResults::Reader::getResult() const {
+inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Reader UnstableChain::GetFeeRateEstimateResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Builder Chain::GetFeeRateEstimateResults::Builder::getResult() {
+inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Builder UnstableChain::GetFeeRateEstimateResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Pipeline Chain::GetFeeRateEstimateResults::Pipeline::getResult() {
+inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Pipeline UnstableChain::GetFeeRateEstimateResults::Pipeline::getResult() {
   return  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetFeeRateEstimateResults::Builder::setResult( ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Reader value) {
+inline void UnstableChain::GetFeeRateEstimateResults::Builder::setResult( ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Reader value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Builder Chain::GetFeeRateEstimateResults::Builder::initResult() {
+inline  ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>::Builder UnstableChain::GetFeeRateEstimateResults::Builder::initResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetFeeRateEstimateResults::Builder::adoptResult(
+inline void UnstableChain::GetFeeRateEstimateResults::Builder::adoptResult(
     ::capnp::Orphan< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>> Chain::GetFeeRateEstimateResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>> UnstableChain::GetFeeRateEstimateResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Expected< ::ipc::capnp::messages::FeeRateEstimation,  ::ipc::capnp::messages::FeeRateEstimationError>>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::MaximumFeeEstimationTargetBlocksParams::Reader::hasContext() const {
+inline bool UnstableChain::MaximumFeeEstimationTargetBlocksParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::MaximumFeeEstimationTargetBlocksParams::Builder::hasContext() {
+inline bool UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::MaximumFeeEstimationTargetBlocksParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::MaximumFeeEstimationTargetBlocksParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::MaximumFeeEstimationTargetBlocksParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::MaximumFeeEstimationTargetBlocksParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::MaximumFeeEstimationTargetBlocksParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::MaximumFeeEstimationTargetBlocksParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::MaximumFeeEstimationTargetBlocksParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::MaximumFeeEstimationTargetBlocksParams::Builder::adoptContext(
+inline void UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::MaximumFeeEstimationTargetBlocksParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::MaximumFeeEstimationTargetBlocksParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline  ::uint32_t Chain::MaximumFeeEstimationTargetBlocksResults::Reader::getResult() const {
+inline  ::uint32_t UnstableChain::MaximumFeeEstimationTargetBlocksResults::Reader::getResult() const {
   return _reader.getDataField< ::uint32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint32_t Chain::MaximumFeeEstimationTargetBlocksResults::Builder::getResult() {
+inline  ::uint32_t UnstableChain::MaximumFeeEstimationTargetBlocksResults::Builder::getResult() {
   return _builder.getDataField< ::uint32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::MaximumFeeEstimationTargetBlocksResults::Builder::setResult( ::uint32_t value) {
+inline void UnstableChain::MaximumFeeEstimationTargetBlocksResults::Builder::setResult( ::uint32_t value) {
   _builder.setDataField< ::uint32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::MempoolMinFeeParams::Reader::hasContext() const {
+inline bool UnstableChain::MempoolMinFeeParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::MempoolMinFeeParams::Builder::hasContext() {
+inline bool UnstableChain::MempoolMinFeeParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::MempoolMinFeeParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::MempoolMinFeeParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::MempoolMinFeeParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::MempoolMinFeeParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::MempoolMinFeeParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::MempoolMinFeeParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::MempoolMinFeeParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::MempoolMinFeeParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::MempoolMinFeeParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::MempoolMinFeeParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::MempoolMinFeeParams::Builder::adoptContext(
+inline void UnstableChain::MempoolMinFeeParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::MempoolMinFeeParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::MempoolMinFeeParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::MempoolMinFeeResults::Reader::hasResult() const {
+inline bool UnstableChain::MempoolMinFeeResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::MempoolMinFeeResults::Builder::hasResult() {
+inline bool UnstableChain::MempoolMinFeeResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::MempoolMinFeeResults::Reader::getResult() const {
+inline  ::capnp::Data::Reader UnstableChain::MempoolMinFeeResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::MempoolMinFeeResults::Builder::getResult() {
+inline  ::capnp::Data::Builder UnstableChain::MempoolMinFeeResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::MempoolMinFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
+inline void UnstableChain::MempoolMinFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::MempoolMinFeeResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::MempoolMinFeeResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::MempoolMinFeeResults::Builder::adoptResult(
+inline void UnstableChain::MempoolMinFeeResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::MempoolMinFeeResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::MempoolMinFeeResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RelayMinFeeParams::Reader::hasContext() const {
+inline bool UnstableChain::RelayMinFeeParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RelayMinFeeParams::Builder::hasContext() {
+inline bool UnstableChain::RelayMinFeeParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::RelayMinFeeParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::RelayMinFeeParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::RelayMinFeeParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::RelayMinFeeParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::RelayMinFeeParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::RelayMinFeeParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::RelayMinFeeParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::RelayMinFeeParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::RelayMinFeeParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::RelayMinFeeParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RelayMinFeeParams::Builder::adoptContext(
+inline void UnstableChain::RelayMinFeeParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::RelayMinFeeParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::RelayMinFeeParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RelayMinFeeResults::Reader::hasResult() const {
+inline bool UnstableChain::RelayMinFeeResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RelayMinFeeResults::Builder::hasResult() {
+inline bool UnstableChain::RelayMinFeeResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::RelayMinFeeResults::Reader::getResult() const {
+inline  ::capnp::Data::Reader UnstableChain::RelayMinFeeResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::RelayMinFeeResults::Builder::getResult() {
+inline  ::capnp::Data::Builder UnstableChain::RelayMinFeeResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RelayMinFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
+inline void UnstableChain::RelayMinFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::RelayMinFeeResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::RelayMinFeeResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::RelayMinFeeResults::Builder::adoptResult(
+inline void UnstableChain::RelayMinFeeResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::RelayMinFeeResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::RelayMinFeeResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RelayIncrementalFeeParams::Reader::hasContext() const {
+inline bool UnstableChain::RelayIncrementalFeeParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RelayIncrementalFeeParams::Builder::hasContext() {
+inline bool UnstableChain::RelayIncrementalFeeParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::RelayIncrementalFeeParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::RelayIncrementalFeeParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::RelayIncrementalFeeParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::RelayIncrementalFeeParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::RelayIncrementalFeeParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::RelayIncrementalFeeParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::RelayIncrementalFeeParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::RelayIncrementalFeeParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::RelayIncrementalFeeParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::RelayIncrementalFeeParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RelayIncrementalFeeParams::Builder::adoptContext(
+inline void UnstableChain::RelayIncrementalFeeParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::RelayIncrementalFeeParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::RelayIncrementalFeeParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RelayIncrementalFeeResults::Reader::hasResult() const {
+inline bool UnstableChain::RelayIncrementalFeeResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RelayIncrementalFeeResults::Builder::hasResult() {
+inline bool UnstableChain::RelayIncrementalFeeResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::RelayIncrementalFeeResults::Reader::getResult() const {
+inline  ::capnp::Data::Reader UnstableChain::RelayIncrementalFeeResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::RelayIncrementalFeeResults::Builder::getResult() {
+inline  ::capnp::Data::Builder UnstableChain::RelayIncrementalFeeResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RelayIncrementalFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
+inline void UnstableChain::RelayIncrementalFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::RelayIncrementalFeeResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::RelayIncrementalFeeResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::RelayIncrementalFeeResults::Builder::adoptResult(
+inline void UnstableChain::RelayIncrementalFeeResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::RelayIncrementalFeeResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::RelayIncrementalFeeResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RelayDustFeeParams::Reader::hasContext() const {
+inline bool UnstableChain::RelayDustFeeParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RelayDustFeeParams::Builder::hasContext() {
+inline bool UnstableChain::RelayDustFeeParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::RelayDustFeeParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::RelayDustFeeParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::RelayDustFeeParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::RelayDustFeeParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::RelayDustFeeParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::RelayDustFeeParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::RelayDustFeeParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::RelayDustFeeParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::RelayDustFeeParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::RelayDustFeeParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RelayDustFeeParams::Builder::adoptContext(
+inline void UnstableChain::RelayDustFeeParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::RelayDustFeeParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::RelayDustFeeParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RelayDustFeeResults::Reader::hasResult() const {
+inline bool UnstableChain::RelayDustFeeResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RelayDustFeeResults::Builder::hasResult() {
+inline bool UnstableChain::RelayDustFeeResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::RelayDustFeeResults::Reader::getResult() const {
+inline  ::capnp::Data::Reader UnstableChain::RelayDustFeeResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::RelayDustFeeResults::Builder::getResult() {
+inline  ::capnp::Data::Builder UnstableChain::RelayDustFeeResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RelayDustFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
+inline void UnstableChain::RelayDustFeeResults::Builder::setResult( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::RelayDustFeeResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::RelayDustFeeResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::RelayDustFeeResults::Builder::adoptResult(
+inline void UnstableChain::RelayDustFeeResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::RelayDustFeeResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::RelayDustFeeResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HavePrunedParams::Reader::hasContext() const {
+inline bool UnstableChain::HavePrunedParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HavePrunedParams::Builder::hasContext() {
+inline bool UnstableChain::HavePrunedParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::HavePrunedParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HavePrunedParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::HavePrunedParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HavePrunedParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HavePrunedParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HavePrunedParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HavePrunedParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HavePrunedParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::HavePrunedParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HavePrunedParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::HavePrunedParams::Builder::adoptContext(
+inline void UnstableChain::HavePrunedParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::HavePrunedParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HavePrunedParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HavePrunedResults::Reader::getResult() const {
+inline bool UnstableChain::HavePrunedResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::HavePrunedResults::Builder::getResult() {
+inline bool UnstableChain::HavePrunedResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HavePrunedResults::Builder::setResult(bool value) {
+inline void UnstableChain::HavePrunedResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetPruneHeightParams::Reader::hasContext() const {
+inline bool UnstableChain::GetPruneHeightParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetPruneHeightParams::Builder::hasContext() {
+inline bool UnstableChain::GetPruneHeightParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetPruneHeightParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetPruneHeightParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetPruneHeightParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetPruneHeightParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetPruneHeightParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetPruneHeightParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetPruneHeightParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetPruneHeightParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetPruneHeightParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetPruneHeightParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetPruneHeightParams::Builder::adoptContext(
+inline void UnstableChain::GetPruneHeightParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetPruneHeightParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetPruneHeightParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::GetPruneHeightResults::Reader::getResult() const {
+inline  ::int32_t UnstableChain::GetPruneHeightResults::Reader::getResult() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::GetPruneHeightResults::Builder::getResult() {
+inline  ::int32_t UnstableChain::GetPruneHeightResults::Builder::getResult() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetPruneHeightResults::Builder::setResult( ::int32_t value) {
+inline void UnstableChain::GetPruneHeightResults::Builder::setResult( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetPruneHeightResults::Reader::getHasResult() const {
+inline bool UnstableChain::GetPruneHeightResults::Reader::getHasResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::GetPruneHeightResults::Builder::getHasResult() {
+inline bool UnstableChain::GetPruneHeightResults::Builder::getHasResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS);
 }
-inline void Chain::GetPruneHeightResults::Builder::setHasResult(bool value) {
+inline void UnstableChain::GetPruneHeightResults::Builder::setHasResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::IsReadyToBroadcastParams::Reader::hasContext() const {
+inline bool UnstableChain::IsReadyToBroadcastParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::IsReadyToBroadcastParams::Builder::hasContext() {
+inline bool UnstableChain::IsReadyToBroadcastParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::IsReadyToBroadcastParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::IsReadyToBroadcastParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::IsReadyToBroadcastParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::IsReadyToBroadcastParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::IsReadyToBroadcastParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::IsReadyToBroadcastParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::IsReadyToBroadcastParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::IsReadyToBroadcastParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::IsReadyToBroadcastParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::IsReadyToBroadcastParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::IsReadyToBroadcastParams::Builder::adoptContext(
+inline void UnstableChain::IsReadyToBroadcastParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::IsReadyToBroadcastParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::IsReadyToBroadcastParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::IsReadyToBroadcastResults::Reader::getResult() const {
+inline bool UnstableChain::IsReadyToBroadcastResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::IsReadyToBroadcastResults::Builder::getResult() {
+inline bool UnstableChain::IsReadyToBroadcastResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::IsReadyToBroadcastResults::Builder::setResult(bool value) {
+inline void UnstableChain::IsReadyToBroadcastResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::IsInitialBlockDownloadParams::Reader::hasContext() const {
+inline bool UnstableChain::IsInitialBlockDownloadParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::IsInitialBlockDownloadParams::Builder::hasContext() {
+inline bool UnstableChain::IsInitialBlockDownloadParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::IsInitialBlockDownloadParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::IsInitialBlockDownloadParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::IsInitialBlockDownloadParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::IsInitialBlockDownloadParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::IsInitialBlockDownloadParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::IsInitialBlockDownloadParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::IsInitialBlockDownloadParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::IsInitialBlockDownloadParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::IsInitialBlockDownloadParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::IsInitialBlockDownloadParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::IsInitialBlockDownloadParams::Builder::adoptContext(
+inline void UnstableChain::IsInitialBlockDownloadParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::IsInitialBlockDownloadParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::IsInitialBlockDownloadParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::IsInitialBlockDownloadResults::Reader::getResult() const {
+inline bool UnstableChain::IsInitialBlockDownloadResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::IsInitialBlockDownloadResults::Builder::getResult() {
+inline bool UnstableChain::IsInitialBlockDownloadResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::IsInitialBlockDownloadResults::Builder::setResult(bool value) {
+inline void UnstableChain::IsInitialBlockDownloadResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::ShutdownRequestedParams::Reader::hasContext() const {
+inline bool UnstableChain::ShutdownRequestedParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::ShutdownRequestedParams::Builder::hasContext() {
+inline bool UnstableChain::ShutdownRequestedParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::ShutdownRequestedParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::ShutdownRequestedParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::ShutdownRequestedParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::ShutdownRequestedParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::ShutdownRequestedParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::ShutdownRequestedParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::ShutdownRequestedParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::ShutdownRequestedParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::ShutdownRequestedParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::ShutdownRequestedParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::ShutdownRequestedParams::Builder::adoptContext(
+inline void UnstableChain::ShutdownRequestedParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::ShutdownRequestedParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::ShutdownRequestedParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::ShutdownRequestedResults::Reader::getResult() const {
+inline bool UnstableChain::ShutdownRequestedResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::ShutdownRequestedResults::Builder::getResult() {
+inline bool UnstableChain::ShutdownRequestedResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::ShutdownRequestedResults::Builder::setResult(bool value) {
+inline void UnstableChain::ShutdownRequestedResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::InitMessageParams::Reader::hasContext() const {
+inline bool UnstableChain::InitMessageParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::InitMessageParams::Builder::hasContext() {
+inline bool UnstableChain::InitMessageParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::InitMessageParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::InitMessageParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::InitMessageParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::InitMessageParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::InitMessageParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::InitMessageParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::InitMessageParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::InitMessageParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::InitMessageParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::InitMessageParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::InitMessageParams::Builder::adoptContext(
+inline void UnstableChain::InitMessageParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::InitMessageParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::InitMessageParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::InitMessageParams::Reader::hasMessage() const {
+inline bool UnstableChain::InitMessageParams::Reader::hasMessage() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::InitMessageParams::Builder::hasMessage() {
+inline bool UnstableChain::InitMessageParams::Builder::hasMessage() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::InitMessageParams::Reader::getMessage() const {
+inline  ::capnp::Text::Reader UnstableChain::InitMessageParams::Reader::getMessage() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::InitMessageParams::Builder::getMessage() {
+inline  ::capnp::Text::Builder UnstableChain::InitMessageParams::Builder::getMessage() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::InitMessageParams::Builder::setMessage( ::capnp::Text::Reader value) {
+inline void UnstableChain::InitMessageParams::Builder::setMessage( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::InitMessageParams::Builder::initMessage(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::InitMessageParams::Builder::initMessage(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::InitMessageParams::Builder::adoptMessage(
+inline void UnstableChain::InitMessageParams::Builder::adoptMessage(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::InitMessageParams::Builder::disownMessage() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::InitMessageParams::Builder::disownMessage() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::InitWarningParams::Reader::hasContext() const {
+inline bool UnstableChain::InitWarningParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::InitWarningParams::Builder::hasContext() {
+inline bool UnstableChain::InitWarningParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::InitWarningParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::InitWarningParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::InitWarningParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::InitWarningParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::InitWarningParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::InitWarningParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::InitWarningParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::InitWarningParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::InitWarningParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::InitWarningParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::InitWarningParams::Builder::adoptContext(
+inline void UnstableChain::InitWarningParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::InitWarningParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::InitWarningParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::InitWarningParams::Reader::hasMessage() const {
+inline bool UnstableChain::InitWarningParams::Reader::hasMessage() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::InitWarningParams::Builder::hasMessage() {
+inline bool UnstableChain::InitWarningParams::Builder::hasMessage() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::ipc::capnp::messages::BilingualStr::Reader Chain::InitWarningParams::Reader::getMessage() const {
+inline  ::ipc::capnp::messages::BilingualStr::Reader UnstableChain::InitWarningParams::Reader::getMessage() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::BilingualStr::Builder Chain::InitWarningParams::Builder::getMessage() {
+inline  ::ipc::capnp::messages::BilingualStr::Builder UnstableChain::InitWarningParams::Builder::getMessage() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::BilingualStr::Pipeline Chain::InitWarningParams::Pipeline::getMessage() {
+inline  ::ipc::capnp::messages::BilingualStr::Pipeline UnstableChain::InitWarningParams::Pipeline::getMessage() {
   return  ::ipc::capnp::messages::BilingualStr::Pipeline(_typeless.getPointerField(1));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::InitWarningParams::Builder::setMessage( ::ipc::capnp::messages::BilingualStr::Reader value) {
+inline void UnstableChain::InitWarningParams::Builder::setMessage( ::ipc::capnp::messages::BilingualStr::Reader value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::ipc::capnp::messages::BilingualStr::Builder Chain::InitWarningParams::Builder::initMessage() {
+inline  ::ipc::capnp::messages::BilingualStr::Builder UnstableChain::InitWarningParams::Builder::initMessage() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::InitWarningParams::Builder::adoptMessage(
+inline void UnstableChain::InitWarningParams::Builder::adoptMessage(
     ::capnp::Orphan< ::ipc::capnp::messages::BilingualStr>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::BilingualStr> Chain::InitWarningParams::Builder::disownMessage() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::BilingualStr> UnstableChain::InitWarningParams::Builder::disownMessage() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::InitErrorParams::Reader::hasContext() const {
+inline bool UnstableChain::InitErrorParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::InitErrorParams::Builder::hasContext() {
+inline bool UnstableChain::InitErrorParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::InitErrorParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::InitErrorParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::InitErrorParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::InitErrorParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::InitErrorParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::InitErrorParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::InitErrorParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::InitErrorParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::InitErrorParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::InitErrorParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::InitErrorParams::Builder::adoptContext(
+inline void UnstableChain::InitErrorParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::InitErrorParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::InitErrorParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::InitErrorParams::Reader::hasMessage() const {
+inline bool UnstableChain::InitErrorParams::Reader::hasMessage() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::InitErrorParams::Builder::hasMessage() {
+inline bool UnstableChain::InitErrorParams::Builder::hasMessage() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::ipc::capnp::messages::BilingualStr::Reader Chain::InitErrorParams::Reader::getMessage() const {
+inline  ::ipc::capnp::messages::BilingualStr::Reader UnstableChain::InitErrorParams::Reader::getMessage() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::BilingualStr::Builder Chain::InitErrorParams::Builder::getMessage() {
+inline  ::ipc::capnp::messages::BilingualStr::Builder UnstableChain::InitErrorParams::Builder::getMessage() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::BilingualStr::Pipeline Chain::InitErrorParams::Pipeline::getMessage() {
+inline  ::ipc::capnp::messages::BilingualStr::Pipeline UnstableChain::InitErrorParams::Pipeline::getMessage() {
   return  ::ipc::capnp::messages::BilingualStr::Pipeline(_typeless.getPointerField(1));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::InitErrorParams::Builder::setMessage( ::ipc::capnp::messages::BilingualStr::Reader value) {
+inline void UnstableChain::InitErrorParams::Builder::setMessage( ::ipc::capnp::messages::BilingualStr::Reader value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::ipc::capnp::messages::BilingualStr::Builder Chain::InitErrorParams::Builder::initMessage() {
+inline  ::ipc::capnp::messages::BilingualStr::Builder UnstableChain::InitErrorParams::Builder::initMessage() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::InitErrorParams::Builder::adoptMessage(
+inline void UnstableChain::InitErrorParams::Builder::adoptMessage(
     ::capnp::Orphan< ::ipc::capnp::messages::BilingualStr>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::BilingualStr> Chain::InitErrorParams::Builder::disownMessage() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::BilingualStr> UnstableChain::InitErrorParams::Builder::disownMessage() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::BilingualStr>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::ShowProgressParams::Reader::hasContext() const {
+inline bool UnstableChain::ShowProgressParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::ShowProgressParams::Builder::hasContext() {
+inline bool UnstableChain::ShowProgressParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::ShowProgressParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::ShowProgressParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::ShowProgressParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::ShowProgressParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::ShowProgressParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::ShowProgressParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::ShowProgressParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::ShowProgressParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::ShowProgressParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::ShowProgressParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::ShowProgressParams::Builder::adoptContext(
+inline void UnstableChain::ShowProgressParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::ShowProgressParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::ShowProgressParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::ShowProgressParams::Reader::hasTitle() const {
+inline bool UnstableChain::ShowProgressParams::Reader::hasTitle() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::ShowProgressParams::Builder::hasTitle() {
+inline bool UnstableChain::ShowProgressParams::Builder::hasTitle() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::ShowProgressParams::Reader::getTitle() const {
+inline  ::capnp::Text::Reader UnstableChain::ShowProgressParams::Reader::getTitle() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::ShowProgressParams::Builder::getTitle() {
+inline  ::capnp::Text::Builder UnstableChain::ShowProgressParams::Builder::getTitle() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::ShowProgressParams::Builder::setTitle( ::capnp::Text::Reader value) {
+inline void UnstableChain::ShowProgressParams::Builder::setTitle( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::ShowProgressParams::Builder::initTitle(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::ShowProgressParams::Builder::initTitle(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::ShowProgressParams::Builder::adoptTitle(
+inline void UnstableChain::ShowProgressParams::Builder::adoptTitle(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::ShowProgressParams::Builder::disownTitle() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::ShowProgressParams::Builder::disownTitle() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::ShowProgressParams::Reader::getProgress() const {
+inline  ::int32_t UnstableChain::ShowProgressParams::Reader::getProgress() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::ShowProgressParams::Builder::getProgress() {
+inline  ::int32_t UnstableChain::ShowProgressParams::Builder::getProgress() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::ShowProgressParams::Builder::setProgress( ::int32_t value) {
+inline void UnstableChain::ShowProgressParams::Builder::setProgress( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::ShowProgressParams::Reader::getResumePossible() const {
+inline bool UnstableChain::ShowProgressParams::Reader::getResumePossible() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::ShowProgressParams::Builder::getResumePossible() {
+inline bool UnstableChain::ShowProgressParams::Builder::getResumePossible() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS);
 }
-inline void Chain::ShowProgressParams::Builder::setResumePossible(bool value) {
+inline void UnstableChain::ShowProgressParams::Builder::setResumePossible(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<32>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::HandleNotificationsParams::Reader::hasContext() const {
+inline bool UnstableChain::HandleNotificationsParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HandleNotificationsParams::Builder::hasContext() {
+inline bool UnstableChain::HandleNotificationsParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::HandleNotificationsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HandleNotificationsParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::HandleNotificationsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HandleNotificationsParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HandleNotificationsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HandleNotificationsParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HandleNotificationsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HandleNotificationsParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::HandleNotificationsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HandleNotificationsParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::HandleNotificationsParams::Builder::adoptContext(
+inline void UnstableChain::HandleNotificationsParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::HandleNotificationsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HandleNotificationsParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HandleNotificationsParams::Reader::hasNotifications() const {
+inline bool UnstableChain::HandleNotificationsParams::Reader::hasNotifications() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HandleNotificationsParams::Builder::hasNotifications() {
+inline bool UnstableChain::HandleNotificationsParams::Builder::hasNotifications() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::ChainNotifications::Client Chain::HandleNotificationsParams::Reader::getNotifications() const {
+inline  ::ipc::capnp::messages::ChainNotifications::Client UnstableChain::HandleNotificationsParams::Reader::getNotifications() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::ChainNotifications::Client Chain::HandleNotificationsParams::Builder::getNotifications() {
+inline  ::ipc::capnp::messages::ChainNotifications::Client UnstableChain::HandleNotificationsParams::Builder::getNotifications() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::ChainNotifications::Client Chain::HandleNotificationsParams::Pipeline::getNotifications() {
+inline  ::ipc::capnp::messages::ChainNotifications::Client UnstableChain::HandleNotificationsParams::Pipeline::getNotifications() {
   return  ::ipc::capnp::messages::ChainNotifications::Client(_typeless.getPointerField(1).asCap());
 }
-inline void Chain::HandleNotificationsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client&& cap) {
+inline void UnstableChain::HandleNotificationsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client&& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(cap));
 }
-inline void Chain::HandleNotificationsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client& cap) {
+inline void UnstableChain::HandleNotificationsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), cap);
 }
-inline void Chain::HandleNotificationsParams::Builder::adoptNotifications(
+inline void UnstableChain::HandleNotificationsParams::Builder::adoptNotifications(
     ::capnp::Orphan< ::ipc::capnp::messages::ChainNotifications>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::ChainNotifications> Chain::HandleNotificationsParams::Builder::disownNotifications() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::ChainNotifications> UnstableChain::HandleNotificationsParams::Builder::disownNotifications() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 #endif  // !CAPNP_LITE
 
-inline bool Chain::HandleNotificationsResults::Reader::hasResult() const {
+inline bool UnstableChain::HandleNotificationsResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HandleNotificationsResults::Builder::hasResult() {
+inline bool UnstableChain::HandleNotificationsResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::Handler::Client Chain::HandleNotificationsResults::Reader::getResult() const {
+inline  ::ipc::capnp::messages::Handler::Client UnstableChain::HandleNotificationsResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::Handler::Client Chain::HandleNotificationsResults::Builder::getResult() {
+inline  ::ipc::capnp::messages::Handler::Client UnstableChain::HandleNotificationsResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::Handler::Client Chain::HandleNotificationsResults::Pipeline::getResult() {
+inline  ::ipc::capnp::messages::Handler::Client UnstableChain::HandleNotificationsResults::Pipeline::getResult() {
   return  ::ipc::capnp::messages::Handler::Client(_typeless.getPointerField(0).asCap());
 }
-inline void Chain::HandleNotificationsResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client&& cap) {
+inline void UnstableChain::HandleNotificationsResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client&& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(cap));
 }
-inline void Chain::HandleNotificationsResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client& cap) {
+inline void UnstableChain::HandleNotificationsResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), cap);
 }
-inline void Chain::HandleNotificationsResults::Builder::adoptResult(
+inline void UnstableChain::HandleNotificationsResults::Builder::adoptResult(
     ::capnp::Orphan< ::ipc::capnp::messages::Handler>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::Handler> Chain::HandleNotificationsResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::Handler> UnstableChain::HandleNotificationsResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #endif  // !CAPNP_LITE
 
-inline bool Chain::WaitForNotificationsIfTipChangedParams::Reader::hasContext() const {
+inline bool UnstableChain::WaitForNotificationsIfTipChangedParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::WaitForNotificationsIfTipChangedParams::Builder::hasContext() {
+inline bool UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::WaitForNotificationsIfTipChangedParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::WaitForNotificationsIfTipChangedParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::WaitForNotificationsIfTipChangedParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::WaitForNotificationsIfTipChangedParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::WaitForNotificationsIfTipChangedParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::WaitForNotificationsIfTipChangedParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::WaitForNotificationsIfTipChangedParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::WaitForNotificationsIfTipChangedParams::Builder::adoptContext(
+inline void UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::WaitForNotificationsIfTipChangedParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::WaitForNotificationsIfTipChangedParams::Reader::hasOldTip() const {
+inline bool UnstableChain::WaitForNotificationsIfTipChangedParams::Reader::hasOldTip() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::WaitForNotificationsIfTipChangedParams::Builder::hasOldTip() {
+inline bool UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::hasOldTip() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Data::Reader Chain::WaitForNotificationsIfTipChangedParams::Reader::getOldTip() const {
+inline  ::capnp::Data::Reader UnstableChain::WaitForNotificationsIfTipChangedParams::Reader::getOldTip() const {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Data::Builder Chain::WaitForNotificationsIfTipChangedParams::Builder::getOldTip() {
+inline  ::capnp::Data::Builder UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::getOldTip() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::WaitForNotificationsIfTipChangedParams::Builder::setOldTip( ::capnp::Data::Reader value) {
+inline void UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::setOldTip( ::capnp::Data::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Data::Builder Chain::WaitForNotificationsIfTipChangedParams::Builder::initOldTip(unsigned int size) {
+inline  ::capnp::Data::Builder UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::initOldTip(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::WaitForNotificationsIfTipChangedParams::Builder::adoptOldTip(
+inline void UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::adoptOldTip(
     ::capnp::Orphan< ::capnp::Data>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Data>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Data> Chain::WaitForNotificationsIfTipChangedParams::Builder::disownOldTip() {
+inline ::capnp::Orphan< ::capnp::Data> UnstableChain::WaitForNotificationsIfTipChangedParams::Builder::disownOldTip() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::WaitForNotificationsParams::Reader::hasContext() const {
+inline bool UnstableChain::WaitForNotificationsParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::WaitForNotificationsParams::Builder::hasContext() {
+inline bool UnstableChain::WaitForNotificationsParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::WaitForNotificationsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::WaitForNotificationsParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::WaitForNotificationsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::WaitForNotificationsParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::WaitForNotificationsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::WaitForNotificationsParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::WaitForNotificationsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::WaitForNotificationsParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::WaitForNotificationsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::WaitForNotificationsParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::WaitForNotificationsParams::Builder::adoptContext(
+inline void UnstableChain::WaitForNotificationsParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::WaitForNotificationsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::WaitForNotificationsParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HandleRpcParams::Reader::hasContext() const {
+inline bool UnstableChain::HandleRpcParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HandleRpcParams::Builder::hasContext() {
+inline bool UnstableChain::HandleRpcParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::HandleRpcParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HandleRpcParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::HandleRpcParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HandleRpcParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HandleRpcParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HandleRpcParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HandleRpcParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HandleRpcParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::HandleRpcParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HandleRpcParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::HandleRpcParams::Builder::adoptContext(
+inline void UnstableChain::HandleRpcParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::HandleRpcParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HandleRpcParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HandleRpcParams::Reader::hasCommand() const {
+inline bool UnstableChain::HandleRpcParams::Reader::hasCommand() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HandleRpcParams::Builder::hasCommand() {
+inline bool UnstableChain::HandleRpcParams::Builder::hasCommand() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::ipc::capnp::messages::RPCCommand::Reader Chain::HandleRpcParams::Reader::getCommand() const {
+inline  ::ipc::capnp::messages::RPCCommand::Reader UnstableChain::HandleRpcParams::Reader::getCommand() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::RPCCommand>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::RPCCommand::Builder Chain::HandleRpcParams::Builder::getCommand() {
+inline  ::ipc::capnp::messages::RPCCommand::Builder UnstableChain::HandleRpcParams::Builder::getCommand() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::RPCCommand>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::RPCCommand::Pipeline Chain::HandleRpcParams::Pipeline::getCommand() {
+inline  ::ipc::capnp::messages::RPCCommand::Pipeline UnstableChain::HandleRpcParams::Pipeline::getCommand() {
   return  ::ipc::capnp::messages::RPCCommand::Pipeline(_typeless.getPointerField(1));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HandleRpcParams::Builder::setCommand( ::ipc::capnp::messages::RPCCommand::Reader value) {
+inline void UnstableChain::HandleRpcParams::Builder::setCommand( ::ipc::capnp::messages::RPCCommand::Reader value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::RPCCommand>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::ipc::capnp::messages::RPCCommand::Builder Chain::HandleRpcParams::Builder::initCommand() {
+inline  ::ipc::capnp::messages::RPCCommand::Builder UnstableChain::HandleRpcParams::Builder::initCommand() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::RPCCommand>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::HandleRpcParams::Builder::adoptCommand(
+inline void UnstableChain::HandleRpcParams::Builder::adoptCommand(
     ::capnp::Orphan< ::ipc::capnp::messages::RPCCommand>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::RPCCommand>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::RPCCommand> Chain::HandleRpcParams::Builder::disownCommand() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::RPCCommand> UnstableChain::HandleRpcParams::Builder::disownCommand() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::RPCCommand>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HandleRpcResults::Reader::hasResult() const {
+inline bool UnstableChain::HandleRpcResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HandleRpcResults::Builder::hasResult() {
+inline bool UnstableChain::HandleRpcResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::Handler::Client Chain::HandleRpcResults::Reader::getResult() const {
+inline  ::ipc::capnp::messages::Handler::Client UnstableChain::HandleRpcResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::Handler::Client Chain::HandleRpcResults::Builder::getResult() {
+inline  ::ipc::capnp::messages::Handler::Client UnstableChain::HandleRpcResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::Handler::Client Chain::HandleRpcResults::Pipeline::getResult() {
+inline  ::ipc::capnp::messages::Handler::Client UnstableChain::HandleRpcResults::Pipeline::getResult() {
   return  ::ipc::capnp::messages::Handler::Client(_typeless.getPointerField(0).asCap());
 }
-inline void Chain::HandleRpcResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client&& cap) {
+inline void UnstableChain::HandleRpcResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client&& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(cap));
 }
-inline void Chain::HandleRpcResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client& cap) {
+inline void UnstableChain::HandleRpcResults::Builder::setResult( ::ipc::capnp::messages::Handler::Client& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), cap);
 }
-inline void Chain::HandleRpcResults::Builder::adoptResult(
+inline void UnstableChain::HandleRpcResults::Builder::adoptResult(
     ::capnp::Orphan< ::ipc::capnp::messages::Handler>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::Handler> Chain::HandleRpcResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::Handler> UnstableChain::HandleRpcResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Handler>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #endif  // !CAPNP_LITE
 
-inline bool Chain::RpcEnableDeprecatedParams::Reader::hasContext() const {
+inline bool UnstableChain::RpcEnableDeprecatedParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RpcEnableDeprecatedParams::Builder::hasContext() {
+inline bool UnstableChain::RpcEnableDeprecatedParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::RpcEnableDeprecatedParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::RpcEnableDeprecatedParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::RpcEnableDeprecatedParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::RpcEnableDeprecatedParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::RpcEnableDeprecatedParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::RpcEnableDeprecatedParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::RpcEnableDeprecatedParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::RpcEnableDeprecatedParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::RpcEnableDeprecatedParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::RpcEnableDeprecatedParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RpcEnableDeprecatedParams::Builder::adoptContext(
+inline void UnstableChain::RpcEnableDeprecatedParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::RpcEnableDeprecatedParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::RpcEnableDeprecatedParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RpcEnableDeprecatedParams::Reader::hasMethod() const {
+inline bool UnstableChain::RpcEnableDeprecatedParams::Reader::hasMethod() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RpcEnableDeprecatedParams::Builder::hasMethod() {
+inline bool UnstableChain::RpcEnableDeprecatedParams::Builder::hasMethod() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::RpcEnableDeprecatedParams::Reader::getMethod() const {
+inline  ::capnp::Text::Reader UnstableChain::RpcEnableDeprecatedParams::Reader::getMethod() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::RpcEnableDeprecatedParams::Builder::getMethod() {
+inline  ::capnp::Text::Builder UnstableChain::RpcEnableDeprecatedParams::Builder::getMethod() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::RpcEnableDeprecatedParams::Builder::setMethod( ::capnp::Text::Reader value) {
+inline void UnstableChain::RpcEnableDeprecatedParams::Builder::setMethod( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::RpcEnableDeprecatedParams::Builder::initMethod(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::RpcEnableDeprecatedParams::Builder::initMethod(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::RpcEnableDeprecatedParams::Builder::adoptMethod(
+inline void UnstableChain::RpcEnableDeprecatedParams::Builder::adoptMethod(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::RpcEnableDeprecatedParams::Builder::disownMethod() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::RpcEnableDeprecatedParams::Builder::disownMethod() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RpcEnableDeprecatedResults::Reader::getResult() const {
+inline bool UnstableChain::RpcEnableDeprecatedResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::RpcEnableDeprecatedResults::Builder::getResult() {
+inline bool UnstableChain::RpcEnableDeprecatedResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::RpcEnableDeprecatedResults::Builder::setResult(bool value) {
+inline void UnstableChain::RpcEnableDeprecatedResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::GetSettingParams::Reader::hasContext() const {
+inline bool UnstableChain::GetSettingParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetSettingParams::Builder::hasContext() {
+inline bool UnstableChain::GetSettingParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetSettingParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetSettingParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetSettingParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetSettingParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetSettingParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetSettingParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetSettingParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetSettingParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetSettingParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetSettingParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetSettingParams::Builder::adoptContext(
+inline void UnstableChain::GetSettingParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetSettingParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetSettingParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetSettingParams::Reader::hasName() const {
+inline bool UnstableChain::GetSettingParams::Reader::hasName() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetSettingParams::Builder::hasName() {
+inline bool UnstableChain::GetSettingParams::Builder::hasName() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::GetSettingParams::Reader::getName() const {
+inline  ::capnp::Text::Reader UnstableChain::GetSettingParams::Reader::getName() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::GetSettingParams::Builder::getName() {
+inline  ::capnp::Text::Builder UnstableChain::GetSettingParams::Builder::getName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::GetSettingParams::Builder::setName( ::capnp::Text::Reader value) {
+inline void UnstableChain::GetSettingParams::Builder::setName( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::GetSettingParams::Builder::initName(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::GetSettingParams::Builder::initName(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetSettingParams::Builder::adoptName(
+inline void UnstableChain::GetSettingParams::Builder::adoptName(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::GetSettingParams::Builder::disownName() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::GetSettingParams::Builder::disownName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetSettingResults::Reader::hasResult() const {
+inline bool UnstableChain::GetSettingResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetSettingResults::Builder::hasResult() {
+inline bool UnstableChain::GetSettingResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::GetSettingResults::Reader::getResult() const {
+inline  ::capnp::Text::Reader UnstableChain::GetSettingResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::GetSettingResults::Builder::getResult() {
+inline  ::capnp::Text::Builder UnstableChain::GetSettingResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetSettingResults::Builder::setResult( ::capnp::Text::Reader value) {
+inline void UnstableChain::GetSettingResults::Builder::setResult( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::GetSettingResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::GetSettingResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetSettingResults::Builder::adoptResult(
+inline void UnstableChain::GetSettingResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::GetSettingResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::GetSettingResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetSettingsListParams::Reader::hasContext() const {
+inline bool UnstableChain::GetSettingsListParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetSettingsListParams::Builder::hasContext() {
+inline bool UnstableChain::GetSettingsListParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetSettingsListParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetSettingsListParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetSettingsListParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetSettingsListParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetSettingsListParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetSettingsListParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetSettingsListParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetSettingsListParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetSettingsListParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetSettingsListParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetSettingsListParams::Builder::adoptContext(
+inline void UnstableChain::GetSettingsListParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetSettingsListParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetSettingsListParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetSettingsListParams::Reader::hasName() const {
+inline bool UnstableChain::GetSettingsListParams::Reader::hasName() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetSettingsListParams::Builder::hasName() {
+inline bool UnstableChain::GetSettingsListParams::Builder::hasName() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::GetSettingsListParams::Reader::getName() const {
+inline  ::capnp::Text::Reader UnstableChain::GetSettingsListParams::Reader::getName() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::GetSettingsListParams::Builder::getName() {
+inline  ::capnp::Text::Builder UnstableChain::GetSettingsListParams::Builder::getName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::GetSettingsListParams::Builder::setName( ::capnp::Text::Reader value) {
+inline void UnstableChain::GetSettingsListParams::Builder::setName( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::GetSettingsListParams::Builder::initName(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::GetSettingsListParams::Builder::initName(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetSettingsListParams::Builder::adoptName(
+inline void UnstableChain::GetSettingsListParams::Builder::adoptName(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::GetSettingsListParams::Builder::disownName() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::GetSettingsListParams::Builder::disownName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetSettingsListResults::Reader::hasResult() const {
+inline bool UnstableChain::GetSettingsListResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetSettingsListResults::Builder::hasResult() {
+inline bool UnstableChain::GetSettingsListResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Reader Chain::GetSettingsListResults::Reader::getResult() const {
+inline  ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Reader UnstableChain::GetSettingsListResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Builder Chain::GetSettingsListResults::Builder::getResult() {
+inline  ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Builder UnstableChain::GetSettingsListResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetSettingsListResults::Builder::setResult( ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Reader value) {
+inline void UnstableChain::GetSettingsListResults::Builder::setResult( ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline void Chain::GetSettingsListResults::Builder::setResult(::kj::ArrayPtr<const  ::capnp::Text::Reader> value) {
+inline void UnstableChain::GetSettingsListResults::Builder::setResult(::kj::ArrayPtr<const  ::capnp::Text::Reader> value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Builder Chain::GetSettingsListResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>::Builder UnstableChain::GetSettingsListResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetSettingsListResults::Builder::adoptResult(
+inline void UnstableChain::GetSettingsListResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>> Chain::GetSettingsListResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>> UnstableChain::GetSettingsListResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::List< ::capnp::Text,  ::capnp::Kind::BLOB>>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetRwSettingParams::Reader::hasContext() const {
+inline bool UnstableChain::GetRwSettingParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetRwSettingParams::Builder::hasContext() {
+inline bool UnstableChain::GetRwSettingParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::GetRwSettingParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::GetRwSettingParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::GetRwSettingParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::GetRwSettingParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::GetRwSettingParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::GetRwSettingParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::GetRwSettingParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::GetRwSettingParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::GetRwSettingParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::GetRwSettingParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetRwSettingParams::Builder::adoptContext(
+inline void UnstableChain::GetRwSettingParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::GetRwSettingParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::GetRwSettingParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetRwSettingParams::Reader::hasName() const {
+inline bool UnstableChain::GetRwSettingParams::Reader::hasName() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetRwSettingParams::Builder::hasName() {
+inline bool UnstableChain::GetRwSettingParams::Builder::hasName() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::GetRwSettingParams::Reader::getName() const {
+inline  ::capnp::Text::Reader UnstableChain::GetRwSettingParams::Reader::getName() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::GetRwSettingParams::Builder::getName() {
+inline  ::capnp::Text::Builder UnstableChain::GetRwSettingParams::Builder::getName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::GetRwSettingParams::Builder::setName( ::capnp::Text::Reader value) {
+inline void UnstableChain::GetRwSettingParams::Builder::setName( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::GetRwSettingParams::Builder::initName(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::GetRwSettingParams::Builder::initName(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetRwSettingParams::Builder::adoptName(
+inline void UnstableChain::GetRwSettingParams::Builder::adoptName(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::GetRwSettingParams::Builder::disownName() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::GetRwSettingParams::Builder::disownName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::GetRwSettingResults::Reader::hasResult() const {
+inline bool UnstableChain::GetRwSettingResults::Reader::hasResult() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::GetRwSettingResults::Builder::hasResult() {
+inline bool UnstableChain::GetRwSettingResults::Builder::hasResult() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::GetRwSettingResults::Reader::getResult() const {
+inline  ::capnp::Text::Reader UnstableChain::GetRwSettingResults::Reader::getResult() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::GetRwSettingResults::Builder::getResult() {
+inline  ::capnp::Text::Builder UnstableChain::GetRwSettingResults::Builder::getResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::GetRwSettingResults::Builder::setResult( ::capnp::Text::Reader value) {
+inline void UnstableChain::GetRwSettingResults::Builder::setResult( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::GetRwSettingResults::Builder::initResult(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::GetRwSettingResults::Builder::initResult(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), size);
 }
-inline void Chain::GetRwSettingResults::Builder::adoptResult(
+inline void UnstableChain::GetRwSettingResults::Builder::adoptResult(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::GetRwSettingResults::Builder::disownResult() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::GetRwSettingResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::UpdateRwSettingParams::Reader::hasContext() const {
+inline bool UnstableChain::UpdateRwSettingParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::UpdateRwSettingParams::Builder::hasContext() {
+inline bool UnstableChain::UpdateRwSettingParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::UpdateRwSettingParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::UpdateRwSettingParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::UpdateRwSettingParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::UpdateRwSettingParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::UpdateRwSettingParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::UpdateRwSettingParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::UpdateRwSettingParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::UpdateRwSettingParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::UpdateRwSettingParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::UpdateRwSettingParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::UpdateRwSettingParams::Builder::adoptContext(
+inline void UnstableChain::UpdateRwSettingParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::UpdateRwSettingParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::UpdateRwSettingParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::UpdateRwSettingParams::Reader::hasName() const {
+inline bool UnstableChain::UpdateRwSettingParams::Reader::hasName() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::UpdateRwSettingParams::Builder::hasName() {
+inline bool UnstableChain::UpdateRwSettingParams::Builder::hasName() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::UpdateRwSettingParams::Reader::getName() const {
+inline  ::capnp::Text::Reader UnstableChain::UpdateRwSettingParams::Reader::getName() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::UpdateRwSettingParams::Builder::getName() {
+inline  ::capnp::Text::Builder UnstableChain::UpdateRwSettingParams::Builder::getName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::UpdateRwSettingParams::Builder::setName( ::capnp::Text::Reader value) {
+inline void UnstableChain::UpdateRwSettingParams::Builder::setName( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::UpdateRwSettingParams::Builder::initName(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::UpdateRwSettingParams::Builder::initName(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::UpdateRwSettingParams::Builder::adoptName(
+inline void UnstableChain::UpdateRwSettingParams::Builder::adoptName(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::UpdateRwSettingParams::Builder::disownName() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::UpdateRwSettingParams::Builder::disownName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::UpdateRwSettingParams::Reader::hasUpdate() const {
+inline bool UnstableChain::UpdateRwSettingParams::Reader::hasUpdate() const {
   return !_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::UpdateRwSettingParams::Builder::hasUpdate() {
+inline bool UnstableChain::UpdateRwSettingParams::Builder::hasUpdate() {
   return !_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::SettingsUpdateCallback::Client Chain::UpdateRwSettingParams::Reader::getUpdate() const {
+inline  ::ipc::capnp::messages::SettingsUpdateCallback::Client UnstableChain::UpdateRwSettingParams::Reader::getUpdate() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::SettingsUpdateCallback>::get(_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::SettingsUpdateCallback::Client Chain::UpdateRwSettingParams::Builder::getUpdate() {
+inline  ::ipc::capnp::messages::SettingsUpdateCallback::Client UnstableChain::UpdateRwSettingParams::Builder::getUpdate() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::SettingsUpdateCallback>::get(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::SettingsUpdateCallback::Client Chain::UpdateRwSettingParams::Pipeline::getUpdate() {
+inline  ::ipc::capnp::messages::SettingsUpdateCallback::Client UnstableChain::UpdateRwSettingParams::Pipeline::getUpdate() {
   return  ::ipc::capnp::messages::SettingsUpdateCallback::Client(_typeless.getPointerField(2).asCap());
 }
-inline void Chain::UpdateRwSettingParams::Builder::setUpdate( ::ipc::capnp::messages::SettingsUpdateCallback::Client&& cap) {
+inline void UnstableChain::UpdateRwSettingParams::Builder::setUpdate( ::ipc::capnp::messages::SettingsUpdateCallback::Client&& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::SettingsUpdateCallback>::set(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(cap));
 }
-inline void Chain::UpdateRwSettingParams::Builder::setUpdate( ::ipc::capnp::messages::SettingsUpdateCallback::Client& cap) {
+inline void UnstableChain::UpdateRwSettingParams::Builder::setUpdate( ::ipc::capnp::messages::SettingsUpdateCallback::Client& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::SettingsUpdateCallback>::set(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), cap);
 }
-inline void Chain::UpdateRwSettingParams::Builder::adoptUpdate(
+inline void UnstableChain::UpdateRwSettingParams::Builder::adoptUpdate(
     ::capnp::Orphan< ::ipc::capnp::messages::SettingsUpdateCallback>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::SettingsUpdateCallback>::adopt(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::SettingsUpdateCallback> Chain::UpdateRwSettingParams::Builder::disownUpdate() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::SettingsUpdateCallback> UnstableChain::UpdateRwSettingParams::Builder::disownUpdate() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::SettingsUpdateCallback>::disown(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
 #endif  // !CAPNP_LITE
 
-inline bool Chain::UpdateRwSettingResults::Reader::getResult() const {
+inline bool UnstableChain::UpdateRwSettingResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::UpdateRwSettingResults::Builder::getResult() {
+inline bool UnstableChain::UpdateRwSettingResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::UpdateRwSettingResults::Builder::setResult(bool value) {
+inline void UnstableChain::UpdateRwSettingResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::OverwriteRwSettingParams::Reader::hasContext() const {
+inline bool UnstableChain::OverwriteRwSettingParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::OverwriteRwSettingParams::Builder::hasContext() {
+inline bool UnstableChain::OverwriteRwSettingParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::OverwriteRwSettingParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::OverwriteRwSettingParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::OverwriteRwSettingParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::OverwriteRwSettingParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::OverwriteRwSettingParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::OverwriteRwSettingParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::OverwriteRwSettingParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::OverwriteRwSettingParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::OverwriteRwSettingParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::OverwriteRwSettingParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::OverwriteRwSettingParams::Builder::adoptContext(
+inline void UnstableChain::OverwriteRwSettingParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::OverwriteRwSettingParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::OverwriteRwSettingParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::OverwriteRwSettingParams::Reader::hasName() const {
+inline bool UnstableChain::OverwriteRwSettingParams::Reader::hasName() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::OverwriteRwSettingParams::Builder::hasName() {
+inline bool UnstableChain::OverwriteRwSettingParams::Builder::hasName() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::OverwriteRwSettingParams::Reader::getName() const {
+inline  ::capnp::Text::Reader UnstableChain::OverwriteRwSettingParams::Reader::getName() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::OverwriteRwSettingParams::Builder::getName() {
+inline  ::capnp::Text::Builder UnstableChain::OverwriteRwSettingParams::Builder::getName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::OverwriteRwSettingParams::Builder::setName( ::capnp::Text::Reader value) {
+inline void UnstableChain::OverwriteRwSettingParams::Builder::setName( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::OverwriteRwSettingParams::Builder::initName(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::OverwriteRwSettingParams::Builder::initName(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::OverwriteRwSettingParams::Builder::adoptName(
+inline void UnstableChain::OverwriteRwSettingParams::Builder::adoptName(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::OverwriteRwSettingParams::Builder::disownName() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::OverwriteRwSettingParams::Builder::disownName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::OverwriteRwSettingParams::Reader::hasValue() const {
+inline bool UnstableChain::OverwriteRwSettingParams::Reader::hasValue() const {
   return !_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::OverwriteRwSettingParams::Builder::hasValue() {
+inline bool UnstableChain::OverwriteRwSettingParams::Builder::hasValue() {
   return !_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::OverwriteRwSettingParams::Reader::getValue() const {
+inline  ::capnp::Text::Reader UnstableChain::OverwriteRwSettingParams::Reader::getValue() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::OverwriteRwSettingParams::Builder::getValue() {
+inline  ::capnp::Text::Builder UnstableChain::OverwriteRwSettingParams::Builder::getValue() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
-inline void Chain::OverwriteRwSettingParams::Builder::setValue( ::capnp::Text::Reader value) {
+inline void UnstableChain::OverwriteRwSettingParams::Builder::setValue( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::OverwriteRwSettingParams::Builder::initValue(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::OverwriteRwSettingParams::Builder::initValue(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), size);
 }
-inline void Chain::OverwriteRwSettingParams::Builder::adoptValue(
+inline void UnstableChain::OverwriteRwSettingParams::Builder::adoptValue(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::OverwriteRwSettingParams::Builder::disownValue() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::OverwriteRwSettingParams::Builder::disownValue() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::OverwriteRwSettingParams::Reader::getAction() const {
+inline  ::int32_t UnstableChain::OverwriteRwSettingParams::Reader::getAction() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::OverwriteRwSettingParams::Builder::getAction() {
+inline  ::int32_t UnstableChain::OverwriteRwSettingParams::Builder::getAction() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::OverwriteRwSettingParams::Builder::setAction( ::int32_t value) {
+inline void UnstableChain::OverwriteRwSettingParams::Builder::setAction( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::OverwriteRwSettingResults::Reader::getResult() const {
+inline bool UnstableChain::OverwriteRwSettingResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::OverwriteRwSettingResults::Builder::getResult() {
+inline bool UnstableChain::OverwriteRwSettingResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::OverwriteRwSettingResults::Builder::setResult(bool value) {
+inline void UnstableChain::OverwriteRwSettingResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::DeleteRwSettingsParams::Reader::hasContext() const {
+inline bool UnstableChain::DeleteRwSettingsParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::DeleteRwSettingsParams::Builder::hasContext() {
+inline bool UnstableChain::DeleteRwSettingsParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::DeleteRwSettingsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::DeleteRwSettingsParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::DeleteRwSettingsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::DeleteRwSettingsParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::DeleteRwSettingsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::DeleteRwSettingsParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::DeleteRwSettingsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::DeleteRwSettingsParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::DeleteRwSettingsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::DeleteRwSettingsParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::DeleteRwSettingsParams::Builder::adoptContext(
+inline void UnstableChain::DeleteRwSettingsParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::DeleteRwSettingsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::DeleteRwSettingsParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::DeleteRwSettingsParams::Reader::hasName() const {
+inline bool UnstableChain::DeleteRwSettingsParams::Reader::hasName() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::DeleteRwSettingsParams::Builder::hasName() {
+inline bool UnstableChain::DeleteRwSettingsParams::Builder::hasName() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline  ::capnp::Text::Reader Chain::DeleteRwSettingsParams::Reader::getName() const {
+inline  ::capnp::Text::Reader UnstableChain::DeleteRwSettingsParams::Reader::getName() const {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::capnp::Text::Builder Chain::DeleteRwSettingsParams::Builder::getName() {
+inline  ::capnp::Text::Builder UnstableChain::DeleteRwSettingsParams::Builder::getName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline void Chain::DeleteRwSettingsParams::Builder::setName( ::capnp::Text::Reader value) {
+inline void UnstableChain::DeleteRwSettingsParams::Builder::setName( ::capnp::Text::Reader value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), value);
 }
-inline  ::capnp::Text::Builder Chain::DeleteRwSettingsParams::Builder::initName(unsigned int size) {
+inline  ::capnp::Text::Builder UnstableChain::DeleteRwSettingsParams::Builder::initName(unsigned int size) {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::init(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), size);
 }
-inline void Chain::DeleteRwSettingsParams::Builder::adoptName(
+inline void UnstableChain::DeleteRwSettingsParams::Builder::adoptName(
     ::capnp::Orphan< ::capnp::Text>&& value) {
   ::capnp::_::PointerHelpers< ::capnp::Text>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::capnp::Text> Chain::DeleteRwSettingsParams::Builder::disownName() {
+inline ::capnp::Orphan< ::capnp::Text> UnstableChain::DeleteRwSettingsParams::Builder::disownName() {
   return ::capnp::_::PointerHelpers< ::capnp::Text>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 
-inline  ::int32_t Chain::DeleteRwSettingsParams::Reader::getAction() const {
+inline  ::int32_t UnstableChain::DeleteRwSettingsParams::Reader::getAction() const {
   return _reader.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline  ::int32_t Chain::DeleteRwSettingsParams::Builder::getAction() {
+inline  ::int32_t UnstableChain::DeleteRwSettingsParams::Builder::getAction() {
   return _builder.getDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::DeleteRwSettingsParams::Builder::setAction( ::int32_t value) {
+inline void UnstableChain::DeleteRwSettingsParams::Builder::setAction( ::int32_t value) {
   _builder.setDataField< ::int32_t>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::DeleteRwSettingsResults::Reader::getResult() const {
+inline bool UnstableChain::DeleteRwSettingsResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::DeleteRwSettingsResults::Builder::getResult() {
+inline bool UnstableChain::DeleteRwSettingsResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::DeleteRwSettingsResults::Builder::setResult(bool value) {
+inline void UnstableChain::DeleteRwSettingsResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
-inline bool Chain::RequestMempoolTransactionsParams::Reader::hasContext() const {
+inline bool UnstableChain::RequestMempoolTransactionsParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RequestMempoolTransactionsParams::Builder::hasContext() {
+inline bool UnstableChain::RequestMempoolTransactionsParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::RequestMempoolTransactionsParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::RequestMempoolTransactionsParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::RequestMempoolTransactionsParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::RequestMempoolTransactionsParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::RequestMempoolTransactionsParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::RequestMempoolTransactionsParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::RequestMempoolTransactionsParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::RequestMempoolTransactionsParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::RequestMempoolTransactionsParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::RequestMempoolTransactionsParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::RequestMempoolTransactionsParams::Builder::adoptContext(
+inline void UnstableChain::RequestMempoolTransactionsParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::RequestMempoolTransactionsParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::RequestMempoolTransactionsParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::RequestMempoolTransactionsParams::Reader::hasNotifications() const {
+inline bool UnstableChain::RequestMempoolTransactionsParams::Reader::hasNotifications() const {
   return !_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::RequestMempoolTransactionsParams::Builder::hasNotifications() {
+inline bool UnstableChain::RequestMempoolTransactionsParams::Builder::hasNotifications() {
   return !_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS).isNull();
 }
 #if !CAPNP_LITE
-inline  ::ipc::capnp::messages::ChainNotifications::Client Chain::RequestMempoolTransactionsParams::Reader::getNotifications() const {
+inline  ::ipc::capnp::messages::ChainNotifications::Client UnstableChain::RequestMempoolTransactionsParams::Reader::getNotifications() const {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::get(_reader.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::ChainNotifications::Client Chain::RequestMempoolTransactionsParams::Builder::getNotifications() {
+inline  ::ipc::capnp::messages::ChainNotifications::Client UnstableChain::RequestMempoolTransactionsParams::Builder::getNotifications() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::get(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
-inline  ::ipc::capnp::messages::ChainNotifications::Client Chain::RequestMempoolTransactionsParams::Pipeline::getNotifications() {
+inline  ::ipc::capnp::messages::ChainNotifications::Client UnstableChain::RequestMempoolTransactionsParams::Pipeline::getNotifications() {
   return  ::ipc::capnp::messages::ChainNotifications::Client(_typeless.getPointerField(1).asCap());
 }
-inline void Chain::RequestMempoolTransactionsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client&& cap) {
+inline void UnstableChain::RequestMempoolTransactionsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client&& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(cap));
 }
-inline void Chain::RequestMempoolTransactionsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client& cap) {
+inline void UnstableChain::RequestMempoolTransactionsParams::Builder::setNotifications( ::ipc::capnp::messages::ChainNotifications::Client& cap) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::set(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), cap);
 }
-inline void Chain::RequestMempoolTransactionsParams::Builder::adoptNotifications(
+inline void UnstableChain::RequestMempoolTransactionsParams::Builder::adoptNotifications(
     ::capnp::Orphan< ::ipc::capnp::messages::ChainNotifications>&& value) {
   ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::adopt(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::ipc::capnp::messages::ChainNotifications> Chain::RequestMempoolTransactionsParams::Builder::disownNotifications() {
+inline ::capnp::Orphan< ::ipc::capnp::messages::ChainNotifications> UnstableChain::RequestMempoolTransactionsParams::Builder::disownNotifications() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::ChainNotifications>::disown(_builder.getPointerField(
       ::capnp::bounded<1>() * ::capnp::POINTERS));
 }
 #endif  // !CAPNP_LITE
 
-inline bool Chain::HasAssumedValidChainParams::Reader::hasContext() const {
+inline bool UnstableChain::HasAssumedValidChainParams::Reader::hasContext() const {
   return !_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline bool Chain::HasAssumedValidChainParams::Builder::hasContext() {
+inline bool UnstableChain::HasAssumedValidChainParams::Builder::hasContext() {
   return !_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
 }
-inline  ::mp::Context::Reader Chain::HasAssumedValidChainParams::Reader::getContext() const {
+inline  ::mp::Context::Reader UnstableChain::HasAssumedValidChainParams::Reader::getContext() const {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline  ::mp::Context::Builder Chain::HasAssumedValidChainParams::Builder::getContext() {
+inline  ::mp::Context::Builder UnstableChain::HasAssumedValidChainParams::Builder::getContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #if !CAPNP_LITE
-inline  ::mp::Context::Pipeline Chain::HasAssumedValidChainParams::Pipeline::getContext() {
+inline  ::mp::Context::Pipeline UnstableChain::HasAssumedValidChainParams::Pipeline::getContext() {
   return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
 }
 #endif  // !CAPNP_LITE
-inline void Chain::HasAssumedValidChainParams::Builder::setContext( ::mp::Context::Reader value) {
+inline void UnstableChain::HasAssumedValidChainParams::Builder::setContext( ::mp::Context::Reader value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), value);
 }
-inline  ::mp::Context::Builder Chain::HasAssumedValidChainParams::Builder::initContext() {
+inline  ::mp::Context::Builder UnstableChain::HasAssumedValidChainParams::Builder::initContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
-inline void Chain::HasAssumedValidChainParams::Builder::adoptContext(
+inline void UnstableChain::HasAssumedValidChainParams::Builder::adoptContext(
     ::capnp::Orphan< ::mp::Context>&& value) {
   ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
 }
-inline ::capnp::Orphan< ::mp::Context> Chain::HasAssumedValidChainParams::Builder::disownContext() {
+inline ::capnp::Orphan< ::mp::Context> UnstableChain::HasAssumedValidChainParams::Builder::disownContext() {
   return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 
-inline bool Chain::HasAssumedValidChainResults::Reader::getResult() const {
+inline bool UnstableChain::HasAssumedValidChainResults::Reader::getResult() const {
   return _reader.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
 
-inline bool Chain::HasAssumedValidChainResults::Builder::getResult() {
+inline bool UnstableChain::HasAssumedValidChainResults::Builder::getResult() {
   return _builder.getDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS);
 }
-inline void Chain::HasAssumedValidChainResults::Builder::setResult(bool value) {
+inline void UnstableChain::HasAssumedValidChainResults::Builder::setResult(bool value) {
   _builder.setDataField<bool>(
       ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
@@ -22479,412 +20980,6 @@ inline void ChainNotifications::ChainStateFlushedParams::Builder::adoptLocator(
 inline ::capnp::Orphan< ::capnp::Data> ChainNotifications::ChainStateFlushedParams::Builder::disownLocator() {
   return ::capnp::_::PointerHelpers< ::capnp::Data>::disown(_builder.getPointerField(
       ::capnp::bounded<2>() * ::capnp::POINTERS));
-}
-
-#if !CAPNP_LITE
-inline ChainClient::Client::Client(decltype(nullptr))
-    : ::capnp::Capability::Client(nullptr) {}
-inline ChainClient::Client::Client(
-    ::kj::Own< ::capnp::ClientHook>&& hook)
-    : ::capnp::Capability::Client(::kj::mv(hook)) {}
-template <typename _t, typename>
-inline ChainClient::Client::Client(::kj::Own<_t>&& server)
-    : ::capnp::Capability::Client(::kj::mv(server)) {}
-template <typename _t, typename>
-inline ChainClient::Client::Client(::kj::Promise<_t>&& promise)
-    : ::capnp::Capability::Client(::kj::mv(promise)) {}
-inline ChainClient::Client::Client(::kj::Exception&& exception)
-    : ::capnp::Capability::Client(::kj::mv(exception)) {}
-inline  ::ipc::capnp::messages::ChainClient::Client& ChainClient::Client::operator=(Client& other) {
-  ::capnp::Capability::Client::operator=(other);
-  return *this;
-}
-inline  ::ipc::capnp::messages::ChainClient::Client& ChainClient::Client::operator=(Client&& other) {
-  ::capnp::Capability::Client::operator=(kj::mv(other));
-  return *this;
-}
-
-#endif  // !CAPNP_LITE
-inline bool ChainClient::DestroyParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::DestroyParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::DestroyParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::DestroyParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::DestroyParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::DestroyParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::DestroyParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::DestroyParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::DestroyParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool ChainClient::RegisterRpcsParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::RegisterRpcsParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::RegisterRpcsParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::RegisterRpcsParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::RegisterRpcsParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::RegisterRpcsParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::RegisterRpcsParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::RegisterRpcsParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::RegisterRpcsParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool ChainClient::VerifyParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::VerifyParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::VerifyParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::VerifyParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::VerifyParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::VerifyParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::VerifyParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::VerifyParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::VerifyParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool ChainClient::VerifyResults::Reader::getResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline bool ChainClient::VerifyResults::Builder::getResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void ChainClient::VerifyResults::Builder::setResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool ChainClient::LoadParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::LoadParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::LoadParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::LoadParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::LoadParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::LoadParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::LoadParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::LoadParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::LoadParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool ChainClient::LoadResults::Reader::getResult() const {
-  return _reader.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline bool ChainClient::LoadResults::Builder::getResult() {
-  return _builder.getDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void ChainClient::LoadResults::Builder::setResult(bool value) {
-  _builder.setDataField<bool>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool ChainClient::StartParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::StartParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::StartParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::StartParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::StartParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::StartParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::StartParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::StartParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::StartParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::capnp::Void ChainClient::StartParams::Reader::getScheduler() const {
-  return _reader.getDataField< ::capnp::Void>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::capnp::Void ChainClient::StartParams::Builder::getScheduler() {
-  return _builder.getDataField< ::capnp::Void>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void ChainClient::StartParams::Builder::setScheduler( ::capnp::Void value) {
-  _builder.setDataField< ::capnp::Void>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool ChainClient::StopParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::StopParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::StopParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::StopParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::StopParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::StopParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::StopParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::StopParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::StopParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline bool ChainClient::SetMockTimeParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::SetMockTimeParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::SetMockTimeParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::SetMockTimeParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::SetMockTimeParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::SetMockTimeParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::SetMockTimeParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::SetMockTimeParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::SetMockTimeParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::int64_t ChainClient::SetMockTimeParams::Reader::getTime() const {
-  return _reader.getDataField< ::int64_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::int64_t ChainClient::SetMockTimeParams::Builder::getTime() {
-  return _builder.getDataField< ::int64_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void ChainClient::SetMockTimeParams::Builder::setTime( ::int64_t value) {
-  _builder.setDataField< ::int64_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
-}
-
-inline bool ChainClient::SchedulerMockForwardParams::Reader::hasContext() const {
-  return !_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline bool ChainClient::SchedulerMockForwardParams::Builder::hasContext() {
-  return !_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
-}
-inline  ::mp::Context::Reader ChainClient::SchedulerMockForwardParams::Reader::getContext() const {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline  ::mp::Context::Builder ChainClient::SchedulerMockForwardParams::Builder::getContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-#if !CAPNP_LITE
-inline  ::mp::Context::Pipeline ChainClient::SchedulerMockForwardParams::Pipeline::getContext() {
-  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
-}
-#endif  // !CAPNP_LITE
-inline void ChainClient::SchedulerMockForwardParams::Builder::setContext( ::mp::Context::Reader value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
-}
-inline  ::mp::Context::Builder ChainClient::SchedulerMockForwardParams::Builder::initContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-inline void ChainClient::SchedulerMockForwardParams::Builder::adoptContext(
-    ::capnp::Orphan< ::mp::Context>&& value) {
-  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
-}
-inline ::capnp::Orphan< ::mp::Context> ChainClient::SchedulerMockForwardParams::Builder::disownContext() {
-  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
-      ::capnp::bounded<0>() * ::capnp::POINTERS));
-}
-
-inline  ::int64_t ChainClient::SchedulerMockForwardParams::Reader::getDeltaSeconds() const {
-  return _reader.getDataField< ::int64_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-
-inline  ::int64_t ChainClient::SchedulerMockForwardParams::Builder::getDeltaSeconds() {
-  return _builder.getDataField< ::int64_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS);
-}
-inline void ChainClient::SchedulerMockForwardParams::Builder::setDeltaSeconds( ::int64_t value) {
-  _builder.setDataField< ::int64_t>(
-      ::capnp::bounded<0>() * ::capnp::ELEMENTS, value);
 }
 
 inline bool RPCCommand::Reader::hasCategory() const {
@@ -24167,18 +22262,18 @@ inline void BlockInfo::Builder::setFileNumber( ::int32_t value) {
       ::capnp::bounded<1>() * ::capnp::ELEMENTS, value, -1);
 }
 
-inline  ::uint32_t BlockInfo::Reader::getDataPos() const {
-  return _reader.getDataField< ::uint32_t>(
-      ::capnp::bounded<2>() * ::capnp::ELEMENTS);
+inline  ::uint64_t BlockInfo::Reader::getDataPos() const {
+  return _reader.getDataField< ::uint64_t>(
+      ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
 
-inline  ::uint32_t BlockInfo::Builder::getDataPos() {
-  return _builder.getDataField< ::uint32_t>(
-      ::capnp::bounded<2>() * ::capnp::ELEMENTS);
+inline  ::uint64_t BlockInfo::Builder::getDataPos() {
+  return _builder.getDataField< ::uint64_t>(
+      ::capnp::bounded<1>() * ::capnp::ELEMENTS);
 }
-inline void BlockInfo::Builder::setDataPos( ::uint32_t value) {
-  _builder.setDataField< ::uint32_t>(
-      ::capnp::bounded<2>() * ::capnp::ELEMENTS, value);
+inline void BlockInfo::Builder::setDataPos( ::uint64_t value) {
+  _builder.setDataField< ::uint64_t>(
+      ::capnp::bounded<1>() * ::capnp::ELEMENTS, value);
 }
 
 inline bool BlockInfo::Reader::hasData() const {
@@ -24251,16 +22346,16 @@ inline ::capnp::Orphan< ::capnp::Data> BlockInfo::Builder::disownUndoData() {
 
 inline  ::uint32_t BlockInfo::Reader::getChainTimeMax() const {
   return _reader.getDataField< ::uint32_t>(
-      ::capnp::bounded<3>() * ::capnp::ELEMENTS);
+      ::capnp::bounded<4>() * ::capnp::ELEMENTS);
 }
 
 inline  ::uint32_t BlockInfo::Builder::getChainTimeMax() {
   return _builder.getDataField< ::uint32_t>(
-      ::capnp::bounded<3>() * ::capnp::ELEMENTS);
+      ::capnp::bounded<4>() * ::capnp::ELEMENTS);
 }
 inline void BlockInfo::Builder::setChainTimeMax( ::uint32_t value) {
   _builder.setDataField< ::uint32_t>(
-      ::capnp::bounded<3>() * ::capnp::ELEMENTS, value);
+      ::capnp::bounded<4>() * ::capnp::ELEMENTS, value);
 }
 
 inline bool ChainstateRole::Reader::getValidated() const {

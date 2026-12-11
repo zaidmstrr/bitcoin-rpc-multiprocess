@@ -17,7 +17,7 @@
 #endif
 namespace mp {
 template<>
-struct ProxyMethod<ipc::capnp::messages::Handler::DisconnectParams>
+struct ProxyMethod<ipc::capnp::messages::Handler, ipc::capnp::messages::Handler::DisconnectParams>
 {
     static constexpr auto impl = &interfaces::Handler::disconnect;
 };
@@ -42,9 +42,9 @@ struct ProxyClient<ipc::capnp::messages::Handler> final : public ProxyClientCust
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Handler::DestroyParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Handler, ipc::capnp::messages::Handler::DestroyParams>;
     static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Handler::DisconnectParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Handler, ipc::capnp::messages::Handler::DisconnectParams>;
     typename M1::Result disconnect();
 };
 

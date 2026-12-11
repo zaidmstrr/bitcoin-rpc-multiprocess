@@ -48,6 +48,11 @@ ProxyClient<ipc::capnp::messages::Init>::M5::Result ProxyClient<ipc::capnp::mess
     clientInvoke(*this, &ipc::capnp::messages::Init::Client::makeChainRequest, MakeClientParam<Accessor<init_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<init_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
     return result;
 }
+ProxyClient<ipc::capnp::messages::Init>::M6::Result ProxyClient<ipc::capnp::messages::Init>::makeUnstableChain() {
+    typename M6::Result result;
+    clientInvoke(*this, &ipc::capnp::messages::Init::Client::makeUnstableChainRequest, MakeClientParam<Accessor<init_fields::Context, FIELD_IN | FIELD_BOXED>>(), MakeClientParam<Accessor<init_fields::Result, FIELD_OUT | FIELD_BOXED>>(result));
+    return result;
+}
 namespace {
 ProxyTypeRegister t9815814193794562661{TypeList<interfaces::Init>{}};
 } // namespace

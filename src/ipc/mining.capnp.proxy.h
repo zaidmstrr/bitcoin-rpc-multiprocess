@@ -17,121 +17,121 @@
 #endif
 namespace mp {
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::IsTestChainParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::IsTestChainParams>
 {
     static constexpr auto impl = &interfaces::Mining::isTestChain;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::IsInitialBlockDownloadParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::IsInitialBlockDownloadParams>
 {
     static constexpr auto impl = &interfaces::Mining::isInitialBlockDownload;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::GetTipParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::GetTipParams>
 {
     static constexpr auto impl = &interfaces::Mining::getTip;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::WaitTipChangedParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::WaitTipChangedParams>
 {
     static constexpr auto impl = &interfaces::Mining::waitTipChanged;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::CreateNewBlockParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::CreateNewBlockParams>
 {
     static constexpr auto impl = &interfaces::Mining::createNewBlock;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::CheckBlockParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::CheckBlockParams>
 {
     static constexpr auto impl = &interfaces::Mining::checkBlock;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::InterruptParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::InterruptParams>
 {
     static constexpr auto impl = &interfaces::Mining::interrupt;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::SubmitBlockParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::SubmitBlockParams>
 {
     static constexpr auto impl = &interfaces::Mining::submitBlock;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::GetTransactionsByTxIDParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::GetTransactionsByTxIDParams>
 {
     static constexpr auto impl = &interfaces::Mining::getTransactionsByTxID;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::Mining::GetTransactionsByWitnessIDParams>
+struct ProxyMethod<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::GetTransactionsByWitnessIDParams>
 {
     static constexpr auto impl = &interfaces::Mining::getTransactionsByWitnessID;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::GetBlockHeaderParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetBlockHeaderParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::getBlockHeader;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::GetBlockParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetBlockParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::getBlock;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::GetTxFeesParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetTxFeesParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::getTxFees;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::GetTxSigopsParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetTxSigopsParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::getTxSigops;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::GetCoinbaseTxParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetCoinbaseTxParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::getCoinbaseTx;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::GetCoinbaseMerklePathParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetCoinbaseMerklePathParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::getCoinbaseMerklePath;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::SubmitSolutionOld7Params>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::SubmitSolutionOld7Params>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::submitSolutionOld7;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::WaitNextParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::WaitNextParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::waitNext;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::InterruptWaitParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::InterruptWaitParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::interruptWait;
 };
 
 template<>
-struct ProxyMethod<ipc::capnp::messages::BlockTemplate::SubmitSolutionParams>
+struct ProxyMethod<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::SubmitSolutionParams>
 {
     static constexpr auto impl = &interfaces::BlockTemplate::submitSolution;
 };
@@ -442,25 +442,25 @@ struct ProxyClient<ipc::capnp::messages::Mining> final : public ProxyClientCusto
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::IsTestChainParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::IsTestChainParams>;
     typename M0::Result isTestChain();
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::IsInitialBlockDownloadParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::IsInitialBlockDownloadParams>;
     typename M1::Result isInitialBlockDownload();
-    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::GetTipParams>;
+    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::GetTipParams>;
     typename M2::Result getTip();
-    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::WaitTipChangedParams>;
+    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::WaitTipChangedParams>;
     typename M3::Result waitTipChanged(M3::Param<0> currentTip,M3::Param<1> timeout);
-    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::CreateNewBlockParams>;
+    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::CreateNewBlockParams>;
     typename M4::Result createNewBlock(M4::Param<0> options,M4::Param<1> cooldown);
-    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::CheckBlockParams>;
+    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::CheckBlockParams>;
     typename M5::Result checkBlock(M5::Param<0> block,M5::Param<1> options,M5::Param<2> reason,M5::Param<3> debug);
-    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::InterruptParams>;
+    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::InterruptParams>;
     typename M6::Result interrupt();
-    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::SubmitBlockParams>;
+    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::SubmitBlockParams>;
     typename M7::Result submitBlock(M7::Param<0> block,M7::Param<1> reason,M7::Param<2> debug);
-    using M8 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::GetTransactionsByTxIDParams>;
+    using M8 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::GetTransactionsByTxIDParams>;
     typename M8::Result getTransactionsByTxID(M8::Param<0> txids);
-    using M9 = ProxyClientMethodTraits<ipc::capnp::messages::Mining::GetTransactionsByWitnessIDParams>;
+    using M9 = ProxyClientMethodTraits<ipc::capnp::messages::Mining, ipc::capnp::messages::Mining::GetTransactionsByWitnessIDParams>;
     typename M9::Result getTransactionsByWitnessID(M9::Param<0> wtxids);
 };
 
@@ -497,27 +497,27 @@ struct ProxyClient<ipc::capnp::messages::BlockTemplate> final : public ProxyClie
 public:
     using ProxyClientCustom::ProxyClientCustom;
     ~ProxyClient();
-    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::DestroyParams>;
+    using M0 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::DestroyParams>;
     static typename M0::Result destroy(Super& super);
-    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::GetBlockHeaderParams>;
+    using M1 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetBlockHeaderParams>;
     typename M1::Result getBlockHeader();
-    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::GetBlockParams>;
+    using M2 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetBlockParams>;
     typename M2::Result getBlock();
-    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::GetTxFeesParams>;
+    using M3 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetTxFeesParams>;
     typename M3::Result getTxFees();
-    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::GetTxSigopsParams>;
+    using M4 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetTxSigopsParams>;
     typename M4::Result getTxSigops();
-    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::GetCoinbaseTxParams>;
+    using M5 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetCoinbaseTxParams>;
     typename M5::Result getCoinbaseTx();
-    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::GetCoinbaseMerklePathParams>;
+    using M6 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::GetCoinbaseMerklePathParams>;
     typename M6::Result getCoinbaseMerklePath();
-    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::SubmitSolutionOld7Params>;
+    using M7 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::SubmitSolutionOld7Params>;
     typename M7::Result submitSolutionOld7(M7::Param<0> version,M7::Param<1> timestamp,M7::Param<2> nonce,M7::Param<3> coinbase);
-    using M8 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::WaitNextParams>;
+    using M8 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::WaitNextParams>;
     typename M8::Result waitNext(M8::Param<0> options);
-    using M9 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::InterruptWaitParams>;
+    using M9 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::InterruptWaitParams>;
     typename M9::Result interruptWait();
-    using M10 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate::SubmitSolutionParams>;
+    using M10 = ProxyClientMethodTraits<ipc::capnp::messages::BlockTemplate, ipc::capnp::messages::BlockTemplate::SubmitSolutionParams>;
     typename M10::Result submitSolution(M10::Param<0> version,M10::Param<1> timestamp,M10::Param<2> nonce,M10::Param<3> coinbase,M10::Param<4> reason,M10::Param<5> debug);
 };
 

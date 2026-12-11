@@ -39,6 +39,8 @@ CAPNP_DECLARE_SCHEMA(f11dc73bbf0383aa);
 CAPNP_DECLARE_SCHEMA(d8c71cdcfdae2edb);
 CAPNP_DECLARE_SCHEMA(9dea045570096acd);
 CAPNP_DECLARE_SCHEMA(f0b73b240801f383);
+CAPNP_DECLARE_SCHEMA(e7a3f6db5ae1913b);
+CAPNP_DECLARE_SCHEMA(e6e6847e55ed19c0);
 
 }  // namespace schemas
 }  // namespace capnp
@@ -67,6 +69,8 @@ struct Init {
   struct MakeRpcResults;
   struct MakeChainParams;
   struct MakeChainResults;
+  struct MakeUnstableChainParams;
+  struct MakeUnstableChainResults;
 
   #if !CAPNP_LITE
   struct _capnpPrivate {
@@ -256,6 +260,36 @@ struct Init::MakeChainResults {
   };
 };
 
+struct Init::MakeUnstableChainParams {
+  MakeUnstableChainParams() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(e7a3f6db5ae1913b, 0, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
+struct Init::MakeUnstableChainResults {
+  MakeUnstableChainResults() = delete;
+
+  class Reader;
+  class Builder;
+  class Pipeline;
+
+  struct _capnpPrivate {
+    CAPNP_DECLARE_STRUCT_HEADER(e6e6847e55ed19c0, 0, 1)
+    #if !CAPNP_LITE
+    static constexpr ::capnp::_::RawBrandedSchema const* brand() { return &schema->defaultBrand; }
+    #endif  // !CAPNP_LITE
+  };
+};
+
 // =======================================================================================
 
 #if !CAPNP_LITE
@@ -288,6 +322,8 @@ public:
   ::capnp::Request< ::ipc::capnp::messages::Init::MakeRpcParams,  ::ipc::capnp::messages::Init::MakeRpcResults> makeRpcRequest(
       ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
   ::capnp::Request< ::ipc::capnp::messages::Init::MakeChainParams,  ::ipc::capnp::messages::Init::MakeChainResults> makeChainRequest(
+      ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
+  ::capnp::Request< ::ipc::capnp::messages::Init::MakeUnstableChainParams,  ::ipc::capnp::messages::Init::MakeUnstableChainResults> makeUnstableChainRequest(
       ::kj::Maybe< ::capnp::MessageSize> sizeHint = nullptr);
 
 protected:
@@ -329,6 +365,10 @@ protected:
   typedef  ::ipc::capnp::messages::Init::MakeChainResults MakeChainResults;
   typedef ::capnp::CallContext<MakeChainParams, MakeChainResults> MakeChainContext;
   virtual ::kj::Promise<void> makeChain(MakeChainContext context);
+  typedef  ::ipc::capnp::messages::Init::MakeUnstableChainParams MakeUnstableChainParams;
+  typedef  ::ipc::capnp::messages::Init::MakeUnstableChainResults MakeUnstableChainResults;
+  typedef ::capnp::CallContext<MakeUnstableChainParams, MakeUnstableChainResults> MakeUnstableChainContext;
+  virtual ::kj::Promise<void> makeUnstableChain(MakeUnstableChainContext context);
 
   inline  ::ipc::capnp::messages::Init::Client thisCap() {
     return ::capnp::Capability::Server::thisCap()
@@ -1327,6 +1367,174 @@ private:
 };
 #endif  // !CAPNP_LITE
 
+class Init::MakeUnstableChainParams::Reader {
+public:
+  typedef MakeUnstableChainParams Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext() const;
+  inline  ::mp::Context::Reader getContext() const;
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class Init::MakeUnstableChainParams::Builder {
+public:
+  typedef MakeUnstableChainParams Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasContext();
+  inline  ::mp::Context::Builder getContext();
+  inline void setContext( ::mp::Context::Reader value);
+  inline  ::mp::Context::Builder initContext();
+  inline void adoptContext(::capnp::Orphan< ::mp::Context>&& value);
+  inline ::capnp::Orphan< ::mp::Context> disownContext();
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class Init::MakeUnstableChainParams::Pipeline {
+public:
+  typedef MakeUnstableChainParams Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::mp::Context::Pipeline getContext();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
+class Init::MakeUnstableChainResults::Reader {
+public:
+  typedef MakeUnstableChainResults Reads;
+
+  Reader() = default;
+  inline explicit Reader(::capnp::_::StructReader base): _reader(base) {}
+
+  inline ::capnp::MessageSize totalSize() const {
+    return _reader.totalSize().asPublic();
+  }
+
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const {
+    return ::capnp::_::structString(_reader, *_capnpPrivate::brand());
+  }
+#endif  // !CAPNP_LITE
+
+  inline bool hasResult() const;
+#if !CAPNP_LITE
+  inline  ::ipc::capnp::messages::UnstableChain::Client getResult() const;
+#endif  // !CAPNP_LITE
+
+private:
+  ::capnp::_::StructReader _reader;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::List;
+  friend class ::capnp::MessageBuilder;
+  friend class ::capnp::Orphanage;
+};
+
+class Init::MakeUnstableChainResults::Builder {
+public:
+  typedef MakeUnstableChainResults Builds;
+
+  Builder() = delete;  // Deleted to discourage incorrect usage.
+                       // You can explicitly initialize to nullptr instead.
+  inline Builder(decltype(nullptr)) {}
+  inline explicit Builder(::capnp::_::StructBuilder base): _builder(base) {}
+  inline operator Reader() const { return Reader(_builder.asReader()); }
+  inline Reader asReader() const { return *this; }
+
+  inline ::capnp::MessageSize totalSize() const { return asReader().totalSize(); }
+#if !CAPNP_LITE
+  inline ::kj::StringTree toString() const { return asReader().toString(); }
+#endif  // !CAPNP_LITE
+
+  inline bool hasResult();
+#if !CAPNP_LITE
+  inline  ::ipc::capnp::messages::UnstableChain::Client getResult();
+  inline void setResult( ::ipc::capnp::messages::UnstableChain::Client&& value);
+  inline void setResult( ::ipc::capnp::messages::UnstableChain::Client& value);
+  inline void adoptResult(::capnp::Orphan< ::ipc::capnp::messages::UnstableChain>&& value);
+  inline ::capnp::Orphan< ::ipc::capnp::messages::UnstableChain> disownResult();
+#endif  // !CAPNP_LITE
+
+private:
+  ::capnp::_::StructBuilder _builder;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+  friend class ::capnp::Orphanage;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::_::PointerHelpers;
+};
+
+#if !CAPNP_LITE
+class Init::MakeUnstableChainResults::Pipeline {
+public:
+  typedef MakeUnstableChainResults Pipelines;
+
+  inline Pipeline(decltype(nullptr)): _typeless(nullptr) {}
+  inline explicit Pipeline(::capnp::AnyPointer::Pipeline&& typeless)
+      : _typeless(kj::mv(typeless)) {}
+
+  inline  ::ipc::capnp::messages::UnstableChain::Client getResult();
+private:
+  ::capnp::AnyPointer::Pipeline _typeless;
+  friend class ::capnp::PipelineHook;
+  template <typename, ::capnp::Kind>
+  friend struct ::capnp::ToDynamic_;
+};
+#endif  // !CAPNP_LITE
+
 // =======================================================================================
 
 #if !CAPNP_LITE
@@ -1739,6 +1947,84 @@ inline void Init::MakeChainResults::Builder::adoptResult(
 }
 inline ::capnp::Orphan< ::ipc::capnp::messages::Chain> Init::MakeChainResults::Builder::disownResult() {
   return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::Chain>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#endif  // !CAPNP_LITE
+
+inline bool Init::MakeUnstableChainParams::Reader::hasContext() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool Init::MakeUnstableChainParams::Builder::hasContext() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline  ::mp::Context::Reader Init::MakeUnstableChainParams::Reader::getContext() const {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::mp::Context::Builder Init::MakeUnstableChainParams::Builder::getContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+#if !CAPNP_LITE
+inline  ::mp::Context::Pipeline Init::MakeUnstableChainParams::Pipeline::getContext() {
+  return  ::mp::Context::Pipeline(_typeless.getPointerField(0));
+}
+#endif  // !CAPNP_LITE
+inline void Init::MakeUnstableChainParams::Builder::setContext( ::mp::Context::Reader value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), value);
+}
+inline  ::mp::Context::Builder Init::MakeUnstableChainParams::Builder::initContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::init(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline void Init::MakeUnstableChainParams::Builder::adoptContext(
+    ::capnp::Orphan< ::mp::Context>&& value) {
+  ::capnp::_::PointerHelpers< ::mp::Context>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::mp::Context> Init::MakeUnstableChainParams::Builder::disownContext() {
+  return ::capnp::_::PointerHelpers< ::mp::Context>::disown(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+
+inline bool Init::MakeUnstableChainResults::Reader::hasResult() const {
+  return !_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+inline bool Init::MakeUnstableChainResults::Builder::hasResult() {
+  return !_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS).isNull();
+}
+#if !CAPNP_LITE
+inline  ::ipc::capnp::messages::UnstableChain::Client Init::MakeUnstableChainResults::Reader::getResult() const {
+  return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::UnstableChain>::get(_reader.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::ipc::capnp::messages::UnstableChain::Client Init::MakeUnstableChainResults::Builder::getResult() {
+  return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::UnstableChain>::get(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS));
+}
+inline  ::ipc::capnp::messages::UnstableChain::Client Init::MakeUnstableChainResults::Pipeline::getResult() {
+  return  ::ipc::capnp::messages::UnstableChain::Client(_typeless.getPointerField(0).asCap());
+}
+inline void Init::MakeUnstableChainResults::Builder::setResult( ::ipc::capnp::messages::UnstableChain::Client&& cap) {
+  ::capnp::_::PointerHelpers< ::ipc::capnp::messages::UnstableChain>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(cap));
+}
+inline void Init::MakeUnstableChainResults::Builder::setResult( ::ipc::capnp::messages::UnstableChain::Client& cap) {
+  ::capnp::_::PointerHelpers< ::ipc::capnp::messages::UnstableChain>::set(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), cap);
+}
+inline void Init::MakeUnstableChainResults::Builder::adoptResult(
+    ::capnp::Orphan< ::ipc::capnp::messages::UnstableChain>&& value) {
+  ::capnp::_::PointerHelpers< ::ipc::capnp::messages::UnstableChain>::adopt(_builder.getPointerField(
+      ::capnp::bounded<0>() * ::capnp::POINTERS), kj::mv(value));
+}
+inline ::capnp::Orphan< ::ipc::capnp::messages::UnstableChain> Init::MakeUnstableChainResults::Builder::disownResult() {
+  return ::capnp::_::PointerHelpers< ::ipc::capnp::messages::UnstableChain>::disown(_builder.getPointerField(
       ::capnp::bounded<0>() * ::capnp::POINTERS));
 }
 #endif  // !CAPNP_LITE

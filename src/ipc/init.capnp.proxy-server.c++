@@ -35,4 +35,7 @@ kj::Promise<void> ProxyServer<ipc::capnp::messages::Init>::makeRpc(MakeRpcContex
 kj::Promise<void> ProxyServer<ipc::capnp::messages::Init>::makeChain(MakeChainContext call_context) {
     return serverInvoke(*this, call_context, MakeServerField<0, Accessor<init_fields::Context, FIELD_IN | FIELD_BOXED>>(Make<ServerRet, Accessor<init_fields::Result, FIELD_OUT | FIELD_BOXED>>(ServerCall())));
 }
+kj::Promise<void> ProxyServer<ipc::capnp::messages::Init>::makeUnstableChain(MakeUnstableChainContext call_context) {
+    return serverInvoke(*this, call_context, MakeServerField<0, Accessor<init_fields::Context, FIELD_IN | FIELD_BOXED>>(Make<ServerRet, Accessor<init_fields::Result, FIELD_OUT | FIELD_BOXED>>(ServerCall())));
+}
 } // namespace mp
